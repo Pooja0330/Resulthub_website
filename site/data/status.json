@@ -1,6 +1,6 @@
 {
-  "last_checked_at": "2026-11-28T22:01:21.895629+00:00",
-  "scan_started_at": "2026-11-28T21:54:03.409068+00:00",
+  "last_checked_at": "2026-11-28T22:08:51.372609+00:00",
+  "scan_started_at": "2026-11-28T22:02:08.763337+00:00",
   "sources_enabled": 303,
   "sources_succeeded": 172,
   "sources_failed": 131,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 91, ConnectionError: 27, SSLError: 22, HTTPError: 21",
+  "failure_types": "ConnectTimeout: 90, ConnectionError: 28, SSLError: 22, HTTPError: 21",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -210,7 +210,7 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ibps-calendar",
