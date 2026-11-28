@@ -462,17 +462,6 @@ function renderPriorityExamAlerts(){
   return '<article class="priority-exam-row"><span class="priority-exam-tag">'+esc(category)+'</span><div class="priority-exam-copy">'+titleLink+'<small>'+esc(x.source_name||x.authority||"Official source")+' · '+esc(date)+'</small></div>'+actionLink+'</article>';
  }).join(""):'<p class="priority-empty">No new exam alerts have been indexed yet. Updates appear here after an official source is checked.</p>';
 }
-function renderPibNews(){
- const box=$("#pibNewsList");if(!box)return;
- const rows=dedupeVisibleItems(pibItems.filter(x=>isCurrent2026Update(x)),{titleOnly:true,requirePibReleaseUrl:true})
-  .sort((a,b)=>{const aid=Number(new URL(a.url||a.official_url,location.href).searchParams.get("PRID")||0);const bid=Number(new URL(b.url||b.official_url,location.href).searchParams.get("PRID")||0);if(aid&&bid&&aid!==bid)return bid-aid;return new Date(b.detected_at||b.published||b.date||0)-new Date(a.detected_at||a.published||a.date||0);}).slice(0,14);
- box.innerHTML=rows.length?rows.map(x=>{
-  const url=safeUrl(x.url||x.official_url)||safeUrl(x.source_url)||"https://pib.gov.in/";
-  const title=String(x.title||x.exam||"PIB press release").replace(/\s+/g," ").trim();
-  const detail=detailPageUrl(x);
-  return '<a class="pib-news-item" href="'+esc(detail)+'" title="'+esc(title)+'"><span class="pib-news-dot" aria-hidden="true"></span><span class="pib-news-title">'+esc(title)+'</span><span class="pib-news-arrow" aria-hidden="true">↗</span></a>';
- }).join(""):'<p class="pib-empty">No PIB press releases are available in the current feed. The panel refreshes automatically.</p>';
-}
 function renderBrowseCategoryCounts(){
  const clean=dedupeVisibleItems(allItems.filter(x=>!isPibItem(x)));
  const counts={all:clean.length};
