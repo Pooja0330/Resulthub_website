@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-11-28T19:52:06.913912+00:00",
-  "scan_started_at": "2026-11-28T19:43:28.017411+00:00",
-  "sources_enabled": 301,
-  "sources_succeeded": 158,
-  "sources_failed": 143,
-  "new_candidates": 0,
-  "recovered_records": 380,
-  "telegram_posts_sent": 0,
+  "last_checked_at": "2026-11-28T20:02:08.386203+00:00",
+  "scan_started_at": "2026-11-28T19:53:15.126529+00:00",
+  "sources_enabled": 302,
+  "sources_succeeded": 165,
+  "sources_failed": 137,
+  "new_candidates": 2,
+  "recovered_records": 391,
+  "telegram_posts_sent": 2,
   "alerts_pending": 0,
   "alerts_held_for_review": 558,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 96, ConnectionError: 29, HTTPError: 25, SSLError: 23, ValueError: 1",
+  "failure_types": "ConnectTimeout: 92, ConnectionError: 29, HTTPError: 24, SSLError: 22",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -153,14 +153,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "columbia-ciet-raipur",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "columbia-institute-pharmacy-raipur",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "drdo-careers",
       "error_type": "ConnectionError"
     },
@@ -221,15 +213,7 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "ibps",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "ibps-calendar",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-recruitment",
       "error_type": "SSLError"
     },
     {
@@ -281,10 +265,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "jharkhand-psc",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "jkbose",
       "error_type": "ConnectTimeout"
     },
@@ -333,10 +313,6 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "kvs-recruitment",
-      "error_type": "ValueError"
-    },
-    {
       "source_id": "maha-rojgar",
       "error_type": "HTTPError"
     },
@@ -351,10 +327,6 @@
     {
       "source_id": "mat-aima",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "meghalaya-board",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "merchant-navy-imu",
@@ -482,6 +454,10 @@
     },
     {
       "source_id": "rajasthan-rssb",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rajasthan-university",
       "error_type": "ConnectTimeout"
     },
     {
@@ -614,10 +590,6 @@
     },
     {
       "source_id": "sikkim-psc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "sikkim-university",
       "error_type": "ConnectTimeout"
     },
     {
