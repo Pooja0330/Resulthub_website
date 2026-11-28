@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-11-28T21:53:16.553314+00:00",
-  "scan_started_at": "2026-11-28T21:42:49.138279+00:00",
+  "last_checked_at": "2026-11-28T22:01:21.895629+00:00",
+  "scan_started_at": "2026-11-28T21:54:03.409068+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 170,
-  "sources_failed": 133,
+  "sources_succeeded": 172,
+  "sources_failed": 131,
   "new_candidates": 0,
-  "recovered_records": 409,
+  "recovered_records": 410,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 558,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 90, ConnectionError: 28, SSLError: 24, HTTPError: 21",
+  "failure_types": "ConnectTimeout: 91, ConnectionError: 27, SSLError: 22, HTTPError: 21",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -46,7 +46,7 @@
     },
     {
       "source_id": "ap-police",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ap-psc",
@@ -217,15 +217,7 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-po-mt",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "ibps-rrb",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-spl-xvi",
       "error_type": "SSLError"
     },
     {
