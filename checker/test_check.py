@@ -149,9 +149,9 @@ class CheckerSafetyTests(unittest.TestCase):
             "icar-nta-exams": "exams.nta.nic.in",
             "national-scholarship-portal": "scholarships.gov.in",
             "bharatresultfind-discovery": "bharatresultfind.com",
-            "upsc-cms-active-exams": "cms.upsc.gov.in",
-            "upsc-cms-exam-calendar": "cms.upsc.gov.in",
-            "upsc-cms-recruitment-notices": "cms.upsc.gov.in",
+            "upsc-active-exams": "cms.upsc.gov.in",
+            "upsc-exam-calendar": "cms.upsc.gov.in",
+            "upsc-recruitment": "cms.upsc.gov.in",
             "upsc-cms-advertisements": "cms.upsc.gov.in",
         }
         for source_id, host in expected.items():
