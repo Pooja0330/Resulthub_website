@@ -39,7 +39,7 @@ MAX_ARCHIVE_PER_SOURCE = max(20, min(int(os.getenv("MAX_ARCHIVE_PER_SOURCE", "25
 MAX_AGE_DAYS = 90
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 GoResultHubMonitor/3.1",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
     "Accept": "text/html,application/rss+xml,application/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "en-US,en;q=0.9,hi;q=0.7",
 }
@@ -458,53 +458,55 @@ def dedupe_same_title_same_source(results, min_title_len=15):
 
 def get_with_retries(url, headers=None):
     last_error = None
-    # Keep each scheduled scan bounded: one short retry for transient network
-    # errors, then record the source failure and continue with the other portals.
-    # TLS certificate verification remains STRICT.
+    # Three bounded attempts improve recovery from transient DNS resets, packet
+    # loss, and temporary portal overload without letting one source stall a scan.
+    # Certificate verification is always enabled; never fall back to verify=False.
     retryable_statuses = (408, 425, 429, 500, 502, 503, 504)
-    for attempt in range(2):
+    attempts = max(1, min(int(os.getenv("SOURCE_RETRIES", "3")), 4))
+    timeout = (min(TIMEOUT, 20), min(TIMEOUT, 25))
+    system_ca = next((
+        ca_path for ca_path in (
+            "/etc/ssl/certs/ca-certificates.crt",
+            "/etc/pki/tls/certs/ca-bundle.crt",
+            "/etc/ssl/ca-bundle.pem",
+        )
+        if os.path.isfile(ca_path)
+    ), None)
+
+    for attempt in range(attempts):
         try:
             response = requests.get(
                 url,
                 headers=headers or HEADERS,
-                # The workflow supplies SOURCE_TIMEOUT_SECONDS=30. Keep a
-                # meaningful connect/read window instead of silently clipping
-                # every request to 10s/12s (which caused many false timeouts).
-                timeout=(min(TIMEOUT, 20), min(TIMEOUT, 25)),
+                timeout=timeout,
                 allow_redirects=True,
                 verify=certifi.where(),
             )
-            if response.status_code in retryable_statuses and attempt < 1:
+            if response.status_code in retryable_statuses and attempt < attempts - 1:
                 retry_after = response.headers.get("Retry-After", "").strip()
                 try:
-                    delay = min(max(float(retry_after), 1.0), 2.0) if retry_after else 1.0
+                    delay = min(max(float(retry_after), 1.0), 8.0) if retry_after else min(2 ** attempt, 4)
                 except ValueError:
-                    delay = 1.0
+                    delay = min(2 ** attempt, 4)
                 response.close()
+                print(
+                    f"Retrying {urlparse(url).hostname} after HTTP "
+                    f"{response.status_code}; attempt {attempt + 2}/{attempts}, wait={delay}s"
+                )
                 time.sleep(delay)
                 continue
             response.raise_for_status()
             return response
         except requests.exceptions.SSLError as exc:
-            # Some official portals present certificate chains that work with
-            # the runner's OS trust store but fail against certifi's bundle.
-            # Retry once with the OS CA bundle; TLS verification stays enabled.
-            # Never fall back to verify=False.
-            system_ca = next((
-                path for path in (
-                    "/etc/ssl/certs/ca-certificates.crt",
-                    "/etc/pki/tls/certs/ca-bundle.crt",
-                    "/etc/ssl/ca-bundle.pem",
-                )
-                if os.path.isfile(path)
-            ), None)
+            # Some official portals have chains trusted by the OS store but not
+            # certifi. Retry once with the OS bundle, while retaining TLS checks.
             if attempt == 0 and system_ca:
                 print(f"Retrying TLS verification with system CA bundle for {urlparse(url).hostname}")
                 try:
                     response = requests.get(
                         url,
                         headers=headers or HEADERS,
-                        timeout=(min(TIMEOUT, 20), min(TIMEOUT, 25)),
+                        timeout=timeout,
                         allow_redirects=True,
                         verify=system_ca,
                     )
@@ -515,11 +517,15 @@ def get_with_retries(url, headers=None):
             raise
         except (requests.Timeout, requests.ConnectionError) as exc:
             last_error = exc
-            if attempt >= 1:
+            if attempt >= attempts - 1:
                 raise
-            delay = 1
-            print(f"Retrying source request (2/2) after {type(exc).__name__}; wait={delay}s")
+            delay = min(2 ** attempt, 4)
+            print(
+                f"Retrying {urlparse(url).hostname} after {type(exc).__name__}; "
+                f"attempt {attempt + 2}/{attempts}, wait={delay}s"
+            )
             time.sleep(delay)
+
     if last_error:
         raise last_error
     raise RuntimeError("Request failed after retries")
