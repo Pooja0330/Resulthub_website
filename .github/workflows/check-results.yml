@@ -9,7 +9,6 @@ on:
     branches: [main]
     paths:
       - "checker/check.py"
-      - "checker/update_pib.py"
       - "checker/test_check.py"
       - "checker/build_seo_pages.py"
       - "checker/test_build_seo_pages.py"
@@ -150,14 +149,6 @@ jobs:
           MAX_PUBLIC_ALERTS_PER_RUN: "10"
         run: python checker/check.py
 
-      # PIB is an independent feed. A failed exam scan must never prevent
-      # press releases from refreshing or publishing.
-      - name: Update PIB news independently
-        id: pib_update
-        if: always()
-        continue-on-error: true
-        run: python checker/update_pib.py
-
       # Rebuild even if PIB failed: new exam notices need their pages, hubs and sitemap too.
       - name: Rebuild SEO pages
         if: always()
@@ -229,7 +220,6 @@ jobs:
           git add checker/state.json
           git add checker/approved.json
           git add site/data/results.json
-          git add site/data/pib-news.json
           git add site/results.json
           git add site/data/status.json
           git add site/data/version.json
@@ -245,8 +235,7 @@ jobs:
 
           git commit -m "Update exam notification data"
 
-          # Shared concurrency prevents the PIB updater from pushing at the same time.
-          # Retry if a manual repository change still races this commit.
+          # Retry if a manual repository change races this commit.
           for attempt in 1 2 3 4 5; do
             git fetch origin main
             git rebase --abort >/dev/null 2>&1 || true
