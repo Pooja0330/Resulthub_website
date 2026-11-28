@@ -44,11 +44,10 @@
     {
       "id": "ibps",
       "name": "Institute of Banking Personnel Selection",
-      "url": "https://ibps.in/index.html",
+      "url": "https://www.ibps.in/",
       "kind": "html",
       "allowed_hosts": [
-        "ibps.in",
-        "ibpsreg.ibps.in"
+        "ibps.in"
       ],
       "categories": [
         "result",
@@ -60,7 +59,7 @@
         "exam_schedule"
       ],
       "enabled": true,
-      "last_reviewed": null,
+      "last_reviewed": "2026-11-29",
       "coverage_note": "Official IBPS home page; the legacy root URL showed inconsistent TLS behavior in the runner. Also covers duplicate registry entries: IBPS examination and recruitment; IBPS RRB / Regional Rural Banks.",
       "exam_category": "Banking",
       "discover_listing_pages": true
@@ -1164,7 +1163,7 @@
     {
       "id": "upsc-recruitment",
       "name": "UPSC recruitment notices",
-      "url": "https://www.upsc.gov.in/recruitment/recruitment-test/notices",
+      "url": "https://www.upsc.gov.in/recruitment-tests/notice/",
       "kind": "html",
       "allowed_hosts": [
         "upsc.gov.in"
@@ -1177,7 +1176,7 @@
         "merit_list"
       ],
       "enabled": true,
-      "last_reviewed": "2026-11-01",
+      "last_reviewed": "2026-11-29",
       "coverage_note": "Official UPSC recruitment-test notices listing; verified as the current notice table.",
       "exam_category": "UPSC / Central Recruitment",
       "discover_listing_pages": true
@@ -3203,7 +3202,7 @@
     {
       "id": "upsc-active-exams",
       "name": "UPSC Active Examinations",
-      "url": "https://www.upsc.gov.in/examinations/active-exams",
+      "url": "https://www.upsc.gov.in/active-examinations/",
       "kind": "html",
       "allowed_hosts": [
         "upsc.gov.in"
@@ -3218,7 +3217,7 @@
         "exam_schedule"
       ],
       "enabled": true,
-      "last_reviewed": "2026-10-16",
+      "last_reviewed": "2026-11-29",
       "coverage_note": "Official active-examinations list; covers UPSC civil services, NDA, CDS, CAPF, engineering, medical and other examinations.",
       "exam_category": "UPSC / Central Recruitment",
       "discover_listing_pages": true
@@ -4442,7 +4441,7 @@
     {
       "id": "upsc-exam-calendar",
       "name": "UPSC Annual Examination Calendar",
-      "url": "https://upsc.gov.in/examinations/exam-calendar",
+      "url": "https://www.upsc.gov.in/examination-calendar/",
       "kind": "html",
       "allowed_hosts": [
         "upsc.gov.in"
@@ -4457,7 +4456,7 @@
         "exam_schedule"
       ],
       "enabled": true,
-      "last_reviewed": "2026-10-16",
+      "last_reviewed": "2026-11-29",
       "coverage_note": "Official UPSC annual exam calendar; covers Civil Services Preliminary and Main, NDA, CDS, CAPF, Engineering Services and other scheduled examinations.",
       "exam_category": "UPSC / Central Recruitment",
       "discover_listing_pages": true
@@ -6535,12 +6534,10 @@
     {
       "id": "kvs-recruitment",
       "name": "Kendriya Vidyalaya Sangathan — Recruitment",
-      "url": "https://kvsangathan.nic.in/",
+      "url": "https://kvs.gov.in/en/interview-notice/",
       "kind": "html",
       "allowed_hosts": [
-        "kvsangathan.nic.in",
-        "kvs.gov.in",
-        "www.kvs.gov.in"
+        "kvs.gov.in"
       ],
       "categories": [
         "notification",
@@ -6548,8 +6545,8 @@
         "exam_schedule"
       ],
       "enabled": true,
-      "last_reviewed": null,
-      "coverage_note": "Teaching and non-teaching recruitment notices from KVS.",
+      "last_reviewed": "2026-11-29",
+      "coverage_note": "Current official KVS recruitment/interview notices listing on the kvs.gov.in portal.",
       "exam_category": "Teaching / Central Recruitment",
       "discover_listing_pages": true
     },
