@@ -1,7 +1,6 @@
 (() => {
   "use strict";
   const FEED_URL = "data/results.json";
-  const PIB_FEED_URL = "data/pib-news.json";
   const STORAGE_KEY = "grh_seen_official_updates_v4";
   const MAX_SEEN = 500;
   const POLL_MS = 20000;
@@ -195,11 +194,11 @@
         if(!Array.isArray(value))throw new Error("Feed format was not recognised");
         return value;
       };
-      const feedResults=await Promise.allSettled([fetchFeed(FEED_URL),fetchFeed(PIB_FEED_URL)]);
+      const feedResults=await Promise.allSettled([fetchFeed(FEED_URL)]);
       const successfulFeeds=feedResults.filter(result=>result.status==="fulfilled");
       if(!successfulFeeds.length)throw new Error("Both live feeds failed");
-      if(successfulFeeds.length===2)lastHash=currentHash;
-      const data=successfulFeeds.flatMap(result=>result.value);
+      if(successfulFeeds.length===1)lastHash=currentHash;
+      const data=successfulFeeds.flatMap(result=>result.value).filter(item=>!isPib(item));
       const sorted=uniqueItems(data).sort((a,b)=>String(alertTimestamp(b)).localeCompare(String(alertTimestamp(a)))||priorityScore(a)-priorityScore(b));
       allItems.splice(0,allItems.length,...sorted);
       renderPanel(allItems);
