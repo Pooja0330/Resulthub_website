@@ -142,6 +142,7 @@ jobs:
           TG_ADMIN: ${{ secrets.TG_ADMIN }}
           TG_CHANNEL: ${{ secrets.TG_CHANNEL }}
           SOURCE_TIMEOUT_SECONDS: "25"
+          SOURCE_RETRIES: "3"
           SOURCE_WORKERS: "24"
           PARK_AFTER_FAILURES: "3"
           PARK_RETRY_HOURS: "2"
