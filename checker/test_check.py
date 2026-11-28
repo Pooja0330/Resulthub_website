@@ -517,6 +517,7 @@ class CheckerSafetyTests(unittest.TestCase):
 
         busy = requests.Response()
         busy.status_code = 503
+        busy.close = lambda: None
         busy.headers["Retry-After"] = "1"
         good = requests.Response()
         good.status_code = 200
