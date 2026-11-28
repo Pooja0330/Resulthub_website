@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-11-28T18:52:15.338855+00:00",
-  "scan_started_at": "2026-11-28T18:45:36.056973+00:00",
+  "last_checked_at": "2026-11-28T19:00:40.675338+00:00",
+  "scan_started_at": "2026-11-28T18:53:16.040900+00:00",
   "sources_enabled": 301,
-  "sources_succeeded": 163,
-  "sources_failed": 138,
+  "sources_succeeded": 164,
+  "sources_failed": 137,
   "new_candidates": 0,
-  "recovered_records": 378,
+  "recovered_records": 397,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 558,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 90, ConnectionError: 29, HTTPError: 25, SSLError: 24, ValueError: 1",
+  "failure_types": "ConnectTimeout: 88, ConnectionError: 31, HTTPError: 24, SSLError: 23, ReadTimeout: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -38,7 +38,7 @@
     },
     {
       "source_id": "andhra-board",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "andhra-university",
@@ -46,7 +46,7 @@
     },
     {
       "source_id": "ap-police",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-psc",
@@ -58,7 +58,7 @@
     },
     {
       "source_id": "appsc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "apsc",
@@ -225,10 +225,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-rrb-xv",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "iiser-admissions",
       "error_type": "SSLError"
     },
@@ -267,6 +263,10 @@
     {
       "source_id": "indian-navy-jobs",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "indiapost-recruitment",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "jadavpur-university",
@@ -469,10 +469,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "rbi-opportunities",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "resultbharat-syllabus",
       "error_type": "HTTPError"
     },
@@ -606,7 +602,7 @@
     },
     {
       "source_id": "telangana-board",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "telangana-results",
