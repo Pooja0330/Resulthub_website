@@ -1163,10 +1163,10 @@
     {
       "id": "upsc-recruitment",
       "name": "UPSC recruitment notices",
-      "url": "https://www.upsc.gov.in/recruitment-tests/notice/",
+      "url": "https://cms.upsc.gov.in/recruitment-tests/notice/",
       "kind": "html",
       "allowed_hosts": [
-        "upsc.gov.in"
+        "cms.upsc.gov.in"
       ],
       "categories": [
         "result",
@@ -1177,7 +1177,7 @@
       ],
       "enabled": true,
       "last_reviewed": "2026-11-29",
-      "coverage_note": "Official UPSC recruitment-test notices listing; verified as the current notice table.",
+      "coverage_note": "Official UPSC CMS recruitment test notice table with upload dates and linked documents.",
       "exam_category": "UPSC / Central Recruitment",
       "discover_listing_pages": true
     },
@@ -3202,10 +3202,10 @@
     {
       "id": "upsc-active-exams",
       "name": "UPSC Active Examinations",
-      "url": "https://www.upsc.gov.in/active-examinations/",
+      "url": "https://cms.upsc.gov.in/active-examinations/",
       "kind": "html",
       "allowed_hosts": [
-        "upsc.gov.in"
+        "cms.upsc.gov.in"
       ],
       "categories": [
         "result",
@@ -3218,7 +3218,7 @@
       ],
       "enabled": true,
       "last_reviewed": "2026-11-29",
-      "coverage_note": "Official active-examinations list; covers UPSC civil services, NDA, CDS, CAPF, engineering, medical and other examinations.",
+      "coverage_note": "Official UPSC CMS active examinations mirror; covers active and upcoming examinations and linked documents.",
       "exam_category": "UPSC / Central Recruitment",
       "discover_listing_pages": true
     },
@@ -4441,10 +4441,10 @@
     {
       "id": "upsc-exam-calendar",
       "name": "UPSC Annual Examination Calendar",
-      "url": "https://www.upsc.gov.in/examination-calendar/",
+      "url": "https://cms.upsc.gov.in/examination-calendar/",
       "kind": "html",
       "allowed_hosts": [
-        "upsc.gov.in"
+        "cms.upsc.gov.in"
       ],
       "categories": [
         "result",
@@ -4457,7 +4457,7 @@
       ],
       "enabled": true,
       "last_reviewed": "2026-11-29",
-      "coverage_note": "Official UPSC annual exam calendar; covers Civil Services Preliminary and Main, NDA, CDS, CAPF, Engineering Services and other scheduled examinations.",
+      "coverage_note": "Official UPSC CMS examination calendar; covers forthcoming notification dates, commencement dates and annual calendar documents.",
       "exam_category": "UPSC / Central Recruitment",
       "discover_listing_pages": true
     },
@@ -7214,67 +7214,6 @@
       "discovery_only": true,
       "max_new": 40,
       "reporting_policy": "unverified_until_official"
-    },
-    {
-      "id": "upsc-cms-active-exams",
-      "name": "UPSC CMS Active Examinations",
-      "url": "https://cms.upsc.gov.in/active-examinations/",
-      "kind": "html",
-      "allowed_hosts": [
-        "cms.upsc.gov.in"
-      ],
-      "categories": [
-        "result",
-        "notification",
-        "admit_card",
-        "answer_key",
-        "merit_list",
-        "cutoff",
-        "exam_schedule"
-      ],
-      "enabled": true,
-      "discover_listing_pages": true,
-      "exam_category": "UPSC / Central Recruitment",
-      "last_reviewed": "2026-11-29",
-      "coverage_note": "Official UPSC CMS active examinations mirror; checked for active and upcoming exam notices and linked documents."
-    },
-    {
-      "id": "upsc-cms-exam-calendar",
-      "name": "UPSC CMS Examination Calendar",
-      "url": "https://cms.upsc.gov.in/examination-calendar/",
-      "kind": "html",
-      "allowed_hosts": [
-        "cms.upsc.gov.in"
-      ],
-      "categories": [
-        "notification",
-        "exam_schedule"
-      ],
-      "enabled": true,
-      "discover_listing_pages": true,
-      "exam_category": "UPSC / Central Recruitment",
-      "last_reviewed": "2026-11-29",
-      "coverage_note": "Official UPSC CMS examination calendar; includes notification dates, commencement dates and annual calendar documents."
-    },
-    {
-      "id": "upsc-cms-recruitment-notices",
-      "name": "UPSC CMS Recruitment Test Notices",
-      "url": "https://cms.upsc.gov.in/recruitment-tests/notice/",
-      "kind": "html",
-      "allowed_hosts": [
-        "cms.upsc.gov.in"
-      ],
-      "categories": [
-        "notification",
-        "result",
-        "merit_list",
-        "exam_schedule"
-      ],
-      "enabled": true,
-      "discover_listing_pages": true,
-      "exam_category": "UPSC / Central Recruitment",
-      "last_reviewed": "2026-11-29",
-      "coverage_note": "Official UPSC CMS recruitment test notice table with upload dates and linked documents."
     },
     {
       "id": "upsc-cms-advertisements",
