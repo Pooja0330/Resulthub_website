@@ -391,40 +391,39 @@ function dedupeVisibleItems(items, options={}){
   return true;
  });
 }
+const searchTextCache = new WeakMap();
+function normalizeSearchText(value){
+ return String(value||"").toLocaleLowerCase().normalize("NFKC").replace(/[’']/g," ").replace(/[^\\p{L}\\p{M}\\p{N}]+/gu," ").trim().replace(/\\s+/g," ");
+}
+function searchableText(item){
+ if(!item||typeof item!=="object")return "";
+ const cached=searchTextCache.get(item);
+ if(cached!==undefined)return cached;
+ const hay=normalizeSearchText([
+  item.title,item.exam,item.exam_name,item.exam_title,item.post_name,item.department,item.organization,
+  item.source_name,item.authority,item.description,item.summary,item.keywords,item.tags,item.aliases,
+  item.state,item.region,item.category,item.exam_category,item.notification_type,inferredFamily(item),
+  item.source_id,item.url,item.official_url,item.source_url,item.published,item.exam_year,
+  mainPriority(item)===0?"government exams government exam govt exams central government state government":""
+ ].flat(Infinity).join(" "));
+ searchTextCache.set(item,hay);
+ return hay;
+}
 function filteredItems(){
- const rawQuery=$("#q").value.trim();
- const normalizeSearch=value=>String(value||"").toLocaleLowerCase().normalize("NFKC").replace(/[’']/g," ").replace(/[^\p{L}\p{M}\p{N}]+/gu," ").trim().replace(/\s+/g," ");
- const terms=normalizeSearch(rawQuery).split(" ").filter(Boolean);
+ const terms=normalizeSearchText($("#q").value).split(" ").filter(Boolean);
  const c=$("#category").value, ec=$("#examCategory").value, r=$("#region").value, y=$("#examYear").value;
  const base=dedupeVisibleItems(allItems.filter(x=>!isPibItem(x))).filter(x=>{
   const family=inferredFamily(x);
-  // Search every useful field supplied by a source, not just the visible headline.
-  // Different exam authorities use different names and abbreviations for the same notice.
-  const hay=normalizeSearch([
-   x.title,x.exam,x.exam_name,x.exam_title,x.post_name,x.department,x.organization,
-   x.source_name,x.authority,x.description,x.summary,x.keywords,x.tags,x.aliases,
-   x.state,x.region,x.category,x.exam_category,x.notification_type,family,
-   x.source_id,x.url,x.official_url,x.source_url,x.published,x.exam_year,mainPriority(x)===0?"government exams government exam govt exams central government state government":""
-  ].flat(Infinity).join(" "));
   const itemState=stateForItem(x), stateFilter=selectedState||selectedRegion||r, year=recordYear(x);
   const effectiveStateFilter=stateFilter==="All India"?"":stateFilter;
   return (!c||x.category===c)&&(ec==="government-exams"?mainPriority(x)===0:(!ec||family===ec))&&(!effectiveStateFilter||itemState===effectiveStateFilter)&&(!y||(y==="unknown"?!year:year===y))&&browseMatches(x,selectedBrowse);
  });
- const searchable=base.map(item=>{
-  const hay=normalizeSearch([
-   item.title,item.exam,item.exam_name,item.exam_title,item.post_name,item.department,item.organization,
-   item.source_name,item.authority,item.description,item.summary,item.keywords,item.tags,item.aliases,
-   item.state,item.region,item.category,item.exam_category,item.notification_type,inferredFamily(item),
-   item.source_id,item.url,item.official_url,item.source_url,item.published,item.exam_year,mainPriority(item)===0?"government exams government exam govt exams central government state government":""
-  ].flat(Infinity).join(" "));
-  return {item,hay};
- });
- // Prefer records containing every search word. If that produces no result,
- // fall back to records matching at least one word instead of showing a blank page.
+ const searchable=base.map(item=>({item,hay:searchableText(item)}));
+ // Prefer records containing every search word; if none match, show partial matches.
  const exact=searchable.filter(row=>!terms.length||terms.every(term=>row.hay.includes(term)));
  const matches=exact.length?exact:searchable.filter(row=>terms.some(term=>row.hay.includes(term)));
  const list=matches.map(row=>row.item);
- if($("#sort").value==="title") list.sort((a,b)=>(a.title||"").localeCompare(b.title||""));
+ if($("#sort").value==="title")list.sort((a,b)=>(a.title||"").localeCompare(b.title||""));
  else list.sort((a,b)=>Math.max(updateTimeValue(b),b.telegram_sent_at?new Date(b.telegram_sent_at).getTime()||0:0)-Math.max(updateTimeValue(a),a.telegram_sent_at?new Date(a.telegram_sent_at).getTime()||0:0)||mainPriority(a)-mainPriority(b));
  return list;
 }
@@ -602,17 +601,32 @@ function clearUpdateFilters(){
  $("#category").value="";$("#examCategory").value="";$("#region").value="";$("#examYear").value="";
  selectedState="";selectedRegion="";selectedBrowse="";
 }
+let searchInputTimer=0;
 function runSearch(scroll=true){
+ if(searchInputTimer)clearTimeout(searchInputTimer);
  const term=$("#q").value.trim();clearUpdateFilters();
+ if(latestSearchInput)latestSearchInput.value=term;
  if(quickSearch)quickSearch.value=term;
  filterQuickExams(term);page=1;render(true);
  if(scroll)$("#updates").scrollIntoView({behavior:"smooth",block:"start"});
 }
 const latestSearchInput=$("#latestSearchInput");
+function scheduleSearchInput(value){
+ $("#q").value=value;
+ if(latestSearchInput)latestSearchInput.value=value;
+ if(quickSearch)quickSearch.value=value;
+ if(searchInputTimer)clearTimeout(searchInputTimer);
+ searchInputTimer=setTimeout(()=>{
+  clearUpdateFilters();
+  filterQuickExams(value);
+  page=1;
+  render(true);
+ },140);
+}
 $("#searchForm").addEventListener("submit",e=>{e.preventDefault();runSearch(true)});
 $("#latestSearchForm")?.addEventListener("submit",e=>{e.preventDefault();$("#q").value=latestSearchInput.value;runSearch(false);$("#updatesList").scrollIntoView({behavior:"smooth",block:"start"});});
-$("#q").addEventListener("input",()=>{if(latestSearchInput)latestSearchInput.value=$("#q").value;clearUpdateFilters();if(quickSearch)quickSearch.value=$("#q").value;filterQuickExams($("#q").value);page=1;render(true)});
-latestSearchInput?.addEventListener("input",()=>{$("#q").value=latestSearchInput.value;clearUpdateFilters();if(quickSearch)quickSearch.value=latestSearchInput.value;filterQuickExams(latestSearchInput.value);page=1;render(true)});
+$("#q").addEventListener("input",()=>scheduleSearchInput($("#q").value));
+latestSearchInput?.addEventListener("input",()=>scheduleSearchInput(latestSearchInput.value));
  $("#q").addEventListener("keydown",event=>{if(event.key==="Enter"){event.preventDefault();runSearch(true);}});
 ["category","examCategory","region","sort","examYear"].forEach(id=>$("#"+id).addEventListener("change",()=>{if(id==="region"){const v=$("#region").value;selectedState=STATE_NAMES.includes(v)?v:"";selectedRegion=v==="Central"?"Central":"";}page=1;render()}));
  $("#clearFilters")?.addEventListener("click",()=>{$("#q").value="";$("#quickExamSearch").value="";$("#category").value="";$("#examCategory").value="";$("#region").value="";$("#examYear").value="";$("#sort").value="new";selectedState="";selectedRegion="";selectedBrowse="";filterQuickExams("");page=1;render();$("#updates").scrollIntoView({behavior:"smooth",block:"start"});});
