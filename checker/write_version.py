@@ -19,7 +19,7 @@ DATA = ROOT / "site" / "data"
 def main():
     digest = hashlib.sha1()
     count = 0
-    for name in ("results.json", "pib-news.json"):
+    for name in ("results.json",):
         path = DATA / name
         raw = path.read_bytes() if path.exists() else b""
         digest.update(raw)
