@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-11-28T22:43:46.124808+00:00",
-  "scan_started_at": "2026-11-28T22:35:01.459455+00:00",
+  "last_checked_at": "2026-11-28T22:53:22.612846+00:00",
+  "scan_started_at": "2026-11-28T22:44:35.709437+00:00",
   "sources_enabled": 303,
   "sources_succeeded": 172,
   "sources_failed": 131,
   "new_candidates": 0,
-  "recovered_records": 417,
+  "recovered_records": 410,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 558,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 91, ConnectionError: 27, SSLError: 22, HTTPError: 21",
+  "failure_types": "ConnectTimeout: 90, ConnectionError: 28, SSLError: 22, HTTPError: 21",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -210,14 +210,10 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ibps-calendar",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-po-mt",
       "error_type": "SSLError"
     },
     {
@@ -426,6 +422,10 @@
     },
     {
       "source_id": "osmania-university",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "osssc",
       "error_type": "SSLError"
     },
     {
