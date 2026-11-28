@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-11-28T20:26:02.069771+00:00",
-  "scan_started_at": "2026-11-28T20:16:10.077684+00:00",
+  "last_checked_at": "2026-11-28T20:36:02.151671+00:00",
+  "scan_started_at": "2026-11-28T20:26:56.600978+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 167,
-  "sources_failed": 136,
+  "sources_succeeded": 166,
+  "sources_failed": 137,
   "new_candidates": 0,
-  "recovered_records": 410,
+  "recovered_records": 401,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 558,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 91, ConnectionError: 28, HTTPError: 24, SSLError: 22, ReadTimeout: 1",
+  "failure_types": "ConnectTimeout: 91, ConnectionError: 28, HTTPError: 24, SSLError: 22, ReadTimeout: 2",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -261,7 +261,7 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "indiapost-recruitment",
+      "source_id": "indiapost-gds",
       "error_type": "ReadTimeout"
     },
     {
@@ -459,6 +459,10 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rajasthan-university",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "rajeduboard",
