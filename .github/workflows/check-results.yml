@@ -149,7 +149,7 @@ jobs:
           MAX_PUBLIC_ALERTS_PER_RUN: "10"
         run: python checker/check.py
 
-      # Rebuild even if PIB failed: new exam notices need their pages, hubs and sitemap too.
+      # Rebuild SEO pages for the latest exam notices, hubs and sitemap.
       - name: Rebuild SEO pages
         if: always()
         run: python checker/build_seo_pages.py
