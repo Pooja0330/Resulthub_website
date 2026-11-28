@@ -511,6 +511,37 @@ class CheckerSafetyTests(unittest.TestCase):
             self.assertEqual(get_with_retries("https://example.gov.in/").status_code, 200)
             self.assertEqual(mocked.call_count, 2)
 
+    def test_retries_transient_http_503_before_success(self):
+        from unittest.mock import patch
+        import requests
+
+        busy = requests.Response()
+        busy.status_code = 503
+        busy.headers["Retry-After"] = "1"
+        good = requests.Response()
+        good.status_code = 200
+        good._content = b"ok"
+        with patch("check.requests.get", side_effect=[busy, good]) as mocked, patch("check.time.sleep"):
+            self.assertEqual(get_with_retries("https://example.gov.in/").status_code, 200)
+            self.assertEqual(mocked.call_count, 2)
+
+    def test_retries_transient_connection_failure_three_times(self):
+        from unittest.mock import patch
+        import requests
+
+        with patch(
+            "check.requests.get",
+            side_effect=[
+                requests.ConnectionError("connection reset 1"),
+                requests.Timeout("timed out 2"),
+                requests.ConnectionError("connection reset 3"),
+            ],
+        ) as mocked, patch("check.time.sleep"):
+            with self.assertRaises(requests.ConnectionError):
+                get_with_retries("https://example.gov.in/")
+            self.assertEqual(mocked.call_count, 3)
+
+
     def test_source_timeout_is_bounded_for_scheduled_scans(self):
         from unittest.mock import patch
         import requests
