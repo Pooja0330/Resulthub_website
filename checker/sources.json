@@ -7214,6 +7214,84 @@
       "discovery_only": true,
       "max_new": 40,
       "reporting_policy": "unverified_until_official"
+    },
+    {
+      "id": "upsc-cms-active-exams",
+      "name": "UPSC CMS Active Examinations",
+      "url": "https://cms.upsc.gov.in/active-examinations/",
+      "kind": "html",
+      "allowed_hosts": [
+        "cms.upsc.gov.in"
+      ],
+      "categories": [
+        "result",
+        "notification",
+        "admit_card",
+        "answer_key",
+        "merit_list",
+        "cutoff",
+        "exam_schedule"
+      ],
+      "enabled": true,
+      "discover_listing_pages": true,
+      "exam_category": "UPSC / Central Recruitment",
+      "last_reviewed": "2026-11-29",
+      "coverage_note": "Official UPSC CMS active examinations mirror; checked for active and upcoming exam notices and linked documents."
+    },
+    {
+      "id": "upsc-cms-exam-calendar",
+      "name": "UPSC CMS Examination Calendar",
+      "url": "https://cms.upsc.gov.in/examination-calendar/",
+      "kind": "html",
+      "allowed_hosts": [
+        "cms.upsc.gov.in"
+      ],
+      "categories": [
+        "notification",
+        "exam_schedule"
+      ],
+      "enabled": true,
+      "discover_listing_pages": true,
+      "exam_category": "UPSC / Central Recruitment",
+      "last_reviewed": "2026-11-29",
+      "coverage_note": "Official UPSC CMS examination calendar; includes notification dates, commencement dates and annual calendar documents."
+    },
+    {
+      "id": "upsc-cms-recruitment-notices",
+      "name": "UPSC CMS Recruitment Test Notices",
+      "url": "https://cms.upsc.gov.in/recruitment-tests/notice/",
+      "kind": "html",
+      "allowed_hosts": [
+        "cms.upsc.gov.in"
+      ],
+      "categories": [
+        "notification",
+        "result",
+        "merit_list",
+        "exam_schedule"
+      ],
+      "enabled": true,
+      "discover_listing_pages": true,
+      "exam_category": "UPSC / Central Recruitment",
+      "last_reviewed": "2026-11-29",
+      "coverage_note": "Official UPSC CMS recruitment test notice table with upload dates and linked documents."
+    },
+    {
+      "id": "upsc-cms-advertisements",
+      "name": "UPSC CMS Recruitment Advertisements",
+      "url": "https://cms.upsc.gov.in/advertisements/",
+      "kind": "html",
+      "allowed_hosts": [
+        "cms.upsc.gov.in"
+      ],
+      "categories": [
+        "notification"
+      ],
+      "enabled": true,
+      "discover_listing_pages": true,
+      "exam_category": "UPSC / Central Recruitment",
+      "last_reviewed": "2026-11-29",
+      "coverage_note": "Official UPSC CMS active recruitment advertisements with application links and downloadable notices."
     }
   ]
 }
