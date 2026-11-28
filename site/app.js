@@ -1,11 +1,8 @@
 const $ = s => document.querySelector(s);
 let allItems = [];
-let pibItems = [];
 let lastStatus = null;
 let resultsFeedInitialized = false;
-let pibFeedInitialized = false;
 const knownResultKeys = new Set();
-const knownPibKeys = new Set();
 
 function detailPageUrl(item){
  const id=String(item?.id||"").trim();
@@ -511,7 +508,6 @@ function render(fastSearch=false){
  }
  renderFeatured();
   renderPriorityExamAlerts();
-  renderPibNews();
  }catch(error){console.error("GoResultHub render failed:",error);const count=$("#count"),list=$("#updatesList");if(count)count.textContent="Display error";if(list)list.innerHTML='<div class="empty">Updates were downloaded but could not be displayed. Please refresh the page or use Retry loading updates.</div>';}
 }
 async function loadStatus(){
@@ -546,7 +542,7 @@ async function loadResults(){
    for(const item of data){
     const key=feedItemKey(item);
     if(!key)continue;
-    if(resultsFeedInitialized&&!knownResultKeys.has(key)&&!isPibItem(item)&&item.archive!==true)freshExamItems.push(item);
+    if(resultsFeedInitialized&&!knownResultKeys.has(key)&&item.archive!==true)freshExamItems.push(item);
     knownResultKeys.add(key);
    }
    allItems=current2026Items(cleanResults(data));
@@ -565,28 +561,6 @@ async function loadResults(){
  })();
  return resultsRequest;
 }
-async function loadPibResults(){
- try{
-  const r=await fetch("data/pib-news.json?v="+Date.now(),{cache:"no-store"});
-  if(!r.ok)throw new Error("PIB feed unavailable");
-  const data=await r.json();
-  if(!Array.isArray(data))throw new Error("Invalid PIB feed");
-  const freshPibItems=[];
-  for(const item of data){
-   const key=feedItemKey(item);
-   if(!key)continue;
-   if(pibFeedInitialized&&!knownPibKeys.has(key)&&item.archive!==true)freshPibItems.push(item);
-   knownPibKeys.add(key);
-  }
-  pibItems=data;
-  renderPibNews();
-  if(pibFeedInitialized&&freshPibItems.length)showLiveFeedToast(freshPibItems[0],"pib",freshPibItems.length);
-  pibFeedInitialized=true;
- }catch(error){
-  console.error("GoResultHub independent PIB feed failed:",error);
-  // Keep the independent feed's last successful in-memory view on temporary network errors.
- }
-}
 let lastFeedHash="",lastResultsOk=false,refreshTick=0;
 async function readFeedVersion(){
  try{
@@ -604,7 +578,7 @@ async function refresh(){
  const version=await readFeedVersion();
  const changed=!version||version.hash!==lastFeedHash||!lastResultsOk;
  const jobs=[];
- if(changed){jobs.push(loadResults(),loadPibResults())}
+ if(changed){jobs.push(loadResults())}
  if(changed||refreshTick%9===0||!lastStatus)jobs.push(loadStatus());
  await Promise.all(jobs);
  if(version&&lastResultsOk)lastFeedHash=version.hash;
