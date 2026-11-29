@@ -1,9 +1,9 @@
 {
-  "last_checked_at": "2026-11-29T13:35:30.887496+00:00",
-  "scan_started_at": "2026-11-29T13:25:15.334040+00:00",
+  "last_checked_at": "2026-11-29T13:45:12.246033+00:00",
+  "scan_started_at": "2026-11-29T13:36:25.669215+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 173,
-  "sources_failed": 130,
+  "sources_succeeded": 170,
+  "sources_failed": 133,
   "new_candidates": 0,
   "recovered_records": 414,
   "telegram_posts_sent": 0,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 90, ConnectionError: 27, SSLError: 22, HTTPError: 21",
+  "failure_types": "ConnectTimeout: 90, ConnectionError: 27, SSLError: 22, HTTPError: 21, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -255,6 +255,14 @@
     {
       "source_id": "indian-navy-jobs",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "indiapost-gds",
+      "error_type": "ReadTimeout"
+    },
+    {
+      "source_id": "indiapost-recruitment",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "jadavpur-university",
@@ -571,6 +579,10 @@
     {
       "source_id": "sikkim-psc",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "sikkim-university",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "tamilnadu-board-official",
