@@ -1,6 +1,6 @@
 {
-  "last_checked_at": "2026-11-29T01:03:44.953977+00:00",
-  "scan_started_at": "2026-11-29T00:54:56.628995+00:00",
+  "last_checked_at": "2026-11-29T01:11:33.833388+00:00",
+  "scan_started_at": "2026-11-29T01:04:30.555309+00:00",
   "sources_enabled": 303,
   "sources_succeeded": 171,
   "sources_failed": 132,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 91, ConnectionError: 28, SSLError: 22, HTTPError: 21",
+  "failure_types": "ConnectTimeout: 91, ConnectionError: 27, SSLError: 22, HTTPError: 21, ReadTimeout: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -106,7 +106,7 @@
     },
     {
       "source_id": "calicut-university",
-      "error_type": "ConnectTimeout"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "cbse-previous-years-results",
@@ -214,7 +214,7 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ibps-calendar",
