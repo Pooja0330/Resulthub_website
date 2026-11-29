@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-11-29T20:07:59.203727+00:00",
-  "scan_started_at": "2026-11-29T20:01:48.604671+00:00",
+  "last_checked_at": "2026-11-29T20:18:20.293126+00:00",
+  "scan_started_at": "2026-11-29T20:08:48.471415+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 173,
-  "sources_failed": 130,
+  "sources_succeeded": 170,
+  "sources_failed": 133,
   "new_candidates": 0,
-  "recovered_records": 403,
+  "recovered_records": 391,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 558,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 91, ConnectionError: 27, SSLError: 23, HTTPError: 19",
+  "failure_types": "ConnectTimeout: 92, ConnectionError: 27, SSLError: 23, HTTPError: 21",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -138,6 +138,10 @@
     },
     {
       "source_id": "cisce-results",
+      "error_type": "HTTPError"
+    },
+    {
+      "source_id": "coal-india-careers",
       "error_type": "HTTPError"
     },
     {
@@ -321,6 +325,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "mat-aima",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "merchant-navy-imu",
       "error_type": "SSLError"
     },
@@ -442,6 +450,10 @@
     },
     {
       "source_id": "rajasthan-rssb",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rajasthan-university",
       "error_type": "ConnectTimeout"
     },
     {
