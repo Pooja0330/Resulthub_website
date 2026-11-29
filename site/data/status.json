@@ -1,9 +1,9 @@
 {
-  "last_checked_at": "2026-11-29T20:35:12.417893+00:00",
-  "scan_started_at": "2026-11-29T20:25:31.303714+00:00",
+  "last_checked_at": "2026-11-29T20:42:19.511772+00:00",
+  "scan_started_at": "2026-11-29T20:35:59.162138+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 169,
-  "sources_failed": 134,
+  "sources_succeeded": 168,
+  "sources_failed": 135,
   "new_candidates": 0,
   "recovered_records": 391,
   "telegram_posts_sent": 0,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 90, ConnectionError: 29, SSLError: 23, HTTPError: 22",
+  "failure_types": "ConnectTimeout: 92, ConnectionError: 27, SSLError: 24, HTTPError: 21, ReadTimeout: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -210,7 +210,7 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ibps-calendar",
@@ -218,6 +218,10 @@
     },
     {
       "source_id": "ibps-rrb",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-spl-xvi",
       "error_type": "SSLError"
     },
     {
@@ -259,6 +263,10 @@
     {
       "source_id": "indian-navy-jobs",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "indiapost-recruitment",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "jadavpur-university",
@@ -454,7 +462,7 @@
     },
     {
       "source_id": "rajasthan-university",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rajeduboard",
@@ -627,10 +635,6 @@
     {
       "source_id": "uppsc",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "upsc-online-ora",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "upsc-written-results-archive",
