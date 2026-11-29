@@ -1,9 +1,9 @@
 {
-  "last_checked_at": "2026-11-29T12:27:22.207390+00:00",
-  "scan_started_at": "2026-11-29T12:17:30.417733+00:00",
+  "last_checked_at": "2026-11-29T12:33:37.804811+00:00",
+  "scan_started_at": "2026-11-29T12:28:04.207722+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 173,
-  "sources_failed": 130,
+  "sources_succeeded": 169,
+  "sources_failed": 134,
   "new_candidates": 0,
   "recovered_records": 402,
   "telegram_posts_sent": 0,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 90, ConnectionError: 27, SSLError: 23, HTTPError: 20",
+  "failure_types": "ConnectTimeout: 93, ConnectionError: 27, SSLError: 23, HTTPError: 20, ReadTimeout: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -106,7 +106,7 @@
     },
     {
       "source_id": "calicut-university",
-      "error_type": "ConnectTimeout"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "cbse-previous-years-results",
@@ -155,6 +155,14 @@
     {
       "source_id": "coast-guard-recruitment",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "columbia-ciet-raipur",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "columbia-institute-pharmacy-raipur",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "drdo-careers",
@@ -213,6 +221,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "ibps-careers",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "ibps-rrb",
       "error_type": "SSLError"
     },
@@ -259,6 +271,10 @@
     {
       "source_id": "jadavpur-university",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "jharkhand-psc",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "jkbose",
@@ -421,10 +437,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "osssc",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "patna-university",
       "error_type": "SSLError"
     },
@@ -570,6 +582,10 @@
     },
     {
       "source_id": "sikkim-psc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "sikkim-university",
       "error_type": "ConnectTimeout"
     },
     {
