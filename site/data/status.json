@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-11-29T22:04:57.695825+00:00",
-  "scan_started_at": "2026-11-29T21:58:11.734541+00:00",
+  "last_checked_at": "2026-11-29T22:15:42.909334+00:00",
+  "scan_started_at": "2026-11-29T22:05:54.450936+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 173,
-  "sources_failed": 130,
+  "sources_succeeded": 169,
+  "sources_failed": 134,
   "new_candidates": 0,
-  "recovered_records": 400,
+  "recovered_records": 397,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 558,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 89, ConnectionError: 28, SSLError: 24, HTTPError: 19",
+  "failure_types": "ConnectTimeout: 90, ConnectionError: 29, SSLError: 24, HTTPError: 21",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -141,6 +141,10 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "coal-india-careers",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "coast-guard-home",
       "error_type": "SSLError"
     },
@@ -206,14 +210,18 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "ibps",
-      "error_type": "SSLError"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ibps-calendar",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-csa-xvi",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ibps-recruitment",
       "error_type": "SSLError"
     },
     {
@@ -325,6 +333,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "mat-aima",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "merchant-navy-imu",
       "error_type": "SSLError"
     },
@@ -346,6 +358,10 @@
     },
     {
       "source_id": "mppsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "mumbai-university",
       "error_type": "ConnectTimeout"
     },
     {
