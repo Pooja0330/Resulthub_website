@@ -1,6 +1,10 @@
 name: Update PIB News
 
 on:
+  schedule:
+    # PIB has its own independent 10-minute schedule.
+    - cron: '7-57/10 * * * *'
+      timezone: 'Asia/Kolkata'
   workflow_dispatch:
 
 permissions:
@@ -9,7 +13,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: goresult-hub-publish-queue
+  group: goresult-hub-publish-queue-ubuntu-v2
   cancel-in-progress: false
 
 jobs:
