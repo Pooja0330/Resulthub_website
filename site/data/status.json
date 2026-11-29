@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-11-29T09:22:23.336893+00:00",
-  "scan_started_at": "2026-11-29T09:13:29.816806+00:00",
+  "last_checked_at": "2026-11-29T09:28:13.140747+00:00",
+  "scan_started_at": "2026-11-29T09:23:08.868919+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 172,
-  "sources_failed": 131,
+  "sources_succeeded": 171,
+  "sources_failed": 132,
   "new_candidates": 0,
-  "recovered_records": 402,
+  "recovered_records": 401,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 558,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 90, ConnectionError: 28, SSLError: 23, HTTPError: 20",
+  "failure_types": "ConnectTimeout: 90, ConnectionError: 27, SSLError: 24, HTTPError: 20, ReadTimeout: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -209,11 +209,11 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "ibps",
+      "source_id": "ibps-calendar",
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-calendar",
+      "source_id": "ibps-csa-xvi",
       "error_type": "SSLError"
     },
     {
@@ -361,6 +361,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "nagaland-psc",
+      "error_type": "ReadTimeout"
+    },
+    {
       "source_id": "naval-coastguard-jobs",
       "error_type": "SSLError"
     },
@@ -425,6 +429,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "osssc",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "patna-university",
       "error_type": "SSLError"
     },
@@ -443,10 +451,6 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rajasthan-university",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "rajeduboard",
