@@ -2,6 +2,10 @@
 name: Check Exam Results
 
 on:
+  schedule:
+    # Offset from the top of the hour to reduce GitHub schedule queue delays.
+    - cron: '3-58/5 * * * *'
+      timezone: 'Asia/Kolkata'
   repository_dispatch:
     types: [scan]
   workflow_dispatch:
