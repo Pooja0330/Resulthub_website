@@ -1,9 +1,9 @@
 {
-  "last_checked_at": "2026-11-29T09:04:37.779751+00:00",
-  "scan_started_at": "2026-11-29T08:55:37.985334+00:00",
+  "last_checked_at": "2026-11-29T09:12:37.679506+00:00",
+  "scan_started_at": "2026-11-29T09:05:32.221769+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 173,
-  "sources_failed": 130,
+  "sources_succeeded": 174,
+  "sources_failed": 129,
   "new_candidates": 0,
   "recovered_records": 414,
   "telegram_posts_sent": 0,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 90, ConnectionError: 27, SSLError: 23, HTTPError: 20",
+  "failure_types": "ConnectTimeout: 90, ConnectionError: 27, SSLError: 22, HTTPError: 20",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -210,10 +210,6 @@
     },
     {
       "source_id": "ibps-calendar",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-recent-updates",
       "error_type": "SSLError"
     },
     {
