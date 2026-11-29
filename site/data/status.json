@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-11-29T08:04:31.266276+00:00",
-  "scan_started_at": "2026-11-29T07:56:14.268785+00:00",
+  "last_checked_at": "2026-11-29T08:14:22.004568+00:00",
+  "scan_started_at": "2026-11-29T08:05:23.698475+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 168,
-  "sources_failed": 135,
+  "sources_succeeded": 173,
+  "sources_failed": 130,
   "new_candidates": 0,
-  "recovered_records": 392,
+  "recovered_records": 406,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 558,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 95, ConnectionError: 27, SSLError: 23, HTTPError: 20",
+  "failure_types": "ConnectTimeout: 90, ConnectionError: 27, SSLError: 23, HTTPError: 20",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -157,14 +157,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "columbia-ciet-raipur",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "columbia-institute-pharmacy-raipur",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "drdo-careers",
       "error_type": "ConnectionError"
     },
@@ -269,10 +261,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "jharkhand-psc",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "jkbose",
       "error_type": "ConnectTimeout"
     },
@@ -335,10 +323,6 @@
     {
       "source_id": "mat-aima",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "meghalaya-board",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "merchant-navy-imu",
@@ -586,10 +570,6 @@
     },
     {
       "source_id": "sikkim-psc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "sikkim-university",
       "error_type": "ConnectTimeout"
     },
     {
