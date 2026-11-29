@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-11-29T16:03:19.095310+00:00",
-  "scan_started_at": "2026-11-29T15:54:43.080932+00:00",
+  "last_checked_at": "2026-11-29T16:13:03.197941+00:00",
+  "scan_started_at": "2026-11-29T16:04:09.226750+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 166,
-  "sources_failed": 137,
+  "sources_succeeded": 167,
+  "sources_failed": 136,
   "new_candidates": 0,
-  "recovered_records": 378,
+  "recovered_records": 380,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 558,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 95, ConnectionError: 28, SSLError: 23, HTTPError: 21",
+  "failure_types": "ConnectTimeout: 95, ConnectionError: 27, SSLError: 23, HTTPError: 21",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -218,7 +218,7 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ibps-calendar",
@@ -339,10 +339,6 @@
     {
       "source_id": "mat-aima",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "meghalaya-board",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "merchant-navy-imu",
