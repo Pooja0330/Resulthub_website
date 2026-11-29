@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-11-29T19:07:55.486511+00:00",
-  "scan_started_at": "2026-11-29T18:59:34.945856+00:00",
+  "last_checked_at": "2026-11-29T19:18:39.820252+00:00",
+  "scan_started_at": "2026-11-29T19:08:52.928588+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 166,
-  "sources_failed": 137,
+  "sources_succeeded": 170,
+  "sources_failed": 133,
   "new_candidates": 0,
-  "recovered_records": 386,
+  "recovered_records": 391,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 558,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 96, ConnectionError: 27, SSLError: 22, HTTPError: 21, ReadTimeout: 1",
+  "failure_types": "ConnectTimeout: 91, ConnectionError: 28, SSLError: 23, HTTPError: 21",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -153,14 +153,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "columbia-ciet-raipur",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "columbia-institute-pharmacy-raipur",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "drdo-careers",
       "error_type": "ConnectionError"
     },
@@ -273,10 +265,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "jharkhand-psc",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "jkbose",
       "error_type": "ConnectTimeout"
     },
@@ -339,10 +327,6 @@
     {
       "source_id": "mat-aima",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "meghalaya-board",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "merchant-navy-imu",
@@ -442,7 +426,7 @@
     },
     {
       "source_id": "osssc",
-      "error_type": "ReadTimeout"
+      "error_type": "SSLError"
     },
     {
       "source_id": "patna-university",
@@ -467,6 +451,10 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rajasthan-university",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "rajeduboard",
@@ -594,10 +582,6 @@
     },
     {
       "source_id": "sikkim-psc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "sikkim-university",
       "error_type": "ConnectTimeout"
     },
     {
