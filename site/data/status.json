@@ -1,9 +1,9 @@
 {
-  "last_checked_at": "2026-11-29T21:03:00.850220+00:00",
-  "scan_started_at": "2026-11-29T20:53:41.273004+00:00",
+  "last_checked_at": "2026-11-29T21:10:51.271549+00:00",
+  "scan_started_at": "2026-11-29T21:03:49.191931+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 170,
-  "sources_failed": 133,
+  "sources_succeeded": 171,
+  "sources_failed": 132,
   "new_candidates": 0,
   "recovered_records": 400,
   "telegram_posts_sent": 0,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 91, ConnectionError: 27, SSLError: 24, HTTPError: 21",
+  "failure_types": "ConnectTimeout: 90, ConnectionError: 28, SSLError: 23, HTTPError: 21",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -210,7 +210,7 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ibps-calendar",
@@ -311,10 +311,6 @@
     {
       "source_id": "kurukshetra-university-results-archive",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "lakshadweep-administration",
-      "error_type": "SSLError"
     },
     {
       "source_id": "maha-rojgar",
