@@ -1,6 +1,6 @@
 {
-  "last_checked_at": "2026-11-29T20:00:55.298360+00:00",
-  "scan_started_at": "2026-11-29T19:54:30.206609+00:00",
+  "last_checked_at": "2026-11-29T20:07:59.203727+00:00",
+  "scan_started_at": "2026-11-29T20:01:48.604671+00:00",
   "sources_enabled": 303,
   "sources_succeeded": 173,
   "sources_failed": 130,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 90, ConnectionError: 27, SSLError: 24, HTTPError: 19",
+  "failure_types": "ConnectTimeout: 91, ConnectionError: 27, SSLError: 23, HTTPError: 19",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -213,10 +213,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-careers",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "ibps-rrb",
       "error_type": "SSLError"
     },
@@ -346,6 +342,10 @@
     },
     {
       "source_id": "mppsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "mumbai-university",
       "error_type": "ConnectTimeout"
     },
     {
