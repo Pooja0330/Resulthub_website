@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-11-29T18:21:16.713171+00:00",
-  "scan_started_at": "2026-11-29T18:14:12.414710+00:00",
+  "last_checked_at": "2026-11-29T18:28:31.642559+00:00",
+  "scan_started_at": "2026-11-29T18:22:10.340988+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 171,
-  "sources_failed": 132,
+  "sources_succeeded": 165,
+  "sources_failed": 138,
   "new_candidates": 0,
-  "recovered_records": 396,
+  "recovered_records": 382,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 558,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 91, ConnectionError: 27, SSLError: 23, HTTPError: 21",
+  "failure_types": "ConnectTimeout: 96, ConnectionError: 28, SSLError: 23, HTTPError: 21",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -153,6 +153,14 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "columbia-ciet-raipur",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "columbia-institute-pharmacy-raipur",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "drdo-careers",
       "error_type": "ConnectionError"
     },
@@ -210,7 +218,7 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ibps-calendar",
@@ -263,6 +271,10 @@
     {
       "source_id": "jadavpur-university",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "jharkhand-psc",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "jkbose",
@@ -327,6 +339,10 @@
     {
       "source_id": "mat-aima",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "meghalaya-board",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "merchant-navy-imu",
@@ -557,6 +573,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "rrc-eastern",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "rrc-northern",
       "error_type": "HTTPError"
     },
@@ -578,6 +598,10 @@
     },
     {
       "source_id": "sikkim-psc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "sikkim-university",
       "error_type": "ConnectTimeout"
     },
     {
