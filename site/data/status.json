@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-11-29T18:06:11.059750+00:00",
-  "scan_started_at": "2026-11-29T17:56:23.940050+00:00",
+  "last_checked_at": "2026-11-29T18:13:21.187064+00:00",
+  "scan_started_at": "2026-11-29T18:06:57.704424+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 171,
-  "sources_failed": 132,
+  "sources_succeeded": 168,
+  "sources_failed": 135,
   "new_candidates": 0,
-  "recovered_records": 395,
+  "recovered_records": 390,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 558,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 91, ConnectionError: 27, SSLError: 23, HTTPError: 21",
+  "failure_types": "ConnectTimeout: 91, ConnectionError: 27, SSLError: 24, HTTPError: 21, ReadTimeout: 2",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -217,6 +217,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "ibps-careers",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "ibps-rrb",
       "error_type": "SSLError"
     },
@@ -259,6 +263,10 @@
     {
       "source_id": "indian-navy-jobs",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "indiapost-recruitment",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "jadavpur-university",
@@ -359,6 +367,10 @@
     {
       "source_id": "nabard",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "nagaland-psc",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "naval-coastguard-jobs",
