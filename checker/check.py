@@ -8,6 +8,8 @@ import json
 import time
 import unicodedata
 import hashlib
+import random
+import threading
 from pathlib import Path
 from datetime import datetime, timezone, timedelta
 from urllib.parse import urlparse, urljoin, parse_qsl, urlencode, urlunparse, quote_plus
@@ -27,7 +29,8 @@ TG_RATE_LIMITED = False
 
 TIMEOUT = max(5, min(int(os.getenv("SOURCE_TIMEOUT_SECONDS", "20")), 30))
 # Use moderate concurrency to reduce rate-limits and connection resets across government portals.
-WORKERS = max(1, min(int(os.getenv("SOURCE_WORKERS", "24")), 24))
+WORKERS = max(1, min(int(os.getenv("SOURCE_WORKERS", "12")), 16))
+CHECKER_VERSION = "2026-11-30-source-recovery-v1"
 # Circuit breaker: sources that keep failing (many Indian government sites block
 # or time out requests from GitHub's overseas servers) are parked and retried only
 # every PARK_RETRY_HOURS. Without this, ~130 dead sources each burn 40-60s of
@@ -37,6 +40,29 @@ PARK_RETRY_HOURS = max(1, int(os.getenv("PARK_RETRY_HOURS", "2")))
 MAX_NEW_PER_SOURCE = max(1, min(int(os.getenv("MAX_NEW_PER_SOURCE", "20")), 20))
 MAX_ARCHIVE_PER_SOURCE = max(20, min(int(os.getenv("MAX_ARCHIVE_PER_SOURCE", "250")), 500))
 MAX_AGE_DAYS = 90
+
+HOST_REQUESTS = {}
+HOST_LAST_START = {}
+HOST_REQUESTS_LOCK = threading.Lock()
+
+
+def _request_with_host_limit(url, headers, timeout, verify):
+    """Limit concurrent and burst requests to each official host."""
+    host = (urlparse(url).hostname or "").lower()
+    concurrency = max(1, min(int(os.getenv("SOURCE_HOST_CONCURRENCY", "2")), 4))
+    interval = max(0.0, min(float(os.getenv("SOURCE_HOST_INTERVAL_SECONDS", "0.4")), 3.0))
+    with HOST_REQUESTS_LOCK:
+        gate = HOST_REQUESTS.setdefault(host, threading.BoundedSemaphore(concurrency))
+    with gate:
+        with HOST_REQUESTS_LOCK:
+            now = time.monotonic()
+            next_start = max(now, HOST_LAST_START.get(host, 0.0) + interval)
+            HOST_LAST_START[host] = next_start
+        if next_start > now:
+            time.sleep(next_start - now)
+        return requests.get(url, headers=headers or HEADERS, timeout=timeout,
+                            allow_redirects=True, verify=verify)
+
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -475,19 +501,14 @@ def get_with_retries(url, headers=None):
 
     for attempt in range(attempts):
         try:
-            response = requests.get(
-                url,
-                headers=headers or HEADERS,
-                timeout=timeout,
-                allow_redirects=True,
-                verify=certifi.where(),
-            )
+            response = _request_with_host_limit(url, headers, timeout, certifi.where())
             if response.status_code in retryable_statuses and attempt < attempts - 1:
                 retry_after = response.headers.get("Retry-After", "").strip()
                 try:
                     delay = min(max(float(retry_after), 1.0), 8.0) if retry_after else min(2 ** attempt, 4)
                 except ValueError:
                     delay = min(2 ** attempt, 4)
+                delay += random.uniform(0.1, 0.6)
                 response.close()
                 print(
                     f"Retrying {urlparse(url).hostname} after HTTP "
@@ -503,13 +524,7 @@ def get_with_retries(url, headers=None):
             if attempt == 0 and system_ca:
                 print(f"Retrying TLS verification with system CA bundle for {urlparse(url).hostname}")
                 try:
-                    response = requests.get(
-                        url,
-                        headers=headers or HEADERS,
-                        timeout=timeout,
-                        allow_redirects=True,
-                        verify=system_ca,
-                    )
+                    response = _request_with_host_limit(url, headers, timeout, system_ca)
                     response.raise_for_status()
                     return response
                 except requests.exceptions.SSLError:
@@ -519,7 +534,7 @@ def get_with_retries(url, headers=None):
             last_error = exc
             if attempt >= attempts - 1:
                 raise
-            delay = min(2 ** attempt, 4)
+            delay = min(2 ** attempt, 8) + random.uniform(0.15, 0.75)
             print(
                 f"Retrying {urlparse(url).hostname} after {type(exc).__name__}; "
                 f"attempt {attempt + 2}/{attempts}, wait={delay}s"
@@ -878,7 +893,7 @@ def discover_listing_urls(soup, base_url, hosts, limit=6):
     return [url for _, url in candidates[:max(0, min(limit, 6))]]
 
 
-def fetch_source(source):
+def _fetch_source_single(source):
     name = source.get("name", source.get("id", "Unknown"))
     url = source.get("url", "")
     hosts = source.get("allowed_hosts", [])
@@ -1233,6 +1248,48 @@ def fetch_source(source):
     source_limit = int(source.get("max_new", MAX_ARCHIVE_PER_SOURCE if source.get("historical_archive", False) else MAX_NEW_PER_SOURCE))
     print(f"Source scan {name}: {pages_scanned} official page(s), {len(found)} matching notices")
     return found[:max(1, min(source_limit, 100))]
+
+def fetch_source(source):
+    """Fetch with safe fallbacks restricted to the source's configured official hosts."""
+    primary_url = str(source.get("url", "")).strip()
+    allowed_hosts = source.get("allowed_hosts", [])
+    if not primary_url or not allowed_hosts or not host_allowed(primary_url, allowed_hosts):
+        raise ValueError("Source URL is missing or not allowlisted")
+    candidates = [primary_url]
+    alternates = source.get("alternate_urls", [])
+    if isinstance(alternates, str):
+        alternates = [alternates]
+    candidates.extend(str(value).strip() for value in alternates if str(value).strip())
+    parsed = urlparse(primary_url)
+    if source.get("auto_host_fallback", True):
+        for allowed_host in allowed_hosts:
+            host = str(allowed_host).strip().lower()
+            if host and host != (parsed.hostname or "").lower():
+                candidate = parsed._replace(netloc=host).geturl()
+                if host_allowed(candidate, allowed_hosts):
+                    candidates.append(candidate)
+    attempted, failures = set(), []
+    for candidate in candidates:
+        if candidate in attempted:
+            continue
+        attempted.add(candidate)
+        if not host_allowed(candidate, allowed_hosts):
+            print(f"SKIP unallowlisted fallback for {source.get('id', 'unknown')}")
+            continue
+        candidate_source = dict(source)
+        candidate_source["url"] = candidate
+        try:
+            found = _fetch_source_single(candidate_source)
+            if candidate != primary_url:
+                print(f"SOURCE RECOVERED via configured official host: {source.get('id', source.get('name', 'unknown'))} -> {urlparse(candidate).hostname}")
+            return found
+        except requests.RequestException as exc:
+            failures.append(exc)
+            print(f"SOURCE FALLBACK {source.get('id', source.get('name', 'unknown'))}: {urlparse(candidate).hostname} failed ({type(exc).__name__})")
+    if failures:
+        raise failures[-1]
+    raise ValueError("No valid allowlisted source URL could be attempted")
+
 
 def is_exam_alert_source(source):
     """Keep broad PIB press-release feeds out of the exam-alert pipeline."""
@@ -1623,6 +1680,8 @@ def main():
         record = health.get(str(source.get("id", source.get("name", ""))), {})
         if record.get("status") != "failed":
             return False
+        if record.get("checker_version") != CHECKER_VERSION:
+            return False
         if int(record.get("fail_streak", 0) or 0) < PARK_AFTER_FAILURES:
             return False
         # A source that worked recently is merely flaky, not dead: keep scanning it
@@ -1664,6 +1723,7 @@ def main():
                 successful += 1
                 health[sid] = {
                     "status": "ok",
+                    "checker_version": CHECKER_VERSION,
                     "checked_at": checked_at,
                     "last_ok_at": checked_at,
                     "new_candidates": 0,
@@ -1796,6 +1856,7 @@ def main():
                     if health.get(sid, {}).get("status") == "failed" else 0
                 health[sid] = {
                     "status": "failed",
+                    "checker_version": CHECKER_VERSION,
                     "checked_at": checked_at,
                     "fail_streak": previous_streak + 1,
                     "last_ok_at": health.get(sid, {}).get("last_ok_at", ""),

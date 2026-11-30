@@ -4,7 +4,7 @@ name: Check Exam Results
 on:
   schedule:
     # Offset from the top of the hour to reduce GitHub schedule queue delays.
-    - cron: '3-58/5 * * * *'
+    - cron: '3-58/10 * * * *'
       timezone: 'Asia/Kolkata'
   repository_dispatch:
     types: [scan]
@@ -31,8 +31,9 @@ permissions:
 
 concurrency:
   # New group releases any stale runs queued under the old self-hosted runner.
-  group: goresult-hub-publish-queue-ubuntu-v2
+  group: goresult-hub-publish-queue-ubuntu-v3
   cancel-in-progress: false
+  queue: max
 
 jobs:
   check:
@@ -146,8 +147,10 @@ jobs:
           TG_ADMIN: ${{ secrets.TG_ADMIN }}
           TG_CHANNEL: ${{ secrets.TG_CHANNEL }}
           SOURCE_TIMEOUT_SECONDS: "25"
-          SOURCE_RETRIES: "3"
-          SOURCE_WORKERS: "24"
+          SOURCE_RETRIES: "4"
+          SOURCE_WORKERS: "12"
+          SOURCE_HOST_CONCURRENCY: "2"
+          SOURCE_HOST_INTERVAL_SECONDS: "0.4"
           PARK_AFTER_FAILURES: "3"
           PARK_RETRY_HOURS: "2"
           MAX_NEW_PER_SOURCE: "20"
@@ -315,6 +318,7 @@ jobs:
     concurrency:
       group: goresult-hub-pages-deploy
       cancel-in-progress: false
+      queue: max
     permissions:
       pages: write
       id-token: write

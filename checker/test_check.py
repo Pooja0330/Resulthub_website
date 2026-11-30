@@ -516,6 +516,33 @@ class CheckerSafetyTests(unittest.TestCase):
             self.assertEqual(get_with_retries("https://example.gov.in/").status_code, 200)
             self.assertEqual(mocked.call_count, 2)
 
+    def test_fetch_source_uses_only_allowlisted_host_fallbacks(self):
+        from unittest.mock import patch
+        import requests
+        from check import fetch_source
+        source = {"id": "example", "name": "Example Authority",
+                  "url": "https://www.example.gov.in/notices/",
+                  "allowed_hosts": ["www.example.gov.in", "example.gov.in"]}
+        with patch("check._fetch_source_single", side_effect=[
+            requests.ConnectionError("temporary reset"),
+            [{"title": "SSC Result", "url": "https://example.gov.in/notices/1"}],
+        ]) as mocked:
+            found = fetch_source(source)
+        self.assertEqual(len(found), 1)
+        self.assertEqual(mocked.call_count, 2)
+        self.assertEqual(mocked.call_args_list[1].args[0]["url"], "https://example.gov.in/notices/")
+
+    def test_fetch_source_rejects_unallowlisted_primary_domain(self):
+        from unittest.mock import patch
+        from check import fetch_source
+        source = {"id": "example", "name": "Example Authority",
+                  "url": "https://www.example.gov.in/notices/",
+                  "allowed_hosts": ["example.gov.in"]}
+        with patch("check._fetch_source_single") as mocked:
+            with self.assertRaises(ValueError):
+                fetch_source(source)
+        mocked.assert_not_called()
+
     def test_retries_transient_http_503_before_success(self):
         from unittest.mock import patch
         import requests
