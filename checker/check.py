@@ -1663,6 +1663,20 @@ def main():
     # PIB has its own independent publisher and must never enter the exam-alert queue.
     # Its all-releases feed contains general government press releases, not just exams.
     sources = coalesce_sources_by_url([s for s in registry["sources"] if is_exam_alert_source(s)])
+    # Scheduled fast lane: check a curated set of high-priority official portals
+    # every five minutes. The full registry is still scanned by the slower
+    # scheduled run, manual dispatch, and code-push runs.
+    source_ids_raw = os.getenv("SOURCE_IDS", "").strip()
+    if source_ids_raw:
+        requested_ids = {value.strip() for value in source_ids_raw.split(",") if value.strip()}
+        sources = [source for source in sources if str(source.get("id", "")).strip() in requested_ids]
+        matched_ids = {str(source.get("id", "")).strip() for source in sources}
+        missing_ids = sorted(requested_ids - matched_ids)
+        if missing_ids:
+            print("WARNING: SOURCE_IDS not found in active source registry: " + ", ".join(missing_ids))
+        if not sources:
+            raise SystemExit("SOURCE_IDS did not match any active exam sources; refusing an empty scan.")
+        print(f"Priority scan selected {len(sources)} official sources from SOURCE_IDS.")
     candidates = []
     reported_candidates = []
     historical_candidates = []
