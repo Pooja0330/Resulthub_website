@@ -2,6 +2,7 @@ name: Deploy GoResultHub Website
 
 on:
   # Deployment refresh: redeploy the latest committed site data and static assets.
+# Publish the latest feed commit after checker updates, even if the previous Pages run completed.
 # Deploy only when published site files actually change. The exam checker
   # commits site/data/results.json, and the PIB workflow deploys its own feed.
   # Avoid a second deployment for every successful checker run when no data changed.
