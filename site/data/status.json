@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-11-30T08:04:23.925235+00:00",
-  "scan_started_at": "2026-11-30T07:48:48.459781+00:00",
+  "last_checked_at": "2026-11-30T08:18:41.553789+00:00",
+  "scan_started_at": "2026-11-30T08:05:24.418090+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 183,
-  "sources_failed": 120,
-  "new_candidates": 0,
-  "recovered_records": 408,
-  "telegram_posts_sent": 0,
+  "sources_succeeded": 180,
+  "sources_failed": 123,
+  "new_candidates": 2,
+  "recovered_records": 405,
+  "telegram_posts_sent": 2,
   "alerts_pending": 0,
   "alerts_held_for_review": 560,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 85, ConnectionError: 25, SSLError: 21, HTTPError: 18, ReadTimeout: 1",
+  "failure_types": "ConnectTimeout: 90, ConnectionError: 23, SSLError: 22, HTTPError: 18",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -145,6 +145,14 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "columbia-ciet-raipur",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "columbia-institute-pharmacy-raipur",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "drdo-careers",
       "error_type": "ConnectionError"
     },
@@ -201,8 +209,8 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ignou",
-      "error_type": "ConnectionError"
+      "source_id": "ibps-spl-xvi",
+      "error_type": "SSLError"
     },
     {
       "source_id": "iiser-admissions",
@@ -241,12 +249,12 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "indiapost-recruitment",
-      "error_type": "ReadTimeout"
-    },
-    {
       "source_id": "jadavpur-university",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "jharkhand-psc",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "jkbose",
@@ -410,7 +418,7 @@
     },
     {
       "source_id": "rajasthan-university",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "resultbharat-syllabus",
@@ -534,6 +542,10 @@
     },
     {
       "source_id": "sikkim-psc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "sikkim-university",
       "error_type": "ConnectTimeout"
     },
     {
