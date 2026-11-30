@@ -153,7 +153,7 @@ jobs:
           # Every five minutes, scan the high-priority official portals only.
           # The 30-minute sweep and manual/push runs scan the entire registry.
           SOURCE_IDS: ${{ github.event_name == 'schedule' && github.event.schedule == '2-57/5 * * * *' && 'upsc,upsc-results,ssc,ibps,sbi-careers,rbi-opportunities,nta,nta-notice-board-archive,nta-exam-results,jeemain,neet,cuet,ugcnet,rrb-bbs,rrb-sec,rrb-ahmedabad,rrb-ajmer,rrb-allahabad,rrb-bangalore,rrb-bhopal,rrb-bilaspur,rrb-chennai,rrb-gorakhpur,rrb-guwahati,rrb-kolkata,rrb-mumbai,rrb-patna,rrb-ranchi,cg-vyapam,cgpsc,cgbse,mpbse,mppsc,mpesb' || '' }}
-          SOURCE_TIMEOUT_SECONDS: ${{ github.event.name == 'schedule' && github.event.schedule == '2-57/5 * * * *' && '15' || '25' }}
+          SOURCE_TIMEOUT_SECONDS: ${{ github.event_name == 'schedule' && github.event.schedule == '2-57/5 * * * *' && '15' || '25' }}
           SOURCE_RETRIES: ${{ github.event_name == 'schedule' && github.event.schedule == '2-57/5 * * * *' && '2' || '4' }}
           SOURCE_WORKERS: "16"
           SOURCE_HOST_CONCURRENCY: "2"
