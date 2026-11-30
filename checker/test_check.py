@@ -536,7 +536,7 @@ class CheckerSafetyTests(unittest.TestCase):
         from unittest.mock import patch
         from check import fetch_source
         source = {"id": "example", "name": "Example Authority",
-                  "url": "https://www.example.gov.in/notices/",
+                  "url": "https://www.attacker.gov.in/notices/",
                   "allowed_hosts": ["example.gov.in"]}
         with patch("check._fetch_source_single") as mocked:
             with self.assertRaises(ValueError):
