@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-11-30T02:14:02.855382+00:00",
-  "scan_started_at": "2026-11-30T02:04:48.617433+00:00",
+  "last_checked_at": "2026-11-30T02:24:34.108784+00:00",
+  "scan_started_at": "2026-11-30T02:14:59.565379+00:00",
   "sources_enabled": 303,
   "sources_succeeded": 171,
   "sources_failed": 132,
   "new_candidates": 0,
-  "recovered_records": 400,
+  "recovered_records": 397,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 558,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 90, ConnectionError: 28, SSLError: 23, HTTPError: 20, ReadTimeout: 1",
+  "failure_types": "ConnectTimeout: 91, ConnectionError: 27, SSLError: 23, HTTPError: 21",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -210,7 +210,7 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ibps-calendar",
@@ -434,7 +434,7 @@
     },
     {
       "source_id": "pondicherry-university-old-results",
-      "error_type": "ReadTimeout"
+      "error_type": "HTTPError"
     },
     {
       "source_id": "punjab-psc",
