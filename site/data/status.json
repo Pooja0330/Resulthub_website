@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-11-30T20:53:16.872070+00:00",
-  "scan_started_at": "2026-11-30T20:37:03.268482+00:00",
+  "last_checked_at": "2026-11-30T21:06:17.973227+00:00",
+  "scan_started_at": "2026-11-30T20:54:23.950322+00:00",
   "sources_enabled": 303,
   "sources_succeeded": 181,
   "sources_failed": 122,
   "new_candidates": 0,
-  "recovered_records": 413,
+  "recovered_records": 399,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 560,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 87, ConnectionError: 25, HTTPError: 20, SSLError: 19, ReadTimeout: 1",
+  "failure_types": "ConnectTimeout: 86, ConnectionError: 25, HTTPError: 20, SSLError: 20, ReadTimeout: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -137,10 +137,6 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "coast-guard-home",
       "error_type": "SSLError"
     },
@@ -207,10 +203,6 @@
     {
       "source_id": "ibps-calendar",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-careers",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "ibps-rrb",
@@ -397,6 +389,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "osssc",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "patna-university",
       "error_type": "SSLError"
     },
@@ -421,8 +417,12 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "rajasthan-university",
-      "error_type": "ConnectTimeout"
+      "source_id": "rajeduboard",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "rbi-opportunities",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "resultbharat-syllabus",
