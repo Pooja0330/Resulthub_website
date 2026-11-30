@@ -4,7 +4,11 @@ name: Check Exam Results
 on:
   schedule:
     # Offset from the top of the hour to reduce GitHub schedule queue delays.
-    - cron: '3-58/10 * * * *'
+    # Fast lane: central exam portals, major recruitment bodies and RRBs.
+    - cron: '2-57/5 * * * *'
+      timezone: 'Asia/Kolkata'
+    # Full sweep: all enabled official exam sources.
+    - cron: '7,37 * * * *'
       timezone: 'Asia/Kolkata'
   repository_dispatch:
     types: [scan]
@@ -146,11 +150,14 @@ jobs:
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_ADMIN: ${{ secrets.TG_ADMIN }}
           TG_CHANNEL: ${{ secrets.TG_CHANNEL }}
-          SOURCE_TIMEOUT_SECONDS: "25"
-          SOURCE_RETRIES: "4"
-          SOURCE_WORKERS: "12"
+          # Every five minutes, scan the high-priority official portals only.
+          # The 30-minute sweep and manual/push runs scan the entire registry.
+          SOURCE_IDS: ${{ github.event_name == 'schedule' && github.event.schedule == '2-57/5 * * * *' && 'upsc,upsc-results,ssc,ibps,sbi-careers,rbi-opportunities,nta,nta-notice-board-archive,nta-exam-results,jeemain,neet,cuet,ugcnet,rrb-bbs,rrb-sec,rrb-ahmedabad,rrb-ajmer,rrb-allahabad,rrb-bangalore,rrb-bhopal,rrb-bilaspur,rrb-chennai,rrb-gorakhpur,rrb-guwahati,rrb-kolkata,rrb-mumbai,rrb-patna,rrb-ranchi,cg-vyapam,cgpsc,cgbse,mpbse,mppsc,mpesb' || '' }}
+          SOURCE_TIMEOUT_SECONDS: ${{ github.event.name == 'schedule' && github.event.schedule == '2-57/5 * * * *' && '15' || '25' }}
+          SOURCE_RETRIES: ${{ github.event_name == 'schedule' && github.event.schedule == '2-57/5 * * * *' && '2' || '4' }}
+          SOURCE_WORKERS: "16"
           SOURCE_HOST_CONCURRENCY: "2"
-          SOURCE_HOST_INTERVAL_SECONDS: "0.4"
+          SOURCE_HOST_INTERVAL_SECONDS: "0.25"
           PARK_AFTER_FAILURES: "3"
           PARK_RETRY_HOURS: "2"
           MAX_NEW_PER_SOURCE: "20"
