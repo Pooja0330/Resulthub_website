@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-11-30T17:06:34.894869+00:00",
-  "scan_started_at": "2026-11-30T16:55:39.621330+00:00",
+  "last_checked_at": "2026-11-30T17:23:03.982947+00:00",
+  "scan_started_at": "2026-11-30T17:07:44.744065+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 184,
-  "sources_failed": 119,
+  "sources_succeeded": 182,
+  "sources_failed": 121,
   "new_candidates": 0,
-  "recovered_records": 411,
+  "recovered_records": 405,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 560,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 86, ConnectionError: 22, HTTPError: 20, SSLError: 20, ReadTimeout: 1",
+  "failure_types": "ConnectTimeout: 88, ConnectionError: 23, SSLError: 20, HTTPError: 19, ReadTimeout: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -133,6 +133,10 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "coal-india-careers",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "coast-guard-home",
       "error_type": "SSLError"
     },
@@ -241,10 +245,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "irdai-careers",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "jadavpur-university",
       "error_type": "SSLError"
     },
@@ -329,6 +329,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "mumbai-university",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "nabard",
       "error_type": "ConnectTimeout"
     },
@@ -410,6 +414,10 @@
     },
     {
       "source_id": "rajasthan-rssb",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rajasthan-university",
       "error_type": "ConnectTimeout"
     },
     {
