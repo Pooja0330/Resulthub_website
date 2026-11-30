@@ -1,4 +1,4 @@
-const CACHE_NAME = "goresult-hub-v33-no-pib";
+const CACHE_NAME = "goresult-hub-v34-feed-refresh";
 const DATA_PATHS = ["data/results.json", "data/status.json", "data/version.json"];
 self.addEventListener("install", event => { self.skipWaiting(); });
 self.addEventListener("activate", event => {
