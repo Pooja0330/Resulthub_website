@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-11-30T14:28:02.666342+00:00",
-  "scan_started_at": "2026-11-30T14:17:47.136124+00:00",
+  "last_checked_at": "2026-11-30T14:43:15.731089+00:00",
+  "scan_started_at": "2026-11-30T14:29:02.670374+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 179,
-  "sources_failed": 124,
+  "sources_succeeded": 178,
+  "sources_failed": 125,
   "new_candidates": 1,
-  "recovered_records": 400,
+  "recovered_records": 389,
   "telegram_posts_sent": 1,
   "alerts_pending": 0,
   "alerts_held_for_review": 560,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 90, ConnectionError: 24, SSLError: 20, HTTPError: 18, ReadTimeout: 2",
+  "failure_types": "ConnectTimeout: 90, ConnectionError: 25, SSLError: 20, HTTPError: 19, ReadTimeout: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -197,6 +197,10 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "hpbose-results",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "hpsc",
       "error_type": "ConnectTimeout"
     },
@@ -309,10 +313,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "meghalaya-board",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "merchant-navy-imu",
       "error_type": "SSLError"
     },
@@ -406,7 +406,7 @@
     },
     {
       "source_id": "pondicherry-university-old-results",
-      "error_type": "ReadTimeout"
+      "error_type": "HTTPError"
     },
     {
       "source_id": "punjab-psc",
@@ -426,7 +426,7 @@
     },
     {
       "source_id": "rajasthan-university",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "resultbharat-syllabus",
@@ -526,6 +526,10 @@
     },
     {
       "source_id": "rrb-trivandrum",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rrc-eastern",
       "error_type": "ConnectTimeout"
     },
     {
