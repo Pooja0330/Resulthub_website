@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-11-30T03:36:57.443030+00:00",
-  "scan_started_at": "2026-11-30T03:28:19.778513+00:00",
+  "last_checked_at": "2026-11-30T03:50:21.717408+00:00",
+  "scan_started_at": "2026-11-30T03:41:08.901389+00:00",
   "sources_enabled": 303,
   "sources_succeeded": 171,
   "sources_failed": 132,
   "new_candidates": 0,
-  "recovered_records": 398,
+  "recovered_records": 402,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 558,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 88, ConnectionError: 28, SSLError: 24, HTTPError: 21, ReadTimeout: 1",
+  "failure_types": "ConnectTimeout: 89, ConnectionError: 28, SSLError: 23, HTTPError: 20, ReadTimeout: 2",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -105,6 +105,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "btsc",
+      "error_type": "ReadTimeout"
+    },
+    {
       "source_id": "cbse-previous-years-results",
       "error_type": "ConnectionError"
     },
@@ -151,6 +155,10 @@
     {
       "source_id": "coast-guard-recruitment",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "columbia-institute-pharmacy-raipur",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "drdo-careers",
@@ -206,10 +214,6 @@
     },
     {
       "source_id": "ibps-calendar",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-po-mt",
       "error_type": "SSLError"
     },
     {
@@ -549,10 +553,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "rrc-eastern",
-      "error_type": "ReadTimeout"
-    },
-    {
       "source_id": "rrc-northern",
       "error_type": "HTTPError"
     },
@@ -577,6 +577,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "sikkim-university",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "tamilnadu-board-official",
       "error_type": "SSLError"
     },
@@ -591,10 +595,6 @@
     {
       "source_id": "tnmrbrecruit",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "tnpsc",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "tnresults",
