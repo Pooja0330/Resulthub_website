@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-11-30T22:35:11.920891+00:00",
-  "scan_started_at": "2026-11-30T22:19:58.937396+00:00",
+  "last_checked_at": "2026-11-30T22:48:02.423714+00:00",
+  "scan_started_at": "2026-11-30T22:36:10.984272+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 176,
-  "sources_failed": 127,
+  "sources_succeeded": 182,
+  "sources_failed": 121,
   "new_candidates": 0,
-  "recovered_records": 387,
+  "recovered_records": 410,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 560,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 92, ConnectionError: 25, SSLError: 20, HTTPError: 19, ReadTimeout: 1",
+  "failure_types": "ConnectTimeout: 86, ConnectionError: 25, SSLError: 20, HTTPError: 19, ReadTimeout: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -149,14 +149,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "columbia-ciet-raipur",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "columbia-institute-pharmacy-raipur",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "drdo-careers",
       "error_type": "ConnectionError"
     },
@@ -261,10 +253,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "jharkhand-psc",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "jkbose",
       "error_type": "ConnectTimeout"
     },
@@ -318,10 +306,6 @@
     },
     {
       "source_id": "manipur-board",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "meghalaya-board",
       "error_type": "ConnectTimeout"
     },
     {
@@ -434,10 +418,6 @@
     },
     {
       "source_id": "rajasthan-rssb",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rajasthan-university",
       "error_type": "ConnectTimeout"
     },
     {
@@ -562,10 +542,6 @@
     },
     {
       "source_id": "sikkim-psc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "sikkim-university",
       "error_type": "ConnectTimeout"
     },
     {
