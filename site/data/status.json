@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-11-30T01:49:15.477756+00:00",
-  "scan_started_at": "2026-11-30T01:42:48.580023+00:00",
+  "last_checked_at": "2026-11-30T01:53:32.172278+00:00",
+  "scan_started_at": "2026-11-30T01:49:58.256396+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 172,
-  "sources_failed": 131,
+  "sources_succeeded": 168,
+  "sources_failed": 135,
   "new_candidates": 0,
-  "recovered_records": 395,
+  "recovered_records": 400,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 558,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 92, ConnectionError: 27, SSLError: 23, HTTPError: 19",
+  "failure_types": "ConnectTimeout: 92, ConnectionError: 28, SSLError: 23, HTTPError: 22",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -141,16 +141,16 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "coal-india-careers",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "coast-guard-home",
       "error_type": "SSLError"
     },
     {
       "source_id": "coast-guard-recruitment",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "columbia-institute-pharmacy-raipur",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "drdo-careers",
@@ -210,7 +210,7 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ibps-calendar",
@@ -323,6 +323,10 @@
     {
       "source_id": "manipur-board",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "mat-aima",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "merchant-navy-imu",
@@ -453,6 +457,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "ranchi-university",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "resultbharat-syllabus",
       "error_type": "HTTPError"
     },
@@ -553,11 +561,19 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "rrc-central",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "rrc-northern",
       "error_type": "HTTPError"
     },
     {
       "source_id": "rrc-south-central",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rrc-western",
       "error_type": "ConnectTimeout"
     },
     {
