@@ -10,8 +10,9 @@ on:
     # Full sweep: all enabled official exam sources.
     - cron: '0,30 * * * *'
       timezone: 'Asia/Kolkata'
-  repository_dispatch:
-    types: [scan]
+  # Automatic scans are driven by the scheduled fast lane and 30-minute full sweep.
+  # Removing the duplicate external repository_dispatch trigger prevents a second
+  # stream of five-minute scans from building up behind long-running scans.
   workflow_dispatch:
   push:
     branches: [main]
