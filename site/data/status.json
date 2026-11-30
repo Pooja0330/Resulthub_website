@@ -1,24 +1,24 @@
 {
-  "last_checked_at": "2026-11-30T04:24:48.441980+00:00",
-  "scan_started_at": "2026-11-30T04:16:04.995495+00:00",
+  "last_checked_at": "2026-11-30T04:43:00.205533+00:00",
+  "scan_started_at": "2026-11-30T04:23:39.777504+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 168,
-  "sources_failed": 135,
-  "new_candidates": 0,
-  "recovered_records": 399,
-  "telegram_posts_sent": 0,
-  "alerts_pending": 0,
-  "alerts_held_for_review": 558,
+  "sources_succeeded": 179,
+  "sources_failed": 124,
+  "new_candidates": 42,
+  "recovered_records": 403,
+  "telegram_posts_sent": 10,
+  "alerts_pending": 30,
+  "alerts_held_for_review": 560,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
     "Generic navigation or irrelevant title; held for review.": 112,
     "Existing backlog held for review after stricter filtering.": 241,
     "Generic, irrelevant, or unclassifiable title; held for review.": 31,
-    "Generic, irrelevant, speculative, or unclassifiable title.": 80,
+    "Generic, irrelevant, speculative, or unclassifiable title.": 82,
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 94, ConnectionError: 28, SSLError: 23, HTTPError: 20",
+  "failure_types": "ConnectTimeout: 89, ConnectionError: 24, SSLError: 21, HTTPError: 20",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -69,20 +69,12 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "assam-board-official",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "assam-direct",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "barc-careers",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "barc-recruitment",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "bihar-state-health-society-results-archive",
@@ -142,7 +134,7 @@
     },
     {
       "source_id": "coal-india-careers",
-      "error_type": "HTTPError"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "coast-guard-home",
@@ -186,7 +178,7 @@
     },
     {
       "source_id": "goa-technical-education-old-results",
-      "error_type": "SSLError"
+      "error_type": "HTTPError"
     },
     {
       "source_id": "gpsc",
@@ -226,10 +218,6 @@
     },
     {
       "source_id": "indian-airforce-afcat",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "indian-airforce-careers",
       "error_type": "ConnectTimeout"
     },
     {
@@ -305,10 +293,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "keralaresults",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "kurukshetra-university",
       "error_type": "HTTPError"
     },
@@ -329,8 +313,8 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "mat-aima",
-      "error_type": "HTTPError"
+      "source_id": "meghalaya-board",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "meghalaya-board",
@@ -393,23 +377,7 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "nta",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "nta-data-portal",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nta-data-public-notices",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nta-exam-results",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
       "error_type": "ConnectionError"
     },
     {
@@ -419,6 +387,10 @@
     {
       "source_id": "nvs-recruitment",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "odisha-board",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "odisha-board-official",
@@ -454,10 +426,6 @@
     },
     {
       "source_id": "rajasthan-rssb",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rajeduboard",
       "error_type": "ConnectTimeout"
     },
     {
@@ -530,11 +498,11 @@
     },
     {
       "source_id": "rrb-malabar",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "rrb-mumbai",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-muzaffarpur",
@@ -595,10 +563,6 @@
     {
       "source_id": "tamilnadu-board-official",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "telangana-board",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "telangana-results",
