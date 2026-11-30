@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-11-30T12:17:36.629516+00:00",
-  "scan_started_at": "2026-11-30T11:59:53.513908+00:00",
+  "last_checked_at": "2026-11-30T12:30:41.594458+00:00",
+  "scan_started_at": "2026-11-30T12:18:46.049773+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 185,
-  "sources_failed": 118,
-  "new_candidates": 2,
-  "recovered_records": 418,
-  "telegram_posts_sent": 2,
+  "sources_succeeded": 188,
+  "sources_failed": 115,
+  "new_candidates": 0,
+  "recovered_records": 422,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 560,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 85, ConnectionError: 23, SSLError: 22, HTTPError: 18",
+  "failure_types": "ConnectTimeout: 84, ConnectionError: 22, SSLError: 21, HTTPError: 18",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -133,10 +133,6 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "coast-guard-home",
       "error_type": "SSLError"
     },
@@ -194,10 +190,6 @@
     },
     {
       "source_id": "ibps-calendar",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-csa-xvi",
       "error_type": "SSLError"
     },
     {
@@ -322,10 +314,6 @@
     },
     {
       "source_id": "mppsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "mumbai-university",
       "error_type": "ConnectTimeout"
     },
     {
