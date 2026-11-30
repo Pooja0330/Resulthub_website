@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-11-30T01:53:32.172278+00:00",
-  "scan_started_at": "2026-11-30T01:49:58.256396+00:00",
+  "last_checked_at": "2026-11-30T02:03:51.631969+00:00",
+  "scan_started_at": "2026-11-30T01:54:28.295305+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 168,
-  "sources_failed": 135,
+  "sources_succeeded": 165,
+  "sources_failed": 138,
   "new_candidates": 0,
-  "recovered_records": 400,
+  "recovered_records": 391,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 558,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 92, ConnectionError: 28, SSLError: 23, HTTPError: 22",
+  "failure_types": "ConnectTimeout: 93, ConnectionError: 27, SSLError: 25, HTTPError: 22, ReadTimeout: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -210,10 +210,18 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ibps-calendar",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-careers",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-po-mt",
       "error_type": "SSLError"
     },
     {
@@ -259,6 +267,10 @@
     {
       "source_id": "indian-navy-jobs",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "irdai-careers",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "jadavpur-university",
@@ -327,6 +339,10 @@
     {
       "source_id": "mat-aima",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "meghalaya-board",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "merchant-navy-imu",
@@ -455,10 +471,6 @@
     {
       "source_id": "rajeduboard",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "ranchi-university",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "resultbharat-syllabus",
