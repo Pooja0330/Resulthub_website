@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-11-30T03:50:21.717408+00:00",
-  "scan_started_at": "2026-11-30T03:41:08.901389+00:00",
+  "last_checked_at": "2026-11-30T03:57:12.891189+00:00",
+  "scan_started_at": "2026-11-30T03:51:18.398799+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 171,
-  "sources_failed": 132,
+  "sources_succeeded": 173,
+  "sources_failed": 130,
   "new_candidates": 0,
-  "recovered_records": 402,
+  "recovered_records": 395,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 558,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 89, ConnectionError: 28, SSLError: 23, HTTPError: 20, ReadTimeout: 2",
+  "failure_types": "ConnectTimeout: 88, ConnectionError: 28, SSLError: 23, HTTPError: 18, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -145,20 +145,12 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "coal-india-careers",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "coast-guard-home",
       "error_type": "SSLError"
     },
     {
       "source_id": "coast-guard-recruitment",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "columbia-institute-pharmacy-raipur",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "drdo-careers",
@@ -325,10 +317,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "mat-aima",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "merchant-navy-imu",
       "error_type": "SSLError"
     },
@@ -350,10 +338,6 @@
     },
     {
       "source_id": "mppsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "mumbai-university",
       "error_type": "ConnectTimeout"
     },
     {
@@ -447,6 +431,10 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rajasthan-university",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "rajeduboard",
@@ -553,6 +541,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "rrc-eastern",
+      "error_type": "ReadTimeout"
+    },
+    {
       "source_id": "rrc-northern",
       "error_type": "HTTPError"
     },
@@ -577,7 +569,7 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "sikkim-university",
+      "source_id": "ssc-northern-region-whats-new",
       "error_type": "ConnectTimeout"
     },
     {
