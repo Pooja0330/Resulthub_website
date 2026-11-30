@@ -1691,6 +1691,10 @@ def main():
     print(f"GoResultHub checker: {len(sources)} sources enabled")
 
     def _is_parked(source):
+        # Never park a high-priority source in the five-minute fast lane.
+        # Even temporarily failing portals must be retried on the next fast scan.
+        if source_ids_raw:
+            return False
         record = health.get(str(source.get("id", source.get("name", ""))), {})
         if record.get("status") != "failed":
             return False
