@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-11-30T04:43:02.016886+00:00",
-  "scan_started_at": "2026-11-30T04:25:43.148530+00:00",
+  "last_checked_at": "2026-11-30T04:59:49.557436+00:00",
+  "scan_started_at": "2026-11-30T04:43:57.490368+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 180,
-  "sources_failed": 123,
-  "new_candidates": 42,
-  "recovered_records": 402,
+  "sources_succeeded": 185,
+  "sources_failed": 118,
+  "new_candidates": 1,
+  "recovered_records": 418,
   "telegram_posts_sent": 10,
-  "alerts_pending": 30,
+  "alerts_pending": 21,
   "alerts_held_for_review": 560,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 86, ConnectionError: 26, SSLError: 22, HTTPError: 19",
+  "failure_types": "ConnectTimeout: 83, ConnectionError: 26, SSLError: 20, HTTPError: 19",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -145,14 +145,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "columbia-ciet-raipur",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "columbia-institute-pharmacy-raipur",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "drdo-careers",
       "error_type": "ConnectionError"
     },
@@ -209,10 +201,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-csa-xvi",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "ibps-rrb",
       "error_type": "SSLError"
     },
@@ -257,10 +245,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "jharkhand-psc",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "jkbose",
       "error_type": "ConnectTimeout"
     },
@@ -275,6 +259,10 @@
     {
       "source_id": "jkssb",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "jntuh",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "karnataka-board",
@@ -385,10 +373,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "odisha-board",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "odisha-board-official",
       "error_type": "HTTPError"
     },
@@ -398,10 +382,6 @@
     },
     {
       "source_id": "osmania-university",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "osssc",
       "error_type": "SSLError"
     },
     {
@@ -546,10 +526,6 @@
     },
     {
       "source_id": "sikkim-psc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "sikkim-university",
       "error_type": "ConnectTimeout"
     },
     {
