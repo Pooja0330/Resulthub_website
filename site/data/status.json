@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-01T06:34:56.296577+00:00",
-  "scan_started_at": "2026-12-01T06:19:41.638091+00:00",
+  "last_checked_at": "2026-12-01T06:35:30.224702+00:00",
+  "scan_started_at": "2026-12-01T06:19:41.499047+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 180,
-  "sources_failed": 123,
+  "sources_succeeded": 184,
+  "sources_failed": 119,
   "new_candidates": 1,
-  "recovered_records": 415,
+  "recovered_records": 420,
   "telegram_posts_sent": 1,
   "alerts_pending": 0,
   "alerts_held_for_review": 560,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 91, ConnectionError: 24, SSLError: 19, HTTPError: 18, ReadTimeout: 1",
+  "failure_types": "ConnectTimeout: 85, ConnectionError: 23, SSLError: 21, HTTPError: 18, ReadTimeout: 2",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -66,7 +66,7 @@
     },
     {
       "source_id": "arunachal-psc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "assam-direct",
@@ -206,6 +206,10 @@
     },
     {
       "source_id": "ibps-calendar",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-po-mt",
       "error_type": "SSLError"
     },
     {
@@ -382,7 +386,7 @@
     },
     {
       "source_id": "nvs",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "nvs-recruitment",
@@ -398,6 +402,10 @@
     },
     {
       "source_id": "osmania-university",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "osssc",
       "error_type": "SSLError"
     },
     {
