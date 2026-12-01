@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-01T13:08:11.634753+00:00",
-  "scan_started_at": "2026-12-01T12:46:54.854627+00:00",
+  "last_checked_at": "2026-12-01T13:26:28.583573+00:00",
+  "scan_started_at": "2026-12-01T13:09:15.635348+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 184,
-  "sources_failed": 119,
+  "sources_succeeded": 182,
+  "sources_failed": 121,
   "new_candidates": 0,
-  "recovered_records": 415,
+  "recovered_records": 414,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 560,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 86, ConnectionError: 24, SSLError: 19, HTTPError: 18, ReadTimeout: 2",
+  "failure_types": "ConnectTimeout: 87, ConnectionError: 24, SSLError: 20, HTTPError: 19, ReadTimeout: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -201,8 +201,12 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "ibps-spl-xvi",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "icmai",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "iiser-admissions",
@@ -391,6 +395,10 @@
     {
       "source_id": "patna-university",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "pondicherry-university-old-results",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "punjab-psc",
