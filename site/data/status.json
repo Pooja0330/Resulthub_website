@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-01T10:15:05.595729+00:00",
-  "scan_started_at": "2026-12-01T10:00:54.731604+00:00",
+  "last_checked_at": "2026-12-01T10:31:44.896589+00:00",
+  "scan_started_at": "2026-12-01T10:16:12.817810+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 184,
-  "sources_failed": 119,
+  "sources_succeeded": 183,
+  "sources_failed": 120,
   "new_candidates": 0,
-  "recovered_records": 423,
+  "recovered_records": 408,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 560,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 85, ConnectionError: 24, SSLError: 20, HTTPError: 19, ReadTimeout: 1",
+  "failure_types": "ConnectTimeout: 85, ConnectionError: 24, HTTPError: 20, SSLError: 20, ReadTimeout: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -571,6 +571,10 @@
     {
       "source_id": "tspsc",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "uppsc",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "upsc-written-results-archive",
