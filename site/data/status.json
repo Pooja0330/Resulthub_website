@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-01T01:33:20.096077+00:00",
-  "scan_started_at": "2026-12-01T01:17:44.486678+00:00",
+  "last_checked_at": "2026-12-01T01:53:57.626347+00:00",
+  "scan_started_at": "2026-12-01T01:34:19.303835+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 182,
-  "sources_failed": 121,
+  "sources_succeeded": 176,
+  "sources_failed": 127,
   "new_candidates": 0,
-  "recovered_records": 414,
+  "recovered_records": 397,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 560,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 86, ConnectionError: 25, SSLError: 20, HTTPError: 19, ReadTimeout: 1",
+  "failure_types": "ConnectTimeout: 86, ConnectionError: 26, SSLError: 22, HTTPError: 20, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -202,14 +202,26 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ibps-calendar",
       "error_type": "SSLError"
     },
     {
+      "source_id": "ibps-po-mt",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "ibps-rrb",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-rrb-xv",
+      "error_type": "HTTPError"
+    },
+    {
+      "source_id": "ibps-spl-xvi",
       "error_type": "SSLError"
     },
     {
@@ -247,6 +259,14 @@
     {
       "source_id": "indian-navy-jobs",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "indiapost-recruitment",
+      "error_type": "ReadTimeout"
+    },
+    {
+      "source_id": "irdai-careers",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "jadavpur-university",
@@ -418,6 +438,10 @@
     },
     {
       "source_id": "rajasthan-rssb",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rajasthan-university",
       "error_type": "ConnectTimeout"
     },
     {
