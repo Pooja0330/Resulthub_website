@@ -256,10 +256,31 @@ jobs:
             git fetch origin main
             git rebase --abort >/dev/null 2>&1 || true
             if ! git rebase -X theirs origin/main; then
-              echo "Rebase failed on attempt $attempt; retrying from the latest main."
-              git rebase --abort >/dev/null 2>&1 || true
-              sleep 2
-              continue
+              echo "Rebase conflict on attempt $attempt; preserving latest generated notice pages from main."
+              # The SEO builder can remove an old update page while another scan
+              # refreshes that same page. During rebase, keep the upstream copy
+              # for these modify/delete conflicts; the next scan rebuilds pages
+              # from the merged current feed.
+              if [ -d "$(git rev-parse --git-path rebase-merge)" ] || [ -d "$(git rev-parse --git-path rebase-apply)" ]; then
+                git checkout --ours -- site/updates/ 2>/dev/null || true
+                git add -A site/updates/
+                GIT_EDITOR=true git rebase --continue || true
+              fi
+              if [ -n "$(git diff --name-only --diff-filter=U)" ]; then
+                echo "Unresolved non-SEO conflicts remain; retrying from latest main."
+                git rebase --abort >/dev/null 2>&1 || true
+                sleep 2
+                continue
+              fi
+              if [ -n "$(git status --porcelain)" ] && [ -d "$(git rev-parse --git-path rebase-merge)" ]; then
+                GIT_EDITOR=true git rebase --continue || true
+              fi
+              if [ -d "$(git rev-parse --git-path rebase-merge)" ] || [ -d "$(git rev-parse --git-path rebase-apply)" ]; then
+                echo "Rebase still in progress; retrying from latest main."
+                git rebase --abort >/dev/null 2>&1 || true
+                sleep 2
+                continue
+              fi
             fi
             if git push origin HEAD:main; then
               echo "changed=true" >> "$GITHUB_OUTPUT"
