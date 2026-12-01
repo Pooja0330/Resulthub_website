@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-01T09:33:01.322856+00:00",
-  "scan_started_at": "2026-12-01T09:16:50.658057+00:00",
+  "last_checked_at": "2026-12-01T09:47:06.594811+00:00",
+  "scan_started_at": "2026-12-01T09:33:58.327001+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 184,
-  "sources_failed": 119,
-  "new_candidates": 0,
-  "recovered_records": 421,
-  "telegram_posts_sent": 0,
+  "sources_succeeded": 181,
+  "sources_failed": 122,
+  "new_candidates": 1,
+  "recovered_records": 408,
+  "telegram_posts_sent": 1,
   "alerts_pending": 0,
   "alerts_held_for_review": 560,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 85, ConnectionError: 24, HTTPError: 19, SSLError: 19, ReadTimeout: 2",
+  "failure_types": "ConnectTimeout: 85, ConnectionError: 25, HTTPError: 20, SSLError: 20, ReadTimeout: 2",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -201,6 +201,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "ibps-careers",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "ibps-rrb",
       "error_type": "SSLError"
     },
@@ -239,6 +243,10 @@
     {
       "source_id": "indian-navy-jobs",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "irdai-careers",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "jadavpur-university",
@@ -389,6 +397,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "osssc",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "patna-university",
       "error_type": "SSLError"
     },
@@ -407,6 +419,10 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rajasthan-university",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "resultbharat-syllabus",
@@ -519,10 +535,6 @@
     {
       "source_id": "rrcb-central",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "sebi-careers",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "secl-careers",
