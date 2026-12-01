@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-01T02:30:27.521598+00:00",
-  "scan_started_at": "2026-12-01T02:08:12.485095+00:00",
+  "last_checked_at": "2026-12-01T02:42:27.437402+00:00",
+  "scan_started_at": "2026-12-01T02:31:33.644912+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 180,
-  "sources_failed": 123,
+  "sources_succeeded": 186,
+  "sources_failed": 117,
   "new_candidates": 0,
-  "recovered_records": 405,
+  "recovered_records": 427,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 560,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 87, ConnectionError: 25, HTTPError: 20, SSLError: 20, ReadTimeout: 1",
+  "failure_types": "ConnectTimeout: 84, ConnectionError: 24, SSLError: 20, HTTPError: 18, ReadTimeout: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -75,6 +75,10 @@
     {
       "source_id": "barc-careers",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "bharatresultfind-discovery",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bihar-state-health-society-results-archive",
@@ -137,10 +141,6 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "coast-guard-home",
       "error_type": "SSLError"
     },
@@ -193,24 +193,12 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "hpbose-results",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "hpsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "hpssc",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ibps-calendar",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-recruitment",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "ibps-rrb",
@@ -337,10 +325,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "mumbai-university",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "nabard",
       "error_type": "ConnectTimeout"
     },
@@ -405,10 +389,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "pondicherry-university-old-results",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "punjab-psc",
       "error_type": "ConnectTimeout"
     },
@@ -423,10 +403,6 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rajasthan-university",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "resultbharat-syllabus",
