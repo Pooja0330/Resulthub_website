@@ -2100,7 +2100,38 @@ def main():
             remaining_approved.append(item)
             continue
 
-        website_url = "https://goresulthub.com/notice.html?id=" + quote_plus(str(item.get("id", "")).strip()) + "&q=" + quote_plus(str(item.get("title", "")).strip()) + "&utm_source=telegram&utm_medium=channel&utm_campaign=exam_alert"
+        # Approved-queue alerts must be present in the website feed BEFORE
+        # Telegram delivery. The pending-alert path already does this; this
+        # approved path previously only updated timestamps on existing records,
+        # allowing Telegram-only alerts that the website could not find.
+        approved_url = normalize_notice_url(url)
+        approved_item = dict(item)
+        approved_item["id"] = str(approved_item.get("id") or hashlib.sha256(approved_url.encode("utf-8")).hexdigest()[:24])
+        approved_item["title"] = approved_title
+        approved_item["url"] = url
+        approved_item["source_id"] = source.get("id", "")
+        approved_item["source_name"] = source.get("name", approved_item.get("source_name", "Official authority"))
+        approved_item["source_url"] = approved_item.get("source_url") or source.get("url", "")
+        approved_item["category"] = approved_item.get("category") or classify_source_title(approved_title, source) or "notification"
+        approved_item["region"] = approved_item.get("region") or source.get("region", "Central")
+        approved_item["state"] = approved_item.get("state") or source.get("state", "")
+        approved_item["exam_category"] = approved_item.get("exam_category") or source.get(
+            "exam_category",
+            infer_exam_category(approved_title, source.get("name", ""), source.get("id", ""), source.get("state", "")),
+        )
+        indexed_result = next(
+            (record for record in results if isinstance(record, dict) and (
+                str(record.get("id", "")) == approved_item["id"]
+                or normalize_notice_url(record.get("url") or record.get("official_url") or "") == approved_url
+            )),
+            None,
+        )
+        if indexed_result is None:
+            indexed_result = build_result(approved_item, approved_item.get("detected_at") or now_utc())
+            results.append(indexed_result)
+            print("Indexed approved Telegram alert on website feed: " + approved_title[:120])
+
+        website_url = "https://goresulthub.com/notice.html?id=" + quote_plus(approved_item["id"]) + "&q=" + quote_plus(approved_title) + "&utm_source=telegram&utm_medium=channel&utm_campaign=exam_alert"
         message = (
             "📢 GoResultHub | Exam Update\n\n"
             f"Authority: {item['source_name']}\n"
