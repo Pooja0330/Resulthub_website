@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-01T11:15:54.047757+00:00",
-  "scan_started_at": "2026-12-01T10:58:39.863779+00:00",
+  "last_checked_at": "2026-12-01T11:34:09.349548+00:00",
+  "scan_started_at": "2026-12-01T11:16:53.730678+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 180,
-  "sources_failed": 123,
+  "sources_succeeded": 181,
+  "sources_failed": 122,
   "new_candidates": 0,
-  "recovered_records": 394,
+  "recovered_records": 423,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 560,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 86, ConnectionError: 24, HTTPError: 21, SSLError: 20, ReadTimeout: 2",
+  "failure_types": "ConnectTimeout: 85, ConnectionError: 24, HTTPError: 21, SSLError: 21, ReadTimeout: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -201,8 +201,16 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "ibps-recent-updates",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "ibps-rrb",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-rrb-xv",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "iiser-admissions",
@@ -241,8 +249,8 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "irdai-careers",
-      "error_type": "ReadTimeout"
+      "source_id": "indiapost-gds",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "jadavpur-university",
@@ -393,12 +401,12 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "patna-university",
+      "source_id": "osssc",
       "error_type": "SSLError"
     },
     {
-      "source_id": "pondicherry-university-old-results",
-      "error_type": "HTTPError"
+      "source_id": "patna-university",
+      "error_type": "SSLError"
     },
     {
       "source_id": "punjab-psc",
@@ -414,10 +422,6 @@
     },
     {
       "source_id": "rajasthan-rssb",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rajasthan-university",
       "error_type": "ConnectTimeout"
     },
     {
@@ -579,10 +583,6 @@
     {
       "source_id": "tspsc",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "uppsc",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "upsc-written-results-archive",
