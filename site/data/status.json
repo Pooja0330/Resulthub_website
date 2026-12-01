@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-01T05:09:54.140202+00:00",
-  "scan_started_at": "2026-12-01T04:56:27.310795+00:00",
+  "last_checked_at": "2026-12-01T05:28:17.596725+00:00",
+  "scan_started_at": "2026-12-01T05:10:53.202959+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 183,
-  "sources_failed": 120,
+  "sources_succeeded": 185,
+  "sources_failed": 118,
   "new_candidates": 0,
-  "recovered_records": 414,
+  "recovered_records": 425,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 560,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 86, ConnectionError: 24, SSLError: 21, HTTPError: 18, ReadTimeout: 1",
+  "failure_types": "ConnectTimeout: 85, ConnectionError: 24, HTTPError: 19, SSLError: 19, ReadTimeout: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -201,10 +201,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-recent-updates",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "ibps-rrb",
       "error_type": "SSLError"
     },
@@ -243,6 +239,10 @@
     {
       "source_id": "indian-navy-jobs",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "irdai-careers",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "jadavpur-university",
@@ -389,10 +389,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "osssc",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "patna-university",
       "error_type": "SSLError"
     },
@@ -410,10 +406,6 @@
     },
     {
       "source_id": "rajasthan-rssb",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rajasthan-university",
       "error_type": "ConnectTimeout"
     },
     {
