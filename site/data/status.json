@@ -1,9 +1,9 @@
 {
-  "last_checked_at": "2026-12-01T07:51:03.893846+00:00",
-  "scan_started_at": "2026-12-01T07:37:45.499376+00:00",
+  "last_checked_at": "2026-12-01T08:00:29.992552+00:00",
+  "scan_started_at": "2026-12-01T07:51:59.105905+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 183,
-  "sources_failed": 120,
+  "sources_succeeded": 184,
+  "sources_failed": 119,
   "new_candidates": 0,
   "recovered_records": 422,
   "telegram_posts_sent": 0,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 85, ConnectionError: 23, HTTPError: 20, SSLError: 20, ReadTimeout: 2",
+  "failure_types": "ConnectTimeout: 85, ConnectionError: 23, SSLError: 20, HTTPError: 19, ReadTimeout: 2",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -199,10 +199,6 @@
     {
       "source_id": "ibps-calendar",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-careers",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "ibps-rrb",
