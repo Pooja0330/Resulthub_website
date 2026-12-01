@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-01T17:49:25.659916+00:00",
-  "scan_started_at": "2026-12-01T17:38:19.177055+00:00",
+  "last_checked_at": "2026-12-01T18:02:16.080212+00:00",
+  "scan_started_at": "2026-12-01T17:50:36.275730+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 185,
-  "sources_failed": 118,
+  "sources_succeeded": 182,
+  "sources_failed": 121,
   "new_candidates": 0,
-  "recovered_records": 409,
+  "recovered_records": 388,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 560,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 86, ConnectionError: 23, SSLError: 20, HTTPError: 18, ReadTimeout: 1",
+  "failure_types": "ConnectTimeout: 88, ConnectionError: 24, SSLError: 20, HTTPError: 18, ReadTimeout: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -141,6 +141,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "columbia-ciet-raipur",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "drdo-careers",
       "error_type": "ConnectionError"
     },
@@ -162,6 +166,10 @@
     },
     {
       "source_id": "esic-recruitment",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "gate",
       "error_type": "ConnectTimeout"
     },
     {
@@ -322,6 +330,10 @@
     },
     {
       "source_id": "mppsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "mumbai-university",
       "error_type": "ConnectTimeout"
     },
     {
