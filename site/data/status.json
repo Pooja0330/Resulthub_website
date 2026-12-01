@@ -1,9 +1,9 @@
 {
-  "last_checked_at": "2026-12-01T12:40:16.214122+00:00",
-  "scan_started_at": "2026-12-01T12:30:04.758190+00:00",
+  "last_checked_at": "2026-12-01T12:45:52.502284+00:00",
+  "scan_started_at": "2026-12-01T12:32:29.889307+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 184,
-  "sources_failed": 119,
+  "sources_succeeded": 185,
+  "sources_failed": 118,
   "new_candidates": 0,
   "recovered_records": 415,
   "telegram_posts_sent": 0,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 86, ConnectionError: 24, SSLError: 20, HTTPError: 18, ReadTimeout: 1",
+  "failure_types": "ConnectTimeout: 86, ConnectionError: 23, SSLError: 20, HTTPError: 18, ReadTimeout: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -95,10 +95,6 @@
     {
       "source_id": "bssc",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "calcutta-university",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "cbse-previous-years-results",
@@ -201,12 +197,12 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-careers",
-      "error_type": "HTTPError"
+      "source_id": "ibps-rrb",
+      "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-csa-xvi",
-      "error_type": "SSLError"
+      "source_id": "icmai",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "iiser-admissions",
