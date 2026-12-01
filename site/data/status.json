@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-01T01:53:57.626347+00:00",
-  "scan_started_at": "2026-12-01T01:34:19.303835+00:00",
+  "last_checked_at": "2026-12-01T02:07:11.271229+00:00",
+  "scan_started_at": "2026-12-01T01:55:14.990493+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 176,
-  "sources_failed": 127,
+  "sources_succeeded": 183,
+  "sources_failed": 120,
   "new_candidates": 0,
-  "recovered_records": 397,
+  "recovered_records": 416,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 560,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 86, ConnectionError: 26, SSLError: 22, HTTPError: 20, ReadTimeout: 3",
+  "failure_types": "ConnectTimeout: 85, ConnectionError: 24, HTTPError: 20, SSLError: 20, ReadTimeout: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -137,10 +137,6 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "coast-guard-home",
       "error_type": "SSLError"
     },
@@ -202,14 +198,10 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ibps-calendar",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-po-mt",
       "error_type": "SSLError"
     },
     {
@@ -219,10 +211,6 @@
     {
       "source_id": "ibps-rrb-xv",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "ibps-spl-xvi",
-      "error_type": "SSLError"
     },
     {
       "source_id": "iiser-admissions",
@@ -259,14 +247,6 @@
     {
       "source_id": "indian-navy-jobs",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "indiapost-recruitment",
-      "error_type": "ReadTimeout"
-    },
-    {
-      "source_id": "irdai-careers",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "jadavpur-university",
@@ -353,10 +333,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "mumbai-university",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "nabard",
       "error_type": "ConnectTimeout"
     },
@@ -438,10 +414,6 @@
     },
     {
       "source_id": "rajasthan-rssb",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rajasthan-university",
       "error_type": "ConnectTimeout"
     },
     {
