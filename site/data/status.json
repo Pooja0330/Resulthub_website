@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-02T07:14:52.598339+00:00",
-  "scan_started_at": "2026-12-02T06:59:46.884286+00:00",
+  "last_checked_at": "2026-12-02T09:25:21.293759+00:00",
+  "scan_started_at": "2026-12-02T09:07:20.342591+00:00",
   "sources_enabled": 303,
-  "sources_succeeded": 180,
-  "sources_failed": 123,
-  "new_candidates": 5,
-  "recovered_records": 407,
-  "telegram_posts_sent": 5,
+  "sources_succeeded": 184,
+  "sources_failed": 119,
+  "new_candidates": 0,
+  "recovered_records": 425,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 560,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 90, ConnectionError: 23, SSLError: 20, HTTPError: 18, ReadTimeout: 2",
+  "failure_types": "ConnectTimeout: 88, ConnectionError: 24, SSLError: 19, HTTPError: 18",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -377,10 +377,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "odisha-board",
-      "error_type": "ReadTimeout"
-    },
-    {
       "source_id": "odisha-board-official",
       "error_type": "HTTPError"
     },
@@ -390,10 +386,6 @@
     },
     {
       "source_id": "osmania-university",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "osssc",
       "error_type": "SSLError"
     },
     {
@@ -414,10 +406,6 @@
     },
     {
       "source_id": "rajasthan-rssb",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rajasthan-university",
       "error_type": "ConnectTimeout"
     },
     {
@@ -546,7 +534,7 @@
     },
     {
       "source_id": "sikkim-university",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "tamilnadu-board-official",
@@ -583,10 +571,6 @@
     {
       "source_id": "tspsc",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "up-board",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "upsc-written-results-archive",
