@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-02T06:13:52.563427+00:00",
-  "scan_started_at": "2026-12-02T06:11:24.994639+00:00",
-  "sources_enabled": 33,
-  "sources_succeeded": 13,
-  "sources_failed": 20,
-  "new_candidates": 1,
-  "recovered_records": 13,
-  "telegram_posts_sent": 1,
+  "last_checked_at": "2026-12-02T07:14:52.598339+00:00",
+  "scan_started_at": "2026-12-02T06:59:46.884286+00:00",
+  "sources_enabled": 303,
+  "sources_succeeded": 180,
+  "sources_failed": 123,
+  "new_candidates": 5,
+  "recovered_records": 407,
+  "telegram_posts_sent": 5,
   "alerts_pending": 0,
   "alerts_held_for_review": 560,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 87, ConnectionError: 25, SSLError: 20, HTTPError: 18, ReadTimeout: 2",
+  "failure_types": "ConnectTimeout: 90, ConnectionError: 23, SSLError: 20, HTTPError: 18, ReadTimeout: 2",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -146,7 +146,11 @@
     },
     {
       "source_id": "columbia-ciet-raipur",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "columbia-institute-pharmacy-raipur",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "drdo-careers",
@@ -193,15 +197,7 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "hpbose-results",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "hpsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "hpssc",
       "error_type": "ConnectTimeout"
     },
     {
@@ -253,6 +249,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "jharkhand-psc",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "jkbose",
       "error_type": "ConnectTimeout"
     },
@@ -298,7 +298,7 @@
     },
     {
       "source_id": "maha-rojgar",
-      "error_type": "ConnectionError"
+      "error_type": "HTTPError"
     },
     {
       "source_id": "mahresult",
@@ -341,10 +341,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "nagaland-psc",
-      "error_type": "ReadTimeout"
-    },
-    {
       "source_id": "naval-coastguard-jobs",
       "error_type": "SSLError"
     },
@@ -381,6 +377,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "odisha-board",
+      "error_type": "ReadTimeout"
+    },
+    {
       "source_id": "odisha-board-official",
       "error_type": "HTTPError"
     },
@@ -401,10 +401,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "pondicherry-university-old-results",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "punjab-psc",
       "error_type": "ConnectTimeout"
     },
@@ -422,7 +418,7 @@
     },
     {
       "source_id": "rajasthan-university",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "resultbharat-syllabus",
@@ -549,6 +545,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "sikkim-university",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "tamilnadu-board-official",
       "error_type": "SSLError"
     },
@@ -583,6 +583,10 @@
     {
       "source_id": "tspsc",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "up-board",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "upsc-written-results-archive",
