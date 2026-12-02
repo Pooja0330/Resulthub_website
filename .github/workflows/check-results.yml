@@ -32,8 +32,9 @@ permissions:
   id-token: write
 
 concurrency:
-  # New group releases any stale runs queued under the old self-hosted runner.
-  group: goresult-hub-publish-queue-ubuntu-v6
+  # Keep the 10-minute priority lane independent from the slower full registry sweep.
+  # This prevents a long full scan from holding priority checks in a queue.
+  group: ${{ github.event_name == 'schedule' && github.event.schedule == '5,15,25,35,45,55 * * * *' && 'goresult-hub-priority' || 'goresult-hub-full' }}
   cancel-in-progress: false
   queue: max
 
