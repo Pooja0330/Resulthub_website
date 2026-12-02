@@ -3,9 +3,10 @@ name: Check Exam Results
 
 on:
   schedule:
-    # Run a full scan of every enabled official source four times per hour.
-    # GitHub Actions schedule expressions use UTC.
-    - cron: '*/15 * * * *'
+    # Fast lane: high-priority exam/recruitment portals every 10 minutes.
+    # Full registry sweep twice an hour. GitHub cron is UTC.
+    - cron: '5,15,25,35,45,55 * * * *'
+    - cron: '0,30 * * * *'
   # Automatic scans are driven by the scheduled fast lane and 30-minute full sweep.
   # Removing the duplicate external repository_dispatch trigger prevents a second
   # stream of five-minute scans from building up behind long-running scans.
@@ -147,10 +148,11 @@ jobs:
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_ADMIN: ${{ secrets.TG_ADMIN }}
           TG_CHANNEL: ${{ secrets.TG_CHANNEL }}
-          # Always scan the full enabled official-source registry; never limit
-          # scheduled runs to a short priority list.
-          SOURCE_TIMEOUT_SECONDS: "15"
-          SOURCE_RETRIES: "2"
+          # Fast scheduled runs cover high-priority official portals every 10 minutes.
+          # The half-hourly sweep scans the full enabled registry.
+          SOURCE_IDS: ${{ github.event_name == 'schedule' && github.event.schedule == '5,15,25,35,45,55 * * * *' && 'upsc,upsc-results,ssc,ibps,sbi-careers,rbi-opportunities,nta,nta-notice-board-archive,nta-exam-results,jeemain,neet,cuet,ugcnet,rrb-bbs,rrb-sec,rrb-ahmedabad,rrb-ajmer,rrb-allahabad,rrb-bangalore,rrb-bhopal,rrb-bilaspur,rrb-chennai,rrb-gorakhpur,rrb-guwahati,rrb-kolkata,rrb-mumbai,rrb-patna,rrb-ranchi,vyapam-cg,cgpsc,cgbse,mpbse,mppsc,mpesb,bseb,bssc,btsc,upsssc,uppsc,bihar-police' || '' }}
+          SOURCE_TIMEOUT_SECONDS: ${{ github.event_name == 'schedule' && github.event.schedule == '5,15,25,35,45,55 * * * *' && '15' || '20' }}
+          SOURCE_RETRIES: ${{ github.event_name == 'schedule' && github.event.schedule == '5,15,25,35,45,55 * * * *' && '2' || '3' }}
           SOURCE_WORKERS: "24"
           SOURCE_HOST_CONCURRENCY: "3"
           SOURCE_HOST_INTERVAL_SECONDS: "0.2"
