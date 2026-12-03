@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-03T07:54:47.545428+00:00",
-  "scan_started_at": "2026-12-03T07:51:07.541061+00:00",
+  "last_checked_at": "2026-12-03T07:58:02.030541+00:00",
+  "scan_started_at": "2026-12-03T07:55:48.465025+00:00",
   "sources_enabled": 40,
   "sources_succeeded": 16,
   "sources_failed": 24,
   "new_candidates": 0,
   "recovered_records": 31,
-  "telegram_posts_sent": 10,
-  "alerts_pending": 2,
+  "telegram_posts_sent": 2,
+  "alerts_pending": 0,
   "alerts_held_for_review": 560,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 84, ConnectionError: 24, SSLError: 21, HTTPError: 19",
+  "failure_types": "ConnectTimeout: 83, ConnectionError: 25, SSLError: 21, HTTPError: 19",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -574,7 +574,7 @@
     },
     {
       "source_id": "upsssc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "utkal-university",
