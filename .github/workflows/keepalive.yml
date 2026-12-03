@@ -1,0 +1,19 @@
+name: Keep alive
+on:
+  schedule:
+    - cron: '0 3 1,15 * *'
+  workflow_dispatch:
+permissions:
+  actions: write
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Re-enable paused workflows
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for wf in $(gh workflow list --all --json id,state -q '.[] | select(.state=="disabled_inactivity") | .id'); do
+            gh workflow enable "$wf"
+          done
