@@ -39,6 +39,9 @@ BASE_SITEMAP = [
     "/state-board-results.html", "/entrance-exam-updates.html",
     "/central-government-exams.html", "/about.html", "/contact.html",
     "/editorial-policy.html", "/privacy.html", "/disclaimer.html", "/terms.html",
+    "/guides.html", "/how-to-check-upsc-result.html", "/ibps-po-clerk-selection-process.html",
+    "/how-to-check-ca-exam-result.html", "/ielts-score-guide.html", "/gre-score-guide.html",
+    "/gmat-score-guide.html", "/result-website-not-opening.html",
 ]
 
 def esc(value):
@@ -72,6 +75,8 @@ BOILERPLATE = "potential update detected"
 NAV_RE = re.compile(r"accreditations?|mandatory disclosure|syllabus|time table|prospectus|scholarships?|about us|contact us|\bfaq\b|\bhome\b|\bnba\b|iso certificate", re.I)
 NOISE_RE = re.compile(r"open_in_new|\bhome\b.*\babout us\b|\bcontact us\b.*\bfaq\b", re.I)
 
+JUNK_TITLE_RE = re.compile(r"organization name|registration starts from ends on|^\s*s\.?\s*no\b|^\W*\d+\W*$", re.I)
+
 def is_boilerplate(item):
     return BOILERPLATE in str(item.get("description") or "").lower()
 
@@ -89,7 +94,10 @@ def is_indexable(item):
     keep them reachable but out of the index and sitemap. Fresh ones stay indexed."""
     if item.get("archive"):
         return False
-    return not (is_boilerplate(item) and age_days(item) > 45)
+    if JUNK_TITLE_RE.search(str(item.get("title") or item.get("exam") or "")):
+        return False
+    limit = 30 if not is_boilerplate(item) else 10
+    return age_days(item) <= limit
 
 def is_live_item(item):
     title = str(item.get("title") or item.get("exam") or "").strip()
@@ -114,9 +122,77 @@ def dedupe_by_title(items):
 def sort_key(item):
     return str(item.get("detected_at") or item.get("published") or "")
 
+def title_words(value, limit=60):
+    value = re.sub(r"\s+", " ", str(value or "")).strip()
+    if len(value) <= limit:
+        return value
+    cut = value[:limit].rsplit(" ", 1)[0].rstrip(" ,;:-")
+    return cut
+
 def short(value, limit):
     value = re.sub(r"\s+", " ", str(value or "")).strip()
     return value if len(value) <= limit else value[:limit - 1].rstrip() + "…"
+
+GUIDANCE = {
+    "Result": ("What to do with a result notice", [
+        "Open the official link and look for your roll number, registration number or name, depending on how the authority lists results.",
+        "Download and save the result or scorecard. Links can expire or be replaced.",
+        "Check the notice for the next step: counselling, document verification, interview or application for the next stage.",
+        "Note the last dates mentioned. Missing a deadline after a result is the most common reason candidates lose a seat."],
+        [("Do I need to log in to see this result?", "It depends on the authority. Some publish a PDF of roll numbers, others need your roll number and date of birth on their portal."),
+         ("Where can I find cut-off marks?", "Cut-offs are usually in the result notice or published later on the authority's website.")],
+        "how-to-check-upsc-result.html", "How to check the UPSC result"),
+    "Merit List": ("What to do with a merit list", [
+        "Search for your name or roll number in the official list and note your rank or category position.",
+        "Read the notice for the next stage and the documents you must bring.",
+        "Keep a copy of the list and any call letter link.",
+        "Follow only the official website for counselling or interview dates."],
+        [("Is a place on the merit list a final selection?", "Not always. Many lists are provisional and are followed by document verification or an interview."),
+         ("Who can I contact about errors in the list?", "Use the helpdesk or grievance details on the official website.")],
+        "result-website-not-opening.html", "Result website not opening? What to do"),
+    "Admit Card": ("What to do with an admit card", [
+        "Download it only from the official link and check your name, photograph, exam date, time and centre.",
+        "Print it clearly. Carry a valid photo ID as required by the notice.",
+        "Read the exam-day instructions: reporting time, items not allowed and dress code.",
+        "If any detail is wrong, contact the authority's helpdesk well before the exam."],
+        [("What should I carry on exam day?", "Your printed admit card and a valid photo ID, plus anything the notice lists. Check the instructions on the official website."),
+         ("What if the admit card link is not opening?", "Try again later, use an alternative link on the official notice, and avoid unofficial sites.")],
+        "result-website-not-opening.html", "Result website not opening? What to do"),
+    "Answer Key": ("What to do with an answer key", [
+        "Compare your marked responses with the key and calculate your likely score using the official marking scheme.",
+        "Check whether it is a provisional or a final key.",
+        "If you plan to raise an objection, note the last date and fee, if any, on the official notice.",
+        "Keep your question paper and response sheet ready."],
+        [("Is the answer key final?", "Provisional keys can change after objections. The notice says whether a key is provisional or final."),
+         ("How do I challenge an answer?", "Follow the objection process and deadline given on the official website.")],
+        "how-to-check-exam-results.html", "How to check exam results"),
+    "Notification": ("What to do with a notification", [
+        "Read the full official notice for eligibility, age limit, vacancies, fees and dates.",
+        "Note the last date to apply and any date for correction of the form.",
+        "Keep your documents, photograph and signature ready in the required format.",
+        "Apply only on the official website and never pay anyone to apply for you."],
+        [("How do I know I am eligible?", "Eligibility, age limits and qualifications are listed in the official notification. Read it fully before applying."),
+         ("Can I apply through another website?", "No. Apply only through the portal named in the official notice.")],
+        "ibps-po-clerk-selection-process.html", "IBPS selection process guide"),
+    "Exam Schedule": ("What to do with an exam schedule", [
+        "Note your exam date, shift and subject, and check whether the schedule is tentative.",
+        "Watch the official site for the admit card, usually released a few days before the exam.",
+        "Plan travel to the exam city early if the notice says city slips are released first.",
+        "Follow only the official website for changes."],
+        [("Can the exam date change?", "Yes. Authorities sometimes revise dates. Check the official website for the latest notice."),
+         ("When will the admit card come out?", "Usually a few days before the exam, as announced by the authority.")],
+        "how-to-check-exam-results.html", "How to check exam results"),
+}
+GUIDANCE["Cutoff"] = GUIDANCE["Result"]
+
+
+def guidance_html(category):
+    title, steps, faqs, link, label = GUIDANCE.get(category, GUIDANCE["Notification"])
+    lis = "".join(f"<li>{esc(x)}</li>" for x in steps)
+    qa = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in faqs)
+    return (f"<h2>{esc(title)}</h2><ul>{lis}</ul><h2>Quick answers</h2><div class=\"faq\">{qa}</div>"
+            f'<p>Related guide: <a href="../{link}">{esc(label)}</a> &middot; <a href="../guides.html">All student guides</a></p>')
+
 
 def render_detail(item, related=None):
     ident = str(item.get("id") or "").strip()
@@ -173,7 +249,7 @@ def render_detail(item, related=None):
         rows = "".join(f'<li><a href="{esc(str(r.get("id")))}.html">{esc(short(r.get("title") or r.get("exam"), 120))}</a></li>'
                        for r in related)
         related_html = f'<h2>More recent exam updates</h2><ul class="seo-related">{rows}</ul>'
-    title_tag = short(f"{title} - {authority}", 44)
+    title_tag = title_words(title, 62)
     official_link = (f'<a class="seo-primary" href="{esc(primary)}" rel="nofollow noopener">'
                      + ("Open official application / webpage ↗" if application or (primary and primary != official) else "Open official notice / result ↗") + "</a>" if primary else "")
     pdf_link = (f'<a class="seo-secondary" href="{esc(pdf_notice)}" rel="nofollow noopener">Download official PDF notice ↗</a>'
@@ -205,7 +281,7 @@ def render_detail(item, related=None):
 .seo-related{{line-height:1.9;padding-left:20px}}.seo-related a{{color:#174f9c;font-weight:700}}
 .seo-muted{{font-size:.86rem;line-height:1.65;color:#6b7b90;margin-top:24px}}
 </style></head><body>
-<header class="top"><a class="brand" href="../"><span class="logo">GR</span><span>GoResultHub<small>Exam updates with links to official websites</small></span></a><nav><a href="../#updates">Latest updates</a><a href="../state.html">Browse states</a><a href="../about.html">About</a></nav></header>
+<header class="top"><a class="brand" href="../"><span class="logo">GR</span><span>GoResultHub<small>Exam updates with links to official websites</small></span></a><nav><a href="../#updates">Latest updates</a><a href="../guides.html">Guides</a><a href="../state.html">Browse states</a><a href="../about.html">About</a></nav></header>
 <main class="seo-wrap"><p class="seo-kicker">GORESULTHUB · {esc(category.upper())}</p>
 <article class="seo-card"><p><a href="../">Home</a> / <a href="../#updates">Latest updates</a> / {esc(category)}</p>
 <h1>{esc(title)}</h1><p class="seo-summary">{esc(description)}</p>
@@ -213,7 +289,7 @@ def render_detail(item, related=None):
 <div class="seo-note"><b>Detected by GoResultHub:</b> {esc(detected or "Date not recorded")}<br>
 <b>Publication date:</b> {esc(published or "Not separately shown by the issuing authority")}<br><b>Source:</b> {esc(authority)}</div>
 <div class="seo-actions">{official_link}{pdf_link}{portal_link}<a class="seo-secondary" href="../#updates">More exam updates</a></div>
-<h2>How to check this update</h2><ol><li>Open the official notice or result link above.</li><li>Confirm the exam name, year, dates and instructions on the issuing authority's website.</li><li>If a candidate login is required, enter your details only on the verified official portal.</li><li>Download the notice or scorecard directly from the authority if available.</li></ol>
+{guidance_html(category)}
 {related_html}
 <p class="seo-muted">GoResultHub is an independent information directory and is not affiliated with any government, board, university or recruitment authority. Detection time means when GoResultHub indexed this listing, not necessarily when the authority published it. Always verify details on the issuing authority's website.</p>
 </article></main>
@@ -225,6 +301,19 @@ def render_detail(item, related=None):
 def hub_nav(prefix=""):
     links = "".join(f'<a href="{prefix}{slug}">{esc(h1)}</a>' for slug, _c, h1, *_r in HUBS)
     return f'<nav class="seo-hubnav" aria-label="Browse by type">{links}</nav>'
+
+HUB_INTRO = {
+    "latest-results.html": "A result notice is the official announcement that an exam result, merit list or cut-off has been published. Most authorities publish a PDF of roll numbers or a login page where you enter your roll number and date of birth. Open the official link, save your result, and read the notice for the next step such as counselling, document verification or interview. New to this? Start with our guides on how to check the <a href=\"how-to-check-upsc-result.html\">UPSC</a>, <a href=\"ibps-po-clerk-selection-process.html\">IBPS</a> and <a href=\"how-to-check-ca-exam-result.html\">CA</a> results.",
+    "admit-cards.html": "An admit card (hall ticket) is your entry pass for the exam. Download it only from the official link, check your name, photograph, date, time and centre, and carry a printed copy with a valid photo ID. If any detail is wrong, contact the authority helpdesk early. If the site is slow, see our guide on <a href=\"result-website-not-opening.html\">what to do when a website is not opening</a>.",
+    "answer-keys.html": "Answer keys let you estimate your score after an exam. A provisional key can change after candidates raise objections, while a final key is used for the result. Compare your responses with the key, apply the official marking scheme, and note the objection deadline and fee if you plan to challenge an answer.",
+    "latest-jobs.html": "Recruitment notifications explain who can apply, the vacancies, the age limit, the fee and the last date. Read the full official notice before you apply, keep your documents ready, and apply only on the official website named in the notice. Never pay an agent to submit an application. For selection stages, see our <a href=\"ibps-po-clerk-selection-process.html\">IBPS selection process guide</a>.",
+}
+
+
+def hub_intro(slug):
+    text = HUB_INTRO.get(slug, "")
+    return f'<p class="seo-intro">{text}</p>' if text else ""
+
 
 def render_hub(hub, items):
     slug, _cats, h1, title_tag, meta, blurb = hub
@@ -250,14 +339,14 @@ def render_hub(hub, items):
 <meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="{BASE}/og-image.png"><meta name="twitter:image" content="{BASE}/og-image.png"><script type="application/ld+json">{item_list}</script>
 <link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="styles.css">
 <style>.seo-wrap{{max-width:960px;margin:32px auto 56px;padding:0 18px}}.seo-card{{background:#fff;border:1px solid #dce6f2;border-radius:19px;padding:clamp(22px,4vw,42px)}}
-.seo-card h1{{font-size:clamp(1.7rem,4vw,2.5rem);color:#17345b;margin:8px 0}}.seo-hubnav{{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}}
+.seo-card h1{{font-size:clamp(1.7rem,4vw,2.5rem);color:#17345b;margin:8px 0}}.seo-intro{{background:#f5f8fc;border:1px solid #e0e8f2;border-radius:12px;padding:14px 16px;line-height:1.7;color:#3c506b}}.seo-intro a{{font-weight:700}}.seo-hubnav{{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}}
 .seo-hubnav a{{background:#edf4ff;border:1px solid #d6e5fb;border-radius:999px;padding:7px 12px;font-weight:750;font-size:.85rem;color:#174f9c;text-decoration:none}}
 .seo-list{{list-style:none;padding:0;margin:18px 0}}.seo-list li{{padding:12px 0;border-bottom:1px solid #e6edf6}}
 .seo-list a{{font-weight:800;color:#174f9c;text-decoration:none;line-height:1.5}}.seo-list small{{display:block;color:#6b7b90;margin-top:3px}}</style></head><body>
-<header class="top"><a class="brand" href="./"><span class="logo">GR</span><span>GoResultHub<small>Exam updates with links to official websites</small></span></a><nav><a href="./#updates">Latest updates</a><a href="state.html">Browse states</a><a href="about.html">About</a></nav></header>
+<header class="top"><a class="brand" href="./"><span class="logo">GR</span><span>GoResultHub<small>Exam updates with links to official websites</small></span></a><nav><a href="./#updates">Latest updates</a><a href="guides.html">Guides</a><a href="state.html">Browse states</a><a href="about.html">About</a></nav></header>
 <main class="seo-wrap"><article class="seo-card"><p><a href="./">Home</a> / {esc(h1)}</p><h1>{esc(h1)}</h1>
 <p>{esc(blurb)} Updated {esc(today)}. GoResultHub links every item to the issuing authority \u2014 always confirm details there.</p>
-{hub_nav()}<ol class="seo-list">{"".join(rows) or "<li>No updates indexed yet. Please check back shortly.</li>"}</ol></article></main>
+{hub_intro(slug)}{hub_nav()}<ol class="seo-list">{"".join(rows) or "<li>No updates indexed yet. Please check back shortly.</li>"}</ol></article></main>
 <footer><div><a class="brand footbrand" href="./"><span class="logo">GR</span><span>GoResultHub<small>Exam updates with links to official websites</small></span></a></div><div class="footlinks"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="disclaimer.html">Disclaimer</a><a href="contact.html">Contact</a></div><p class="copyright">\u00a9 GoResultHub</p></footer>
 <script src="cookie-consent.js" defer></script><script src="monetization.js" defer></script>
 </body></html>
