@@ -10,6 +10,9 @@ on:
   # Automatic scans are driven by the scheduled fast lane and 30-minute full sweep.
   # Removing the duplicate external repository_dispatch trigger prevents a second
   # stream of five-minute scans from building up behind long-running scans.
+  # Optional external ping (see UPDATE_SPEED_GUIDE.md) because GitHub cron is often delayed.
+  repository_dispatch:
+    types: [scan]
   workflow_dispatch:
   push:
     branches: [main]
@@ -32,11 +35,13 @@ permissions:
   id-token: write
 
 concurrency:
-  # Keep the 10-minute priority lane independent from the slower full registry sweep.
-  # This prevents a long full scan from holding priority checks in a queue.
-  group: ${{ github.event_name == 'schedule' && github.event.schedule == '5,15,25,35,45,55 * * * *' && 'goresult-hub-priority' || 'goresult-hub-full' }}
+  # Two independent lanes (fast priority lane / slower full sweep).
+  # IMPORTANT: no "queue: max". With scans that take ~10 minutes and a trigger every
+  # 10 minutes, an unbounded queue builds a growing backlog, so the site gets older
+  # and older data. The default keeps one running + one pending run per lane; a newer
+  # pending run simply replaces an older one, so the feed never falls behind.
+  group: ${{ (github.event_name == 'repository_dispatch' || (github.event_name == 'schedule' && github.event.schedule == '5,15,25,35,45,55 * * * *')) && 'goresult-hub-priority' || 'goresult-hub-full' }}
   cancel-in-progress: false
-  queue: max
 
 jobs:
   check:
@@ -46,7 +51,9 @@ jobs:
     # environment (including pip). The previous Windows self-hosted runner had
     # an incomplete Python install and could not install checker dependencies.
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 25
+    env:
+      PRIORITY_LANE: ${{ github.event_name == 'repository_dispatch' || (github.event_name == 'schedule' && github.event.schedule == '5,15,25,35,45,55 * * * *') }}
     defaults:
       run:
         shell: bash
@@ -140,6 +147,8 @@ jobs:
           node --check site/live-alerts.js
 
       - name: Run offline checker regression tests
+        # Tests also run in validate.yml; do not let them gate the 10-minute feed.
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
         run: python -m unittest discover -s checker -p "test_*.py" -v
 
       - name: Run exam checker
@@ -151,9 +160,9 @@ jobs:
           TG_CHANNEL: ${{ secrets.TG_CHANNEL }}
           # Fast scheduled runs cover high-priority official portals every 10 minutes.
           # The half-hourly sweep scans the full enabled registry.
-          SOURCE_IDS: ${{ github.event_name == 'schedule' && github.event.schedule == '5,15,25,35,45,55 * * * *' && 'upsc,upsc-results,ssc,ibps,sbi-careers,rbi-opportunities,nta,nta-notice-board-archive,nta-exam-results,jeemain,neet,cuet,ugcnet,rrb-bbs,rrb-sec,rrb-ahmedabad,rrb-ajmer,rrb-allahabad,rrb-bangalore,rrb-bhopal,rrb-bilaspur,rrb-chennai,rrb-gorakhpur,rrb-guwahati,rrb-kolkata,rrb-mumbai,rrb-patna,rrb-ranchi,vyapam-cg,cgpsc,cgbse,mpbse,mppsc,mpesb,bseb,bssc,btsc,upsssc,uppsc,bihar-police' || '' }}
-          SOURCE_TIMEOUT_SECONDS: ${{ github.event_name == 'schedule' && github.event.schedule == '5,15,25,35,45,55 * * * *' && '15' || '20' }}
-          SOURCE_RETRIES: ${{ github.event_name == 'schedule' && github.event.schedule == '5,15,25,35,45,55 * * * *' && '2' || '3' }}
+          SOURCE_IDS: ${{ env.PRIORITY_LANE == 'true' && 'upsc,upsc-results,ssc,ibps,sbi-careers,rbi-opportunities,nta,nta-notice-board-archive,nta-exam-results,jeemain,neet,cuet,ugcnet,rrb-bbs,rrb-sec,rrb-ahmedabad,rrb-ajmer,rrb-allahabad,rrb-bangalore,rrb-bhopal,rrb-bilaspur,rrb-chennai,rrb-gorakhpur,rrb-guwahati,rrb-kolkata,rrb-mumbai,rrb-patna,rrb-ranchi,vyapam-cg,cgpsc,cgbse,mpbse,mppsc,mpesb,bseb,bssc,btsc,upsssc,uppsc,bihar-police' || '' }}
+          SOURCE_TIMEOUT_SECONDS: ${{ env.PRIORITY_LANE == 'true' && '15' || '20' }}
+          SOURCE_RETRIES: ${{ env.PRIORITY_LANE == 'true' && '2' || '3' }}
           SOURCE_WORKERS: "24"
           SOURCE_HOST_CONCURRENCY: "3"
           SOURCE_HOST_INTERVAL_SECONDS: "0.2"
@@ -342,10 +351,10 @@ jobs:
     needs: check
     if: needs.check.outputs.changed == 'true' || github.event_name == 'push'
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     concurrency:
       group: goresult-hub-pages-deploy
       cancel-in-progress: false
-      queue: max
     permissions:
       pages: write
       id-token: write

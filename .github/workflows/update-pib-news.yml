@@ -13,13 +13,13 @@ permissions:
   id-token: write
 
 concurrency:
-  group: goresult-hub-publish-queue-ubuntu-v6
+  group: goresult-hub-pib
   cancel-in-progress: false
 
 jobs:
   update-pib:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     concurrency:
       group: goresult-hub-pages-deploy
       cancel-in-progress: false
