@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-03T07:44:48.238123+00:00",
-  "scan_started_at": "2026-12-03T07:41:09.487489+00:00",
-  "sources_enabled": 40,
-  "sources_succeeded": 16,
-  "sources_failed": 24,
-  "new_candidates": 0,
-  "recovered_records": 31,
-  "telegram_posts_sent": 0,
-  "alerts_pending": 0,
+  "last_checked_at": "2026-12-03T07:48:45.679333+00:00",
+  "scan_started_at": "2026-12-03T07:30:45.690698+00:00",
+  "sources_enabled": 303,
+  "sources_succeeded": 185,
+  "sources_failed": 118,
+  "new_candidates": 22,
+  "recovered_records": 420,
+  "telegram_posts_sent": 10,
+  "alerts_pending": 12,
   "alerts_held_for_review": 560,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 84, ConnectionError: 22, SSLError: 20, HTTPError: 18, ReadTimeout: 1",
+  "failure_types": "ConnectTimeout: 84, ConnectionError: 24, SSLError: 21, HTTPError: 19",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -133,6 +133,10 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "coal-india-careers",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "coast-guard-home",
       "error_type": "SSLError"
     },
@@ -147,6 +151,10 @@
     {
       "source_id": "drdo-rac",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "du",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "du-exam-branch",
@@ -193,6 +201,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "ibps-csa-xvi",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "ibps-rrb",
       "error_type": "SSLError"
     },
@@ -202,7 +214,7 @@
     },
     {
       "source_id": "indian-airforce-afcat",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "indian-airforce-jobs",
@@ -231,10 +243,6 @@
     {
       "source_id": "indian-navy-jobs",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "irdai-careers",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "jadavpur-university",
@@ -318,6 +326,10 @@
     },
     {
       "source_id": "mppsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "mumbai-university",
       "error_type": "ConnectTimeout"
     },
     {
