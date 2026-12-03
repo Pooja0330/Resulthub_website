@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-03T12:05:51.049419+00:00",
-  "scan_started_at": "2026-12-03T12:01:44.942765+00:00",
-  "sources_enabled": 40,
-  "sources_succeeded": 16,
-  "sources_failed": 24,
-  "new_candidates": 0,
-  "recovered_records": 31,
-  "telegram_posts_sent": 0,
-  "alerts_pending": 0,
+  "last_checked_at": "2026-12-03T12:08:50.012614+00:00",
+  "scan_started_at": "2026-12-03T11:56:26.878523+00:00",
+  "sources_enabled": 303,
+  "sources_succeeded": 187,
+  "sources_failed": 116,
+  "new_candidates": 20,
+  "recovered_records": 426,
+  "telegram_posts_sent": 10,
+  "alerts_pending": 10,
   "alerts_held_for_review": 560,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 84, ConnectionError: 24, SSLError: 21, HTTPError: 19",
+  "failure_types": "ConnectTimeout: 83, ConnectionError: 23, SSLError: 21, HTTPError: 19",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -131,10 +131,6 @@
     {
       "source_id": "cisce-results",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "coast-guard-home",
@@ -326,10 +322,6 @@
     },
     {
       "source_id": "mppsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "mumbai-university",
       "error_type": "ConnectTimeout"
     },
     {
