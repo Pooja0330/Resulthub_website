@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-04T14:24:53.477776+00:00",
-  "scan_started_at": "2026-12-04T14:21:10.397768+00:00",
+  "last_checked_at": "2026-12-04T14:29:24.627353+00:00",
+  "scan_started_at": "2026-12-04T14:26:06.391086+00:00",
   "sources_enabled": 40,
-  "sources_succeeded": 16,
-  "sources_failed": 24,
+  "sources_succeeded": 15,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 40,
+  "recovered_records": 38,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 561,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 78
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 83, ConnectionError: 24, HTTPError: 22, SSLError: 21",
+  "failure_types": "ConnectTimeout: 83, ConnectionError: 24, HTTPError: 22, SSLError: 21, ReadTimeout: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -75,6 +75,10 @@
     {
       "source_id": "barc-careers",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "bihar-police",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bihar-state-health-society-results-archive",
