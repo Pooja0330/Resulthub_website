@@ -430,8 +430,14 @@ def build():
 
 if __name__ == "__main__":
     build()
-    try:
+        try:
         import build_state_pages
         build_state_pages.main()
     except Exception as error:
         print("State pages skipped:", error)
+
+    try:
+        import build_exam_pages
+        build_exam_pages.main()
+    except Exception as error:
+        print("Exam pages skipped:", error)
