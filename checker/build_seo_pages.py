@@ -41,7 +41,7 @@ BASE_SITEMAP = [
     "/editorial-policy.html", "/privacy.html", "/disclaimer.html", "/terms.html",
     "/guides.html", "/how-to-check-upsc-result.html", "/ibps-po-clerk-selection-process.html",
     "/how-to-check-ca-exam-result.html", "/ielts-score-guide.html", "/gre-score-guide.html",
-    "/gmat-score-guide.html", "/result-website-not-opening.html",
+    "/gmat-score-guide.html", "/result-website-not-opening.html", "/ibps-po-2026.html",
 ]
 
 def esc(value):
