@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-04T11:20:08.411777+00:00",
-  "scan_started_at": "2026-12-04T11:16:09.386760+00:00",
-  "sources_enabled": 40,
-  "sources_succeeded": 16,
-  "sources_failed": 24,
+  "last_checked_at": "2026-12-04T11:22:57.702637+00:00",
+  "scan_started_at": "2026-12-04T11:07:03.460834+00:00",
+  "sources_enabled": 303,
+  "sources_succeeded": 185,
+  "sources_failed": 118,
   "new_candidates": 0,
-  "recovered_records": 40,
+  "recovered_records": 439,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 563,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 78
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 89, ConnectionError: 24, HTTPError: 22, SSLError: 20",
+  "failure_types": "ConnectTimeout: 82, ConnectionError: 25, SSLError: 21, HTTPError: 20",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -46,7 +46,7 @@
     },
     {
       "source_id": "ap-police",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-psc",
@@ -145,14 +145,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "columbia-ciet-raipur",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "columbia-institute-pharmacy-raipur",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "drdo-careers",
       "error_type": "ConnectionError"
     },
@@ -217,10 +209,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-rrb-xv",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "iiser-admissions",
       "error_type": "SSLError"
     },
@@ -257,16 +245,8 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "irdai-careers",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "jadavpur-university",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "jharkhand-psc",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "jkbose",
@@ -322,10 +302,6 @@
     },
     {
       "source_id": "manipur-board",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "meghalaya-board",
       "error_type": "ConnectTimeout"
     },
     {
@@ -557,10 +533,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "sikkim-university",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "tamilnadu-board-official",
       "error_type": "SSLError"
     },
@@ -570,7 +542,7 @@
     },
     {
       "source_id": "tnmrbrecruit",
-      "error_type": "ConnectTimeout"
+      "error_type": "SSLError"
     },
     {
       "source_id": "tnresults",
