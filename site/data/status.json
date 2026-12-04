@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-04T12:33:49.069636+00:00",
-  "scan_started_at": "2026-12-04T12:31:32.534591+00:00",
+  "last_checked_at": "2026-12-04T12:39:19.715822+00:00",
+  "scan_started_at": "2026-12-04T12:36:01.694918+00:00",
   "sources_enabled": 40,
-  "sources_succeeded": 15,
-  "sources_failed": 25,
+  "sources_succeeded": 16,
+  "sources_failed": 24,
   "new_candidates": 0,
-  "recovered_records": 34,
+  "recovered_records": 37,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 563,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 78
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 82, ConnectionError: 25, HTTPError: 21, SSLError: 21",
+  "failure_types": "ConnectTimeout: 82, ConnectionError: 25, SSLError: 21, HTTPError: 20",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -407,10 +407,6 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rbi-opportunities",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "resultbharat-syllabus",
