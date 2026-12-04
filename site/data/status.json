@@ -1,6 +1,6 @@
 {
-  "last_checked_at": "2026-12-04T02:14:56.763599+00:00",
-  "scan_started_at": "2026-12-04T02:11:10.893058+00:00",
+  "last_checked_at": "2026-12-04T02:18:24.673422+00:00",
+  "scan_started_at": "2026-12-04T02:15:59.660552+00:00",
   "sources_enabled": 40,
   "sources_succeeded": 16,
   "sources_failed": 24,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 77
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 87, ConnectionError: 24, SSLError: 21, HTTPError: 20",
+  "failure_types": "ConnectTimeout: 86, ConnectionError: 25, SSLError: 21, HTTPError: 20",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -590,7 +590,7 @@
     },
     {
       "source_id": "upsssc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "utkal-university",
