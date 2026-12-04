@@ -50,7 +50,7 @@ jobs:
     # Use GitHub-hosted Ubuntu so setup-python provisions a complete Python
     # environment (including pip). The previous Windows self-hosted runner had
     # an incomplete Python install and could not install checker dependencies.
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.CHECK_RUNNER || 'ubuntu-latest' }}
     timeout-minutes: 25
     env:
       PRIORITY_LANE: ${{ github.event_name == 'repository_dispatch' || (github.event_name == 'schedule' && github.event.schedule == '5,15,25,35,45,55 * * * *') }}
