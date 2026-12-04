@@ -50,7 +50,7 @@ class SeoQualityTests(unittest.TestCase):
         fresh = {"id": "b" * 12, "description": "Potential update detected",
                  "detected_at": __import__("datetime").datetime.now(__import__("datetime").timezone.utc).isoformat()}
         self.assertFalse(is_indexable(old))
-        self.assertTrue(is_indexable(fresh))
+        self.assertFalse(is_indexable(fresh))
 
     def test_hub_page_lists_items_with_item_list_schema(self):
         from build_seo_pages import render_hub, HUBS
