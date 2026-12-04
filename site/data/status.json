@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-04T14:43:52.324793+00:00",
-  "scan_started_at": "2026-12-04T14:41:19.243551+00:00",
-  "sources_enabled": 40,
-  "sources_succeeded": 16,
-  "sources_failed": 24,
-  "new_candidates": 0,
-  "recovered_records": 40,
-  "telegram_posts_sent": 0,
+  "last_checked_at": "2026-12-04T14:47:36.236419+00:00",
+  "scan_started_at": "2026-12-04T14:37:40.965444+00:00",
+  "sources_enabled": 303,
+  "sources_succeeded": 182,
+  "sources_failed": 121,
+  "new_candidates": 2,
+  "recovered_records": 437,
+  "telegram_posts_sent": 2,
   "alerts_pending": 0,
   "alerts_held_for_review": 561,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 78
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 83, ConnectionError: 24, HTTPError: 22, SSLError: 21",
+  "failure_types": "ConnectTimeout: 85, ConnectionError: 25, HTTPError: 21, SSLError: 20",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -189,7 +189,15 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "hpbose-results",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "hpsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "hpssc",
       "error_type": "ConnectTimeout"
     },
     {
@@ -198,14 +206,6 @@
     },
     {
       "source_id": "ibps-calendar",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-careers",
-      "error_type": "HTTPError"
-    },
-    {
-      "source_id": "ibps-recent-updates",
       "error_type": "SSLError"
     },
     {
@@ -395,6 +395,10 @@
     {
       "source_id": "pondicherry-university-old-results",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "portal-maharashtra-maharashtra-gov-in",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "punjab-psc",
