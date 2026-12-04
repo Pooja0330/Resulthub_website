@@ -90,14 +90,9 @@ def age_days(item):
         return 9999
 
 def is_indexable(item):
-    """Old auto-detected listings that carry no original text are thin content:
-    keep them reachable but out of the index and sitemap. Fresh ones stay indexed."""
-    if item.get("archive"):
-        return False
-    if JUNK_TITLE_RE.search(str(item.get("title") or item.get("exam") or "")):
-        return False
-    limit = 30 if not is_boilerplate(item) else 10
-    return age_days(item) <= limit
+    """Auto-detected update pages stay visible to visitors,
+    but are kept out of Google's index and the sitemap."""
+    return False
 
 def is_live_item(item):
     title = str(item.get("title") or item.get("exam") or "").strip()
