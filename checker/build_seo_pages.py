@@ -42,6 +42,9 @@ BASE_SITEMAP = [
     "/guides.html", "/how-to-check-upsc-result.html", "/ibps-po-clerk-selection-process.html",
     "/how-to-check-ca-exam-result.html", "/ielts-score-guide.html", "/gre-score-guide.html",
     "/gmat-score-guide.html", "/result-website-not-opening.html", "/ibps-po-2026.html",
+    "/ssc-cgl-2026.html", "/upsc-cse-2026.html", "/sbi-po-2026.html", "/rrb-ntpc-2026.html",
+    "/jee-main-2027.html", "/neet-ug-2027.html", "/cuet-ug-2027.html", "/gate-2027.html",
+    "/cat-2026.html", "/ca-exam-january-2027.html",
 ]
 
 def esc(value):
@@ -427,3 +430,8 @@ def build():
 
 if __name__ == "__main__":
     build()
+    try:
+        import build_state_pages
+        build_state_pages.main()
+    except Exception as error:
+        print("State pages skipped:", error)
