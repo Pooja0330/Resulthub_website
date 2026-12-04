@@ -1,6 +1,6 @@
 {
-  "last_checked_at": "2026-12-04T06:49:44.416213+00:00",
-  "scan_started_at": "2026-12-04T06:46:18.478615+00:00",
+  "last_checked_at": "2026-12-04T06:53:51.370822+00:00",
+  "scan_started_at": "2026-12-04T06:51:06.544505+00:00",
   "sources_enabled": 40,
   "sources_succeeded": 16,
   "sources_failed": 24,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 78
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 87, ConnectionError: 24, SSLError: 21, HTTPError: 20",
+  "failure_types": "ConnectTimeout: 87, ConnectionError: 23, SSLError: 21, HTTPError: 20, ReadTimeout: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -90,7 +90,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bssc",
