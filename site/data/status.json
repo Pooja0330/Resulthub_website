@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-05T08:53:51.915321+00:00",
-  "scan_started_at": "2026-12-05T08:51:07.171286+00:00",
-  "sources_enabled": 40,
-  "sources_succeeded": 16,
-  "sources_failed": 24,
-  "new_candidates": 0,
-  "recovered_records": 33,
-  "telegram_posts_sent": 0,
+  "last_checked_at": "2026-12-05T08:54:59.294773+00:00",
+  "scan_started_at": "2026-12-05T08:44:06.854536+00:00",
+  "sources_enabled": 303,
+  "sources_succeeded": 182,
+  "sources_failed": 121,
+  "new_candidates": 2,
+  "recovered_records": 436,
+  "telegram_posts_sent": 2,
   "alerts_pending": 0,
   "alerts_held_for_review": 561,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 78
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 84, ConnectionError: 23, SSLError: 23, HTTPError: 20, ValueError: 1",
+  "failure_types": "ConnectTimeout: 85, ConnectionError: 23, SSLError: 23, HTTPError: 19, ValueError: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -209,10 +209,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-careers",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "ibps-rrb",
       "error_type": "SSLError"
     },
@@ -334,6 +330,10 @@
     },
     {
       "source_id": "mppsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "mumbai-university",
       "error_type": "ConnectTimeout"
     },
     {
