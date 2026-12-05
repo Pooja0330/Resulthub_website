@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-05T17:52:50.927784+00:00",
-  "scan_started_at": "2026-12-05T17:51:00.197107+00:00",
-  "sources_enabled": 40,
-  "sources_succeeded": 16,
-  "sources_failed": 24,
-  "new_candidates": 0,
-  "recovered_records": 33,
-  "telegram_posts_sent": 0,
-  "alerts_pending": 0,
+  "last_checked_at": "2026-12-05T17:59:26.196409+00:00",
+  "scan_started_at": "2026-12-05T17:41:29.748576+00:00",
+  "sources_enabled": 303,
+  "sources_succeeded": 179,
+  "sources_failed": 124,
+  "new_candidates": 21,
+  "recovered_records": 428,
+  "telegram_posts_sent": 10,
+  "alerts_pending": 11,
   "alerts_held_for_review": 561,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 78
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 85, ConnectionError: 23, SSLError: 23, HTTPError: 19, ValueError: 1",
+  "failure_types": "ConnectTimeout: 86, ConnectionError: 24, SSLError: 22, HTTPError: 21, ValueError: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -141,6 +141,10 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "coal-india-careers",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "coast-guard-home",
       "error_type": "SSLError"
     },
@@ -197,7 +201,15 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "hpbose-results",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "hpsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "hpssc",
       "error_type": "ConnectTimeout"
     },
     {
@@ -207,6 +219,10 @@
     {
       "source_id": "ibps-calendar",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-careers",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "ibps-rrb",
@@ -389,12 +405,12 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "osssc",
+      "source_id": "patna-university",
       "error_type": "SSLError"
     },
     {
-      "source_id": "patna-university",
-      "error_type": "SSLError"
+      "source_id": "pondicherry-university-old-results",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "punjab-psc",
@@ -534,10 +550,6 @@
     },
     {
       "source_id": "sikkim-psc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "ssb-recruitment",
       "error_type": "ConnectTimeout"
     },
     {
