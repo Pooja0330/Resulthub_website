@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-05T23:58:05.683095+00:00",
-  "scan_started_at": "2026-12-05T23:55:48.191375+00:00",
-  "sources_enabled": 40,
-  "sources_succeeded": 16,
-  "sources_failed": 24,
-  "new_candidates": 0,
-  "recovered_records": 30,
-  "telegram_posts_sent": 0,
+  "last_checked_at": "2026-12-05T23:59:56.404900+00:00",
+  "scan_started_at": "2026-12-05T23:44:48.364879+00:00",
+  "sources_enabled": 303,
+  "sources_succeeded": 177,
+  "sources_failed": 126,
+  "new_candidates": 1,
+  "recovered_records": 399,
+  "telegram_posts_sent": 1,
   "alerts_pending": 0,
   "alerts_held_for_review": 561,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 78
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 86, ConnectionError: 24, SSLError: 22, HTTPError: 21, ValueError: 1",
+  "failure_types": "ConnectTimeout: 85, ConnectionError: 25, SSLError: 23, HTTPError: 22, ValueError: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -210,7 +210,7 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "hptu",
@@ -225,8 +225,16 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "ibps-po-mt",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "ibps-rrb",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "icmr-careers",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "iiser-admissions",
@@ -405,6 +413,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "osssc",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "patna-university",
       "error_type": "SSLError"
     },
@@ -559,10 +571,6 @@
     {
       "source_id": "telangana-results",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "telangana-tslprb",
-      "error_type": "SSLError"
     },
     {
       "source_id": "tnmrbrecruit",
