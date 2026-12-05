@@ -40,7 +40,7 @@ concurrency:
   # 10 minutes, an unbounded queue builds a growing backlog, so the site gets older
   # and older data. The default keeps one running + one pending run per lane; a newer
   # pending run simply replaces an older one, so the feed never falls behind.
-  group: ${{ (github.event_name == 'repository_dispatch' || (github.event_name == 'schedule' && github.event.schedule == '5,15,25,35,45,55 * * * *')) && 'goresult-hub-priority' || 'goresult-hub-full' }}
+  group: ${{ (github.event_name == 'repository_dispatch' || (github.event_name == 'schedule' && github.event.schedule == '5,15,25,35,45,55 * * * *')) && 'goresult-hub-priority-v2' || 'goresult-hub-full-v2' }}
   cancel-in-progress: false
 
 jobs:
