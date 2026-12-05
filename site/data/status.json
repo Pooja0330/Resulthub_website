@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-05T06:53:24.037925+00:00",
-  "scan_started_at": "2026-12-05T06:51:06.720568+00:00",
-  "sources_enabled": 40,
-  "sources_succeeded": 16,
-  "sources_failed": 24,
+  "last_checked_at": "2026-12-05T06:54:58.623051+00:00",
+  "scan_started_at": "2026-12-05T06:41:34.392833+00:00",
+  "sources_enabled": 303,
+  "sources_succeeded": 182,
+  "sources_failed": 121,
   "new_candidates": 0,
-  "recovered_records": 33,
+  "recovered_records": 452,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 561,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 78
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 85, ConnectionError: 25, HTTPError: 21, SSLError: 20",
+  "failure_types": "ConnectTimeout: 84, ConnectionError: 23, SSLError: 23, HTTPError: 20, ValueError: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -67,6 +67,14 @@
     {
       "source_id": "arunachal-psc",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "assam-board",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "assam-board-official",
+      "error_type": "SSLError"
     },
     {
       "source_id": "assam-direct",
@@ -189,24 +197,20 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "hpbose-results",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "hpsc",
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "hpssc",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "hptu",
-      "error_type": "HTTPError"
+      "error_type": "ValueError"
     },
     {
       "source_id": "ibps-calendar",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-careers",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "ibps-rrb",
@@ -393,14 +397,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "pondicherry-university-old-results",
-      "error_type": "HTTPError"
-    },
-    {
-      "source_id": "portal-maharashtra-maharashtra-gov-in",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "punjab-psc",
       "error_type": "ConnectTimeout"
     },
@@ -415,10 +411,6 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rajasthan-university",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "resultbharat-syllabus",
@@ -545,12 +537,20 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "ssb-recruitment",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "tamilnadu-board-official",
       "error_type": "SSLError"
     },
     {
       "source_id": "telangana-results",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "telangana-tslprb",
+      "error_type": "SSLError"
     },
     {
       "source_id": "tnmrbrecruit",
