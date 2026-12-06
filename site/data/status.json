@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-06T07:59:28.088675+00:00",
-  "scan_started_at": "2026-12-06T07:56:00.203928+00:00",
+  "last_checked_at": "2026-12-06T08:05:01.168563+00:00",
+  "scan_started_at": "2026-12-06T08:01:39.213316+00:00",
   "sources_enabled": 40,
-  "sources_succeeded": 16,
-  "sources_failed": 24,
+  "sources_succeeded": 14,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 30,
+  "recovered_records": 25,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 561,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 78
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 82, ConnectionError: 26, HTTPError: 23, SSLError: 22, ValueError: 1",
+  "failure_types": "ConnectTimeout: 82, ConnectionError: 29, HTTPError: 23, SSLError: 21, ValueError: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -85,6 +85,10 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "bihar-police",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "bihar-state-health-society-results-archive",
       "error_type": "SSLError"
     },
@@ -102,7 +106,11 @@
     },
     {
       "source_id": "bssc",
-      "error_type": "SSLError"
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "btsc",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "cbse-previous-years-results",
