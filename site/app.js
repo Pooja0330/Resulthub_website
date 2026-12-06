@@ -393,7 +393,7 @@ function dedupeVisibleItems(items, options={}){
 }
 const searchTextCache = new WeakMap();
 function normalizeSearchText(value){
- return String(value||"").toLocaleLowerCase().normalize("NFKC").replace(/[’']/g," ").replace(/[^\\p{L}\\p{M}\\p{N}]+/gu," ").trim().replace(/\\s+/g," ");
+ return String(value||"").toLocaleLowerCase().normalize("NFKC").replace(/[’']/g," ").replace(/[^\p{L}\p{M}\p{N}]+/gu," ").trim().replace(/\s+/g," ");
 }
 function searchableText(item){
  if(!item||typeof item!=="object")return "";
@@ -440,8 +440,8 @@ function renderPriorityExamAlerts(){
   // When a student selects a category, keep the priority panel in sync too.
   if(selectedBrowse&&!browseMatches(x,selectedBrowse))return false;
   if(/annual results old|old archive|historical|research project|sponsored project|project staff|project assistant|project fellow|families in transition|ice hockey association|sports association/i.test(title))return false;
-  if(/^(?:download advertisement|apply online)\\b/i.test(title)&&!/\\b(post|officer|clerk|assistant|manager|engineer|probationary|junior associate|recruitment|vacanc(?:y|ies)|advertisement no)\\b/i.test(title))return false;
-  if(source==="University Results"&&!/\\b(result|results|scorecard|marksheet|mark sheet|merit list|admission|admissions|entrance|counselling|counseling|examination|exam|semester|hall ticket|admit card|answer key|date sheet|time table|timetable|back paper|revaluation|supplementary)\\b/i.test(title))return false;
+  if(/^(?:download advertisement|apply online)\b/i.test(title)&&!/\b(post|officer|clerk|assistant|manager|engineer|probationary|junior associate|recruitment|vacanc(?:y|ies)|advertisement no)\b/i.test(title))return false;
+  if(source==="University Results"&&!/\b(result|results|scorecard|marksheet|mark sheet|merit list|admission|admissions|entrance|counselling|counseling|examination|exam|semester|hall ticket|admit card|answer key|date sheet|time table|timetable|back paper|revaluation|supplementary)\b/i.test(title))return false;
   return true;
  }))
   // The live monitor must show newly detected or newly delivered notices first.
