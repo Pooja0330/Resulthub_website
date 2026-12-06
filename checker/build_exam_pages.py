@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "site"
 BASE = "https://goresulthub.com"
 TODAY = datetime.now(timezone.utc)
-TODAY_TXT = TODAY.strftime("%-d %B %Y")
+TODAY_TXT = f"{TODAY.day} {TODAY.strftime('%B %Y')}"
 
 # Hand-written exam pages that already exist on the site.
 FEATURED = [
@@ -379,7 +379,8 @@ def page_name(slug):
 
 def short_date(stamp):
     try:
-        return datetime.fromisoformat(str(stamp).replace("Z", "+00:00")).strftime("%-d %b %Y")
+        d = datetime.fromisoformat(str(stamp).replace("Z", "+00:00"))
+        return f"{d.day} {d.strftime('%b %Y')}"
     except ValueError:
         return ""
 
