@@ -434,7 +434,23 @@ GRID_CSS = ("<style>.rh-grid{max-width:1180px;margin:22px auto 8px;padding:0 16p
             ".rh-new{display:inline-block;background:#e11d48;color:#fff;border-radius:4px;font-size:.66rem;font-weight:800;padding:1px 5px;margin-left:6px;vertical-align:middle}"
             ".rh-more{display:block;text-align:center;padding:10px;font-weight:800;color:#174f9c;text-decoration:none;background:#f4f8ff}"
             ".rh-grid-head{max-width:1180px;margin:18px auto 0;padding:0 16px}.rh-grid-head h2{margin:0;color:#17345b}"
-            ".rh-grid-head p{margin:4px 0 0;color:#5b6d84}</style>")
+            ".rh-grid-head p{margin:4px 0 0;color:#5b6d84}"
+            ".rh-search{max-width:1148px;margin:20px auto 0;display:flex;gap:6px;background:#fff;border:2px solid #174f9c;"
+            "border-radius:14px;padding:6px;box-shadow:0 8px 24px #153b6b1a}"
+            ".rh-search-wrap{padding:0 16px}.rh-search input{flex:1;min-width:0;border:0;outline:0;padding:13px 14px;"
+            "font:inherit;font-size:1rem;border-radius:10px}.rh-search button{border:0;border-radius:10px;background:#174f9c;"
+            "color:#fff;font-weight:800;padding:0 22px;cursor:pointer;font-size:.95rem}"
+            "@media(max-width:580px){.rh-search button{padding:0 14px}}</style>")
+GRID_SEARCH = ('<div class="rh-search-wrap"><form class="rh-search" id="rhSearch" action="./#updates" method="get" role="search">'
+               '<label class="sr" for="rhSearchInput">Search exams, results and jobs</label>'
+               '<input id="rhSearchInput" name="q" type="search" autocomplete="off" '
+               'placeholder="Search any exam, result, admit card or job \u2014 e.g. SSC CGL, UPSC, Bihar">'
+               '<button type="submit">Search</button></form></div>'
+               '<script>(function(){var f=document.getElementById("rhSearch");if(!f)return;'
+               'f.addEventListener("submit",function(e){var v=document.getElementById("rhSearchInput").value.trim();'
+               'var box=document.getElementById("latestSearchInput"),form=document.getElementById("latestSearchForm");'
+               'if(!v||!box||!form)return;e.preventDefault();box.value=v;'
+               'if(form.requestSubmit)form.requestSubmit();else form.dispatchEvent(new Event("submit",{cancelable:true}));});})();</script>')
 
 
 def grid_rank(item):
@@ -477,7 +493,7 @@ def render_grid(live):
                          f'<a class="rh-more" href="{more}">View more {esc(title.lower())} →</a></section>')
     links = ('<p><a href="all-exams.html">All exams</a> · <a href="states-exam-results.html">Results by state</a> · '
              '<a href="https://t.me/+syZNzwGOHGc0YTBl" target="_blank" rel="noopener noreferrer">Join Telegram for instant alerts</a></p>')
-    return (f'{GRID_START}{GRID_CSS}<div class="rh-grid-head"><h2>Latest updates at a glance</h2>{links}</div>'
+    return (f'{GRID_START}{GRID_CSS}{GRID_SEARCH}<div class="rh-grid-head"><h2>Latest updates at a glance</h2>{links}</div>'
             f'<div class="rh-grid">{"".join(boxes)}</div>{GRID_END}')
 
 
