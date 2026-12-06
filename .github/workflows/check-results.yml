@@ -6,7 +6,7 @@ on:
     # Fast lane: high-priority exam/recruitment portals every 10 minutes.
     # Full registry sweep twice an hour. GitHub cron is UTC.
     - cron: '5,15,25,35,45,55 * * * *'
-    - cron: '0,30 * * * *'
+    - cron: '17,47 * * * *'
   # Automatic scans are driven by the scheduled fast lane and 30-minute full sweep.
   # Removing the duplicate external repository_dispatch trigger prevents a second
   # stream of five-minute scans from building up behind long-running scans.
