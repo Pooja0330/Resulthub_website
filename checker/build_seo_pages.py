@@ -374,6 +374,129 @@ def inject_homepage(items):
         text = text.replace(marker, block + marker, 1)
     path.write_text(text, encoding="utf-8")
 
+
+# ---------------------------------------------------------------------------
+# Sarkari-style homepage grid: plain-HTML boxes (Results, Admit Cards, Jobs...)
+# that load instantly, before any JavaScript runs.
+# ---------------------------------------------------------------------------
+GRID_START, GRID_END = "<!--HOME-GRID-START-->", "<!--HOME-GRID-END-->"
+_CLEAN_PATTERNS = [
+    r"\bcl\w{1,3}k\s+here\s+(?:to|for)\s+(?:view/?\s*)?(?:down\w*|view|check|see|apply)?\s*(?:the\s+)?",
+    r"\bcl\w{1,3}k\s+here\b", r"format:\s*pdf.*$", r"\bpdf\s*\(\s*[\d.]+\s*[km]b\s*\)", r"\(\s*[\d.]+\s*[km]b\s*\)",
+    r"open in your browser.*$", r"\bread\s+more\b", r"\bview\s+details?\b", r"\bnew!?$", r"\bnew!",
+    r"^\s*(?:\d{1,2}[./-]\d{1,2}[./-]\d{2,4}|\d{1,2}\s+\d{1,2}\s+\w{3}\s+\d{4}|\d{1,2}\s+\w{3,9},?\s+\d{4})\s*[-:|–]?\s*",
+    r"^\s*\d{1,3}\s+(?=[A-Za-z])", r"^\s*\d{1,3}[.)]\s*",
+]
+LOW_VALUE_RE = re.compile(r"ph\.?\s?d|semester|course\s*work|m\.?\s?phil|session\s+20\d\d|notification of result\s*[–-]|"
+                          r"vacancies view all|press release of|scholarship", re.I)
+IMPORTANT_SRC_RE = re.compile(r"commission|board|recruitment|selection|service|ibps|\bssc\b|upsc|\bnta\b|national testing|"
+                              r"railway|\brrb\b|\brrc\b|police|bank|\bsbi\b|\brbi\b|exam|vyapam|council|nbems|icai|"
+                              r"armed|army|navy|air force|high court|testing|cbse|nios", re.I)
+
+def clean_title(value):
+    text = re.sub(r"\s+", " ", str(value or "")).strip()
+    for pat in _CLEAN_PATTERNS:
+        text = re.sub(pat, " ", text, flags=re.I)
+    text = re.sub(r"\s+", " ", text).strip(" -:|.,")
+    letters = [c for c in text if c.isalpha()]
+    if letters and sum(c.isupper() for c in letters) / len(letters) > 0.8 and len(text) > 25:
+        small = {"of", "for", "and", "the", "in", "to", "on", "a", "an", "by", "with"}
+        out = []
+        for w in text.split():
+            core = re.sub(r"[^A-Za-z]", "", w)
+            if len(core) <= 4 and core.upper() not in {x.upper() for x in small}:
+                out.append(w)  # keep acronyms such as PCS, SSC, UPSC
+            elif core.lower() in small and out:
+                out.append(w.lower())
+            else:
+                out.append(w[:1] + w[1:].lower())
+        text = " ".join(out)
+    return text[:1].upper() + text[1:] if text else ""
+
+GRID_BOXES = [
+    ("Latest Results", "latest-results.html", lambda i: i.get("category") in ("result", "merit_list", "cutoff")),
+    ("Admit Cards", "admit-cards.html", lambda i: i.get("category") == "admit_card"),
+    ("Latest Jobs", "latest-jobs.html", lambda i: i.get("category") == "notification" and not re.search(r"admission|ph\.?d|semester|scholarship", str(i.get("title") or ""), re.I)),
+    ("Answer Keys", "answer-keys.html", lambda i: i.get("category") == "answer_key"),
+    ("Admissions", "latest-jobs.html", lambda i: bool(re.search(r"admission|counsel+ing|ph\.?d|entrance", str(i.get("title") or ""), re.I))),
+    ("Exam Dates & Schedules", "latest-jobs.html", lambda i: i.get("category") == "exam_schedule"),
+]
+
+GRID_CSS = ("<style>.rh-grid{max-width:1180px;margin:22px auto 8px;padding:0 16px;display:grid;"
+            "grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}"
+            ".rh-box{background:#fff;border:1px solid #d6e2f2;border-radius:14px;overflow:hidden;box-shadow:0 6px 18px #153b6b0d}"
+            ".rh-box h2{margin:0;padding:11px 14px;background:#174f9c;color:#fff;font-size:1.02rem;letter-spacing:.01em}"
+            ".rh-box ul{list-style:none;margin:0;padding:4px 0;max-height:430px;overflow:auto}"
+            ".rh-box li{padding:8px 14px;border-bottom:1px solid #eef2f8;line-height:1.4}"
+            ".rh-box li a{color:#123c75;font-weight:650;text-decoration:none;font-size:.93rem}"
+            ".rh-box li a:hover{text-decoration:underline}"
+            ".rh-box small{display:block;color:#6b7b90;font-size:.76rem;margin-top:2px}"
+            ".rh-new{display:inline-block;background:#e11d48;color:#fff;border-radius:4px;font-size:.66rem;font-weight:800;padding:1px 5px;margin-left:6px;vertical-align:middle}"
+            ".rh-more{display:block;text-align:center;padding:10px;font-weight:800;color:#174f9c;text-decoration:none;background:#f4f8ff}"
+            ".rh-grid-head{max-width:1180px;margin:18px auto 0;padding:0 16px}.rh-grid-head h2{margin:0;color:#17345b}"
+            ".rh-grid-head p{margin:4px 0 0;color:#5b6d84}</style>")
+
+
+def grid_rank(item):
+    src = f'{item.get("source_name") or ""} {item.get("authority") or ""}'
+    return (1 if IMPORTANT_SRC_RE.search(src) or IMPORTANT_SRC_RE.search(str(item.get("title") or "")) else 0,
+            sort_key(item))
+
+
+def render_grid(live):
+    now = datetime.now(timezone.utc)
+    recent = [i for i in live if age_days(i) <= 21]
+    pool = sorted(recent or live, key=grid_rank, reverse=True)
+    boxes = []
+    for title, more, test in GRID_BOXES:
+        rows, seen = [], set()
+        for it in pool:
+            if title != "Admissions" and LOW_VALUE_RE.search(str(it.get("title") or "")):
+                continue
+            if not test(it):
+                continue
+            name = clean_title(it.get("title") or it.get("exam"))
+            key = name.lower()[:70]
+            if len(name) < 18 or key in seen:
+                continue
+            seen.add(key)
+            when = str(it.get("detected_at") or "")
+            fresh = False
+            try:
+                fresh = (now - datetime.fromisoformat(when.replace("Z", "+00:00"))).total_seconds() < 48 * 3600
+            except ValueError:
+                pass
+            src = short(it.get("source_name") or it.get("authority") or "Official source", 48)
+            rows.append(f'<li><a href="updates/{esc(str(it["id"]))}.html">{esc(short(name, 120))}</a>'
+                        + ('<span class="rh-new">NEW</span>' if fresh else "")
+                        + f'<small>{esc(src)}</small></li>')
+            if len(rows) >= 20:
+                break
+        if rows:
+            boxes.append(f'<section class="rh-box"><h2>{esc(title)}</h2><ul>{"".join(rows)}</ul>'
+                         f'<a class="rh-more" href="{more}">View more {esc(title.lower())} →</a></section>')
+    links = ('<p><a href="all-exams.html">All exams</a> · <a href="states-exam-results.html">Results by state</a> · '
+             '<a href="https://t.me/+syZNzwGOHGc0YTBl" target="_blank" rel="noopener noreferrer">Join Telegram for instant alerts</a></p>')
+    return (f'{GRID_START}{GRID_CSS}<div class="rh-grid-head"><h2>Latest updates at a glance</h2>{links}</div>'
+            f'<div class="rh-grid">{"".join(boxes)}</div>{GRID_END}')
+
+
+def inject_grid(live):
+    path = SITE / "index.html"
+    if not path.exists():
+        return
+    text = path.read_text(encoding="utf-8")
+    block = render_grid(live)
+    if GRID_START in text and GRID_END in text:
+        text = re.sub(re.escape(GRID_START) + r".*?" + re.escape(GRID_END), lambda _m: block, text, flags=re.S)
+    else:
+        anchor = '<div class="state-layout">'
+        if anchor not in text:
+            return
+        text = text.replace(anchor, block + "\n" + anchor, 1)
+    path.write_text(text, encoding="utf-8")
+
+
 def load_feed(path):
     if not path.exists():
         return []
@@ -404,6 +527,10 @@ def build():
         (SITE / hub[0]).write_text(render_hub(hub, items), encoding="utf-8")
         urls[f"{BASE}/{hub[0]}"] = today_iso
     inject_homepage(live)
+    try:
+        inject_grid(live)
+    except Exception as error:
+        print("Homepage grid skipped:", error)
     urls[f"{BASE}/"] = today_iso
     written = 0
     for ident, item in unique.items():
