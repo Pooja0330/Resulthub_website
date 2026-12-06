@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-06T05:39:59.283739+00:00",
-  "scan_started_at": "2026-12-06T05:36:00.549582+00:00",
-  "sources_enabled": 40,
-  "sources_succeeded": 16,
-  "sources_failed": 24,
-  "new_candidates": 0,
-  "recovered_records": 30,
-  "telegram_posts_sent": 0,
+  "last_checked_at": "2026-12-06T05:42:32.916111+00:00",
+  "scan_started_at": "2026-12-06T05:26:55.232068+00:00",
+  "sources_enabled": 303,
+  "sources_succeeded": 179,
+  "sources_failed": 124,
+  "new_candidates": 1,
+  "recovered_records": 416,
+  "telegram_posts_sent": 1,
   "alerts_pending": 0,
   "alerts_held_for_review": 561,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 78
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 85, ConnectionError: 25, SSLError: 23, HTTPError: 22, ValueError: 1",
+  "failure_types": "ConnectTimeout: 82, ConnectionError: 26, HTTPError: 23, SSLError: 22, ValueError: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -46,7 +46,7 @@
     },
     {
       "source_id": "ap-police",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-psc",
@@ -58,7 +58,7 @@
     },
     {
       "source_id": "appsc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "apsc",
@@ -185,6 +185,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "gseb",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "gujarat-gsssb",
       "error_type": "ConnectionError"
     },
@@ -201,16 +205,8 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "hpbose-results",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "hpsc",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "hpssc",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "hptu",
@@ -221,12 +217,8 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-careers",
+      "source_id": "ibps-recruitment",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "ibps-po-mt",
-      "error_type": "SSLError"
     },
     {
       "source_id": "ibps-rrb",
@@ -271,6 +263,10 @@
     {
       "source_id": "indian-navy-jobs",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "indiapost-gds",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "jadavpur-university",
@@ -419,10 +415,6 @@
     {
       "source_id": "patna-university",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "pondicherry-university-old-results",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "punjab-psc",
