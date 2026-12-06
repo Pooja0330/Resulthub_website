@@ -1,14 +1,14 @@
 {
-  "last_checked_at": "2026-12-06T15:13:37.681653+00:00",
-  "scan_started_at": "2026-12-06T15:11:16.629192+00:00",
+  "last_checked_at": "2026-12-06T15:19:47.417546+00:00",
+  "scan_started_at": "2026-12-06T15:16:09.706265+00:00",
   "sources_enabled": 40,
   "sources_succeeded": 16,
   "sources_failed": 24,
   "new_candidates": 0,
   "recovered_records": 30,
-  "telegram_posts_sent": 0,
-  "alerts_pending": 0,
-  "alerts_held_for_review": 561,
+  "telegram_posts_sent": 10,
+  "alerts_pending": 25,
+  "alerts_held_for_review": 562,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
     "Generic navigation or irrelevant title; held for review.": 112,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 78
   },
   "status": "partial",
-  "failure_types": "ConnectionError: 82, ConnectTimeout: 44, SSLError: 18, HTTPError: 9, ValueError: 1",
+  "failure_types": "ConnectionError: 78, ConnectTimeout: 53, SSLError: 13, HTTPError: 9, ValueError: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -102,7 +102,7 @@
     },
     {
       "source_id": "bssc",
-      "error_type": "ConnectionError"
+      "error_type": "SSLError"
     },
     {
       "source_id": "cbse-previous-years-results",
@@ -342,7 +342,7 @@
     },
     {
       "source_id": "mpesb",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "mppsc",
@@ -442,7 +442,7 @@
     },
     {
       "source_id": "rrb-ahmedabad",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-ajmer",
@@ -454,11 +454,11 @@
     },
     {
       "source_id": "rrb-bangalore",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-bbs",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "rrb-bhopal",
@@ -478,11 +478,11 @@
     },
     {
       "source_id": "rrb-chennai",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-gorakhpur",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-guwahati",
@@ -498,7 +498,7 @@
     },
     {
       "source_id": "rrb-kolkata",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-malabar",
@@ -506,7 +506,7 @@
     },
     {
       "source_id": "rrb-mumbai",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-muzaffarpur",
@@ -514,7 +514,7 @@
     },
     {
       "source_id": "rrb-patna",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-ranchi",
@@ -598,7 +598,7 @@
     },
     {
       "source_id": "upsssc",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "utkal-university",
@@ -610,7 +610,7 @@
     },
     {
       "source_id": "vyapam-cg",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "wb-police",
