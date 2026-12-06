@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-06T03:59:38.564605+00:00",
-  "scan_started_at": "2026-12-06T03:55:58.218415+00:00",
+  "last_checked_at": "2026-12-06T04:05:18.023145+00:00",
+  "scan_started_at": "2026-12-06T04:01:34.815160+00:00",
   "sources_enabled": 40,
-  "sources_succeeded": 16,
-  "sources_failed": 24,
+  "sources_succeeded": 14,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 30,
+  "recovered_records": 24,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 561,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 78
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 85, ConnectionError: 25, SSLError: 23, HTTPError: 22, ValueError: 1",
+  "failure_types": "ConnectTimeout: 85, ConnectionError: 25, SSLError: 24, HTTPError: 22, ReadTimeout: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -215,6 +215,10 @@
     {
       "source_id": "hptu",
       "error_type": "ValueError"
+    },
+    {
+      "source_id": "ibps",
+      "error_type": "SSLError"
     },
     {
       "source_id": "ibps-calendar",
@@ -551,6 +555,10 @@
     {
       "source_id": "rrcb-central",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "sbi-careers",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "secl-careers",
