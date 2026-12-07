@@ -1948,6 +1948,56 @@ def main():
         f"previously_held={len(held)}, candidates_this_run={len(candidates)}"
     )
 
+    # Telegram is for *instant* alerts: send the newest notices first, skip notices that
+    # have waited more than two days, and never flood the channel with the backlog of a
+    # newly added source (only its newest few are posted; the rest stay on the website).
+    max_pending_per_source = max(1, int(os.getenv("MAX_PENDING_PER_SOURCE", "3") or 3))
+    max_pending_age_hours = max(1, int(os.getenv("MAX_PENDING_AGE_HOURS", "48") or 48))
+
+    def _queued_at(rec):
+        return str(rec.get("detected_at") or "") if isinstance(rec, dict) else ""
+
+    def _age_hours(stamp):
+        try:
+            when = datetime.fromisoformat(str(stamp).replace("Z", "+00:00"))
+            if when.tzinfo is None:
+                when = when.replace(tzinfo=timezone.utc)
+            return (datetime.now(timezone.utc) - when).total_seconds() / 3600
+        except (TypeError, ValueError):
+            return 0.0
+
+    per_source_count = {}
+    kept_pending = {}
+    skipped_backlog = 0
+    skipped_old = 0
+    for key, rec in sorted(pending.items(), key=lambda kv: _queued_at(kv[1]), reverse=True):
+        item = rec.get("item", {}) if isinstance(rec, dict) else {}
+        if not isinstance(item, dict):
+            item = {}
+        sid = str(item.get("source_id") or item.get("source_name") or "unknown")
+        per_source_count[sid] = per_source_count.get(sid, 0) + 1
+        reason = ""
+        if _age_hours(_queued_at(rec)) > max_pending_age_hours:
+            reason = f"waited more than {max_pending_age_hours} hours; listed on website only"
+            skipped_old += 1
+        elif per_source_count[sid] > max_pending_per_source:
+            reason = "bulk backlog from one source; listed on website only"
+            skipped_backlog += 1
+        if reason:
+            seen[key] = {
+                "first_seen": _queued_at(rec) or checked_at,
+                "source_id": item.get("source_id", ""),
+                "url": item.get("url", ""),
+                "telegram_skipped": reason,
+            }
+            continue
+        kept_pending[key] = rec
+    pending.clear()
+    pending.update(kept_pending)  # newest first
+    if skipped_backlog or skipped_old:
+        print(f"ALERT QUEUE TRIM: kept {len(pending)} newest; skipped {skipped_backlog} bulk-backlog "
+              f"and {skipped_old} older-than-{max_pending_age_hours}h alerts (still on the website)")
+
     public_sent = 0
     public_attempts = 0
     # Limit attempts as well as successful deliveries. A Telegram 429 must not
