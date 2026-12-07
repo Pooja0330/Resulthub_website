@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-07T12:59:25.752984+00:00",
-  "scan_started_at": "2026-12-07T12:21:21.989444+00:00",
-  "sources_enabled": 32,
-  "sources_succeeded": 24,
-  "sources_failed": 8,
+  "last_checked_at": "2026-12-07T13:05:07.791904+00:00",
+  "scan_started_at": "2026-12-07T13:01:47.376342+00:00",
+  "sources_enabled": 40,
+  "sources_succeeded": 16,
+  "sources_failed": 24,
   "new_candidates": 0,
-  "recovered_records": 67,
-  "telegram_posts_sent": 0,
-  "alerts_pending": 110,
+  "recovered_records": 28,
+  "telegram_posts_sent": 8,
+  "alerts_pending": 102,
   "alerts_held_for_review": 604,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 78
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 69, SSLError: 26, HTTPError: 22, ConnectionError: 19, ValueError: 2",
+  "failure_types": "ConnectTimeout: 71, SSLError: 27, HTTPError: 22, ConnectionError: 19, ValueError: 2",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -69,6 +69,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "bssc",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "cbse-previous-years-results",
       "error_type": "ConnectionError"
     },
@@ -81,7 +85,15 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "cgbse",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "cgbse-results",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "cgpsc",
       "error_type": "ConnectTimeout"
     },
     {
