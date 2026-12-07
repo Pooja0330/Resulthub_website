@@ -1,6 +1,6 @@
 {
-  "last_checked_at": "2026-12-07T15:24:06.026489+00:00",
-  "scan_started_at": "2026-12-07T15:21:10.566693+00:00",
+  "last_checked_at": "2026-12-07T15:27:53.745363+00:00",
+  "scan_started_at": "2026-12-07T15:25:57.356029+00:00",
   "sources_enabled": 40,
   "sources_succeeded": 16,
   "sources_failed": 24,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 78
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 86, SSLError: 34, ConnectionError: 28, HTTPError: 24, ValueError: 3",
+  "failure_types": "ConnectTimeout: 87, SSLError: 33, ConnectionError: 28, HTTPError: 24, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -498,7 +498,7 @@
     },
     {
       "source_id": "rrb-allahabad",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-bangalore",
