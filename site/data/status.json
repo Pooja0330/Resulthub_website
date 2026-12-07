@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-07T12:24:54.608208+00:00",
-  "scan_started_at": "2026-12-07T12:21:36.252378+00:00",
+  "last_checked_at": "2026-12-07T12:30:08.310819+00:00",
+  "scan_started_at": "2026-12-07T12:26:05.233081+00:00",
   "sources_enabled": 40,
   "sources_succeeded": 16,
   "sources_failed": 24,
   "new_candidates": 0,
   "recovered_records": 28,
   "telegram_posts_sent": 10,
-  "alerts_pending": 62,
+  "alerts_pending": 52,
   "alerts_held_for_review": 604,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 78
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 85, SSLError: 35, ConnectionError: 26, HTTPError: 23, ValueError: 2",
+  "failure_types": "ConnectTimeout: 84, SSLError: 35, ConnectionError: 27, HTTPError: 23, ValueError: 2",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -490,7 +490,7 @@
     },
     {
       "source_id": "rrb-bbs",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "rrb-bhopal",
