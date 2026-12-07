@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-07T11:22:56.974787+00:00",
-  "scan_started_at": "2026-12-07T11:21:39.095114+00:00",
-  "sources_enabled": 31,
-  "sources_succeeded": 22,
-  "sources_failed": 9,
-  "new_candidates": 4,
-  "recovered_records": 49,
-  "telegram_posts_sent": 0,
-  "alerts_pending": 400,
+  "last_checked_at": "2026-12-07T12:20:22.000504+00:00",
+  "scan_started_at": "2026-12-07T12:16:18.766615+00:00",
+  "sources_enabled": 40,
+  "sources_succeeded": 16,
+  "sources_failed": 24,
+  "new_candidates": 0,
+  "recovered_records": 28,
+  "telegram_posts_sent": 10,
+  "alerts_pending": 72,
   "alerts_held_for_review": 604,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 78
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 76, SSLError: 27, ConnectionError: 24, HTTPError: 22, ValueError: 2",
+  "failure_types": "ConnectTimeout: 84, SSLError: 35, ConnectionError: 27, HTTPError: 23, ValueError: 2",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -29,7 +29,27 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "amu",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "andaman-administration",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "andhra-board",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "andhra-university",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ap-cets",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "ap-police",
       "error_type": "ConnectionError"
     },
     {
@@ -41,7 +61,23 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "appsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "apsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "arunachal-psc",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "asrb",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "assam-direct",
       "error_type": "ConnectTimeout"
     },
     {
@@ -49,8 +85,16 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "bel-careers",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "bihar-state-health-society-results-archive",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "bitsat",
-      "error_type": "ValueError"
+      "error_type": "SSLError"
     },
     {
       "source_id": "boi-recruitment",
@@ -69,6 +113,14 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "bsf-recruitment",
+      "error_type": "HTTPError"
+    },
+    {
+      "source_id": "bssc",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "cbse-previous-years-results",
       "error_type": "ConnectionError"
     },
@@ -81,8 +133,20 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "cgbse",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "cgbse-results",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "cgpsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "chandigarh-administration",
+      "error_type": "SSLError"
     },
     {
       "source_id": "cisce",
@@ -91,6 +155,22 @@
     {
       "source_id": "cisce-results",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "cisf-recruitment",
+      "error_type": "ValueError"
+    },
+    {
+      "source_id": "coal-india-careers",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "coast-guard-home",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "coast-guard-recruitment",
+      "error_type": "SSLError"
     },
     {
       "source_id": "drdo-careers",
