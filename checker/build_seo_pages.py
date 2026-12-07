@@ -493,7 +493,7 @@ def render_grid(live):
                          f'<a class="rh-more" href="{more}">View more {esc(title.lower())} →</a></section>')
     links = ('<p><a href="all-exams.html">All exams</a> · <a href="states-exam-results.html">Results by state</a> · '
              '<a href="https://t.me/+syZNzwGOHGc0YTBl" target="_blank" rel="noopener noreferrer">Join Telegram for instant alerts</a></p>')
-    return (f'{GRID_START}{GRID_CSS}{GRID_SEARCH}<div class="rh-grid-head"><h2>Latest updates at a glance</h2>{links}</div>'
+    return (f'{GRID_START}{GRID_CSS}{GRID_SEARCH}{TG_BANNER}<div class="rh-grid-head"><h2>Latest updates at a glance</h2>{links}</div>'
             f'<div class="rh-grid">{"".join(boxes)}</div>{GRID_END}')
 
 
@@ -521,6 +521,80 @@ def load_feed(path):
         return data if isinstance(data, list) else []
     except (OSError, json.JSONDecodeError):
         return []
+
+
+# ---------------------------------------------------------------------------
+# Telegram call-to-action: a floating "Join Telegram" button on every page and
+# an "instant alerts" banner near the top of the homepage, hubs and notice pages.
+# ---------------------------------------------------------------------------
+TG_LINK = "https://t.me/+syZNzwGOHGc0YTBl"
+TG_MARK = "<!--TG-CTA-->"
+TG_STYLE = ("<style>.tg-float{position:fixed;right:16px;bottom:16px;z-index:9999;display:flex;align-items:center;gap:8px;"
+            "background:#229ED9;color:#fff!important;font:800 15px/1 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;"
+            "padding:13px 18px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.25);text-decoration:none!important;"
+            "animation:tgPulse 2.4s ease-in-out 3}.tg-float:hover{background:#1b8bc0}"
+            "@keyframes tgPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}"
+            "@media(prefers-reduced-motion:reduce){.tg-float{animation:none}}"
+            "@media(max-width:600px){.tg-float{padding:12px 15px;font-size:14px;right:12px;bottom:12px}.tg-float .tg-long{display:none}}"
+            "@media print{.tg-float{display:none}}"
+            ".tg-banner{max-width:1148px;margin:14px auto 4px;background:linear-gradient(90deg,#e6f5fd,#f5fbff);"
+            "border:1px solid #b9e0f4;border-radius:14px;padding:13px 16px;display:flex;align-items:center;"
+            "justify-content:space-between;gap:12px;flex-wrap:wrap;box-sizing:border-box}"
+            ".tg-banner p{margin:0;color:#14385f;font-weight:650;line-height:1.45}.tg-banner p small{display:block;color:#4f6580;font-weight:500}"
+            ".tg-banner a{background:#229ED9;color:#fff!important;text-decoration:none!important;font-weight:800;padding:10px 18px;"
+            "border-radius:10px;white-space:nowrap}.tg-banner a:hover{background:#1b8bc0}"
+            ".tg-banner-wrap{padding:0 16px}</style>")
+TG_FLOAT = (f'{TG_MARK}{TG_STYLE}<a class="tg-float" href="{TG_LINK}" target="_blank" rel="noopener noreferrer" '
+            'aria-label="Join the GoResultHub Telegram channel for instant exam alerts">'
+            '<span aria-hidden="true">🔔</span> Join Telegram<span class="tg-long">&nbsp;for instant alerts</span></a>')
+TG_BANNER = (TG_STYLE + '<div class="tg-banner-wrap"><div class="tg-banner"><p>🔔 Never miss a result, admit card or job notice'
+             '<small>Get free instant alerts on our Telegram channel “ResultHub – Exam Result”.</small></p>'
+             f'<a href="{TG_LINK}" target="_blank" rel="noopener noreferrer">Join Telegram — Free</a></div></div>')
+
+
+def _tg_inject(text, banner_anchor=None, banner_after=True, floating=True):
+    """Add the floating button (once) and, if an anchor is given, the banner (once)."""
+    if banner_anchor and "tg-banner-wrap" not in text and banner_anchor in text:
+        replacement = banner_anchor + TG_BANNER if banner_after else TG_BANNER + banner_anchor
+        text = text.replace(banner_anchor, replacement, 1)
+    if floating and TG_MARK not in text and "</body>" in text:
+        idx = text.rfind("</body>")
+        text = text[:idx] + TG_FLOAT + text[idx:]
+    return text
+
+
+def add_telegram_cta():
+    """Apply the Telegram button/banner to pages this build owns. Hand-written pages that are
+    tracked in git are left alone so the scanners never leave uncommitted changes behind."""
+    import subprocess
+    try:
+        out = subprocess.run(["git", "ls-files", "site"], cwd=ROOT, capture_output=True, text=True, timeout=60)
+        tracked = set(out.stdout.split()) if out.returncode == 0 else None
+    except Exception:
+        tracked = None
+    # The homepage already has the "Live updates" button in that corner, so it gets the
+    # banner (inside the homepage grid) but no floating button.
+    jobs = [(SITE / hub[0], "</h1>") for hub in HUBS]
+    jobs += [(p, '<a class="seo-secondary" href="../#updates">More exam updates</a></div>')
+             for p in (SITE / "updates").glob("*.html")]
+    if tracked is not None:  # generated state / exam pages (not stored in git)
+        for p in SITE.glob("*.html"):
+            rel = p.relative_to(ROOT).as_posix()
+            if rel not in tracked and (p.name.startswith("exam-") or p.name.endswith("-exam-results.html")
+                                       or p.name == "all-exams.html"):
+                jobs.append((p, "</h1>"))
+    changed = 0
+    for path, anchor in jobs:
+        try:
+            text = path.read_text(encoding="utf-8")
+        except Exception:
+            continue
+        new = _tg_inject(text, anchor)
+        if new != text:
+            path.write_text(new, encoding="utf-8")
+            changed += 1
+    print(f"Telegram button added/kept on {changed} updated pages")
+
 
 def build():
     updates_dir = SITE / "updates"
@@ -583,3 +657,7 @@ if __name__ == "__main__":
         build_exam_pages.main()
     except Exception as error:
         print("Exam pages skipped:", error)
+    try:
+        add_telegram_cta()
+    except Exception as error:
+        print("Telegram button skipped:", error)
