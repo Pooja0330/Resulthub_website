@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-07T09:00:15.630096+00:00",
-  "scan_started_at": "2026-12-07T08:56:05.604151+00:00",
-  "sources_enabled": 40,
-  "sources_succeeded": 16,
-  "sources_failed": 24,
+  "last_checked_at": "2026-12-07T09:02:33.446498+00:00",
+  "scan_started_at": "2026-12-07T08:47:17.394292+00:00",
+  "sources_enabled": 303,
+  "sources_succeeded": 185,
+  "sources_failed": 118,
   "new_candidates": 0,
-  "recovered_records": 34,
+  "recovered_records": 429,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 565,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 78
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 44, SSLError: 32, HTTPError: 16, ConnectionError: 15, ValueError: 1",
+  "failure_types": "ConnectTimeout: 71, SSLError: 31, ConnectionError: 25, HTTPError: 20, ValueError: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -37,12 +37,40 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "andhra-board",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "andhra-university",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ap-police",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "ap-psc",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ap-results",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "appsc",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "apsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "arunachal-psc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "assam-direct",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "barc-careers",
@@ -273,10 +301,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "osssc",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "patna-university",
       "error_type": "SSLError"
     },
@@ -291,6 +315,10 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "rajasthan-university",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "resultbharat-syllabus",
