@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-07T10:38:47.484213+00:00",
-  "scan_started_at": "2026-12-07T10:36:10.040727+00:00",
-  "sources_enabled": 40,
-  "sources_succeeded": 16,
-  "sources_failed": 24,
-  "new_candidates": 0,
-  "recovered_records": 28,
+  "last_checked_at": "2026-12-07T10:43:05.646404+00:00",
+  "scan_started_at": "2026-12-07T10:22:36.983134+00:00",
+  "sources_enabled": 368,
+  "sources_succeeded": 227,
+  "sources_failed": 141,
+  "new_candidates": 3,
+  "recovered_records": 439,
   "telegram_posts_sent": 10,
-  "alerts_pending": 387,
+  "alerts_pending": 461,
   "alerts_held_for_review": 600,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 78
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 85, SSLError: 35, ConnectionError: 26, HTTPError: 23, ValueError: 2",
+  "failure_types": "ConnectTimeout: 83, SSLError: 35, ConnectionError: 28, HTTPError: 23, ValueError: 2",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -45,6 +45,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "ap-cets",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "ap-police",
       "error_type": "ConnectTimeout"
     },
@@ -58,7 +62,7 @@
     },
     {
       "source_id": "appsc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "apsc",
@@ -410,7 +414,7 @@
     },
     {
       "source_id": "nvs",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "nvs-recruitment",
@@ -607,10 +611,6 @@
     {
       "source_id": "sikkim-psc",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "snap-test",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "tamilnadu-board-official",
