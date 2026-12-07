@@ -992,9 +992,11 @@
     {
       "id": "tspsc",
       "name": "Telangana Public Service Commission",
-      "url": "https://www.tspsc.gov.in/",
+      "url": "https://websitenew.tgpsc.gov.in/",
       "kind": "html",
       "allowed_hosts": [
+        "tgpsc.gov.in",
+        "websitenew.tgpsc.gov.in",
         "tspsc.gov.in"
       ],
       "categories": [
@@ -1002,7 +1004,7 @@
         "notification"
       ],
       "enabled": true,
-      "last_reviewed": null,
+      "last_reviewed": "2026-12-07",
       "coverage_note": "Official landing page only; individual exam subpages, reachability, and redirects must be validated.",
       "exam_category": "State PSC / Recruitment",
       "state": "Telangana",
@@ -1141,7 +1143,7 @@
     {
       "id": "epfindia",
       "name": "EPFO recruitment",
-      "url": "https://www.epfindia.gov.in/site_en/index.php",
+      "url": "https://www.epfindia.gov.in/site_en/Recruitments.php",
       "kind": "html",
       "allowed_hosts": [
         "epfindia.gov.in",
@@ -1155,7 +1157,7 @@
         "merit_list"
       ],
       "enabled": true,
-      "last_reviewed": null,
+      "last_reviewed": "2026-12-07",
       "coverage_note": "Starter official landing page; verify live reachability and specific exam subpages.",
       "exam_category": "UPSC / Central Recruitment",
       "discover_listing_pages": true
@@ -4488,7 +4490,7 @@
     {
       "id": "upsc-written-results-archive",
       "name": "UPSC Written Results and Examination Stages",
-      "url": "https://upsc.gov.in/exams-related-info/written-result",
+      "url": "https://www.upsc.gov.in/results/examination-written-results/",
       "kind": "html",
       "allowed_hosts": [
         "upsc.gov.in"
@@ -4500,7 +4502,7 @@
         "exam_schedule"
       ],
       "enabled": true,
-      "last_reviewed": "2026-10-16",
+      "last_reviewed": "2026-12-07",
       "coverage_note": "Official UPSC written-result index for preliminary, main and other written examination stages.",
       "exam_category": "UPSC / Central Recruitment",
       "discover_listing_pages": true
@@ -5526,7 +5528,8 @@
       "url": "https://www.himtu.ac.in/",
       "kind": "html",
       "allowed_hosts": [
-        "www.himtu.ac.in"
+        "www.himtu.ac.in",
+        "himtu.ac.in"
       ],
       "categories": [
         "result",
@@ -5542,7 +5545,8 @@
       "region": "Himachal Pradesh",
       "exam_category": "University Results",
       "coverage_note": "Official university portal. Notices appear when the public listing is readable and matches the exam-update rules.",
-      "discover_listing_pages": true
+      "discover_listing_pages": true,
+      "last_reviewed": "2026-12-07"
     },
     {
       "id": "sambalpur-university",
@@ -6279,7 +6283,7 @@
     {
       "id": "drdo-careers",
       "name": "DRDO — Careers",
-      "url": "https://www.drdo.gov.in/drdo/careers",
+      "url": "https://drdo.gov.in/drdo/offerings/vacancies",
       "kind": "html",
       "allowed_hosts": [
         "drdo.gov.in"
@@ -6290,7 +6294,7 @@
         "exam_schedule"
       ],
       "enabled": true,
-      "last_reviewed": null,
+      "last_reviewed": "2026-12-07",
       "coverage_note": "Scientist, technical and administrative recruitment notices from DRDO.",
       "exam_category": "Scientist / Defence Research Recruitment",
       "discover_listing_pages": true
@@ -6298,7 +6302,7 @@
     {
       "id": "barc-careers",
       "name": "BARC — Careers",
-      "url": "https://www.barc.gov.in/careers.html",
+      "url": "https://www.barc.gov.in/careers/recruitment.html",
       "kind": "html",
       "allowed_hosts": [
         "barc.gov.in"
@@ -6309,7 +6313,7 @@
         "exam_schedule"
       ],
       "enabled": true,
-      "last_reviewed": null,
+      "last_reviewed": "2026-12-07",
       "coverage_note": "Scientific officer, research and technical recruitment notices from BARC.",
       "exam_category": "Scientist / Atomic Research Recruitment",
       "discover_listing_pages": true
@@ -6455,7 +6459,7 @@
     {
       "id": "nift-admissions",
       "name": "NIFT — Admissions",
-      "url": "https://www.nift.ac.in/admission",
+      "url": "https://nift.ac.in/admissions",
       "kind": "html",
       "allowed_hosts": [
         "nift.ac.in"
@@ -6467,7 +6471,7 @@
         "admit_card"
       ],
       "enabled": true,
-      "last_reviewed": null,
+      "last_reviewed": "2026-12-07",
       "coverage_note": "Official NIFT entrance examination and admission notices.",
       "exam_category": "Design Entrance Exams",
       "discover_listing_pages": true
