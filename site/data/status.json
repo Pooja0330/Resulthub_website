@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-08T10:19:42.221577+00:00",
-  "scan_started_at": "2026-12-08T10:16:13.978296+00:00",
-  "sources_enabled": 40,
-  "sources_succeeded": 16,
-  "sources_failed": 24,
-  "new_candidates": 0,
-  "recovered_records": 26,
-  "telegram_posts_sent": 0,
+  "last_checked_at": "2026-12-08T10:21:11.981441+00:00",
+  "scan_started_at": "2026-12-08T10:07:00.174922+00:00",
+  "sources_enabled": 368,
+  "sources_succeeded": 225,
+  "sources_failed": 143,
+  "new_candidates": 4,
+  "recovered_records": 516,
+  "telegram_posts_sent": 4,
   "alerts_pending": 0,
   "alerts_held_for_review": 621,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 78
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 89, SSLError: 28, ConnectionError: 26, HTTPError: 23, ValueError: 3",
+  "failure_types": "ConnectTimeout: 89, ConnectionError: 28, SSLError: 28, HTTPError: 25, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -241,8 +241,20 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "ibps-careers",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "ibps-rrb",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-rrb-xv",
+      "error_type": "HTTPError"
+    },
+    {
+      "source_id": "icmr-careers",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "indian-airforce-afcat",
