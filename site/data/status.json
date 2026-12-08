@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-08T11:53:37.613150+00:00",
-  "scan_started_at": "2026-12-08T11:51:17.975629+00:00",
+  "last_checked_at": "2026-12-08T11:59:42.094377+00:00",
+  "scan_started_at": "2026-12-08T11:56:07.783793+00:00",
   "sources_enabled": 40,
   "sources_succeeded": 16,
   "sources_failed": 24,
   "new_candidates": 0,
   "recovered_records": 26,
-  "telegram_posts_sent": 0,
+  "telegram_posts_sent": 4,
   "alerts_pending": 0,
   "alerts_held_for_review": 622,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 79
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 75, SSLError: 40, ConnectionError: 27, HTTPError: 21, ValueError: 4",
+  "failure_types": "ConnectTimeout: 82, SSLError: 33, ConnectionError: 27, HTTPError: 21, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -366,7 +366,7 @@
     },
     {
       "source_id": "mpesb",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "mppsc",
@@ -482,11 +482,11 @@
     },
     {
       "source_id": "rrb-bangalore",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-bbs",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "rrb-bhopal",
@@ -506,11 +506,11 @@
     },
     {
       "source_id": "rrb-chennai",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-gorakhpur",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-guwahati",
@@ -526,7 +526,7 @@
     },
     {
       "source_id": "rrb-kolkata",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-malabar",
@@ -534,7 +534,7 @@
     },
     {
       "source_id": "rrb-mumbai",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-muzaffarpur",
@@ -542,7 +542,7 @@
     },
     {
       "source_id": "rrb-patna",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-ranchi",
@@ -654,7 +654,7 @@
     },
     {
       "source_id": "upsssc",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "utkal-university",
