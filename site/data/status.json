@@ -1,6 +1,6 @@
 {
-  "last_checked_at": "2026-12-08T10:09:45.553659+00:00",
-  "scan_started_at": "2026-12-08T10:06:13.466169+00:00",
+  "last_checked_at": "2026-12-08T10:14:19.908880+00:00",
+  "scan_started_at": "2026-12-08T10:11:16.079669+00:00",
   "sources_enabled": 40,
   "sources_succeeded": 16,
   "sources_failed": 24,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 78
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 89, SSLError: 28, ConnectionError: 27, HTTPError: 23, ValueError: 3",
+  "failure_types": "ConnectTimeout: 89, SSLError: 28, ConnectionError: 26, HTTPError: 23, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -407,10 +407,6 @@
     {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
-    },
-    {
-      "source_id": "nvs",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "nvs-recruitment",
