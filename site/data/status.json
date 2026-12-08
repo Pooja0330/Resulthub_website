@@ -1,9 +1,9 @@
 {
-  "last_checked_at": "2026-12-08T05:55:05.504997+00:00",
-  "scan_started_at": "2026-12-08T05:51:18.733145+00:00",
+  "last_checked_at": "2026-12-08T05:59:51.602136+00:00",
+  "scan_started_at": "2026-12-08T05:56:07.484226+00:00",
   "sources_enabled": 40,
-  "sources_succeeded": 15,
-  "sources_failed": 25,
+  "sources_succeeded": 16,
+  "sources_failed": 24,
   "new_candidates": 0,
   "recovered_records": 28,
   "telegram_posts_sent": 0,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 78
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 48, SSLError: 18, HTTPError: 17, ConnectionError: 15, ValueError: 2",
+  "failure_types": "ConnectTimeout: 48, SSLError: 18, HTTPError: 16, ConnectionError: 15, ValueError: 2",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -102,10 +102,6 @@
     },
     {
       "source_id": "cisce-results",
-      "error_type": "HTTPError"
-    },
-    {
-      "source_id": "cuet",
       "error_type": "HTTPError"
     },
     {
