@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-08T02:48:27.977199+00:00",
-  "scan_started_at": "2026-12-08T02:46:11.410536+00:00",
+  "last_checked_at": "2026-12-08T02:53:59.469505+00:00",
+  "scan_started_at": "2026-12-08T02:51:06.887870+00:00",
   "sources_enabled": 40,
-  "sources_succeeded": 16,
-  "sources_failed": 24,
+  "sources_succeeded": 15,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 25,
+  "recovered_records": 22,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 604,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 78
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 48, SSLError: 18, HTTPError: 16, ConnectionError: 15, ValueError: 2",
+  "failure_types": "ConnectTimeout: 48, SSLError: 18, HTTPError: 16, ConnectionError: 15, ReadTimeout: 2",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -71,6 +71,10 @@
     {
       "source_id": "bssc",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "btsc",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "cbse-previous-years-results",
