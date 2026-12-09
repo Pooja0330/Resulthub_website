@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-09T07:43:38.966906+00:00",
-  "scan_started_at": "2026-12-09T07:41:19.766756+00:00",
-  "sources_enabled": 40,
-  "sources_succeeded": 16,
-  "sources_failed": 24,
-  "new_candidates": 0,
-  "recovered_records": 31,
-  "telegram_posts_sent": 0,
+  "last_checked_at": "2026-12-09T07:46:49.576201+00:00",
+  "scan_started_at": "2026-12-09T07:25:13.289209+00:00",
+  "sources_enabled": 368,
+  "sources_succeeded": 227,
+  "sources_failed": 141,
+  "new_candidates": 2,
+  "recovered_records": 535,
+  "telegram_posts_sent": 3,
   "alerts_pending": 0,
   "alerts_held_for_review": 622,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 79
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 96, SSLError: 28, ConnectionError: 25, HTTPError: 22, ValueError: 2",
+  "failure_types": "ConnectTimeout: 94, ConnectionError: 27, SSLError: 25, HTTPError: 23, ValueError: 2",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -43,6 +43,10 @@
     {
       "source_id": "andhra-university",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ap-cets",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-police",
@@ -237,8 +241,8 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-csa-xvi",
-      "error_type": "SSLError"
+      "source_id": "ibps-recruitment",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "ibps-rrb",
@@ -345,10 +349,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "meghalaya-board",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "merchant-navy-imu",
       "error_type": "SSLError"
     },
@@ -379,10 +379,6 @@
     {
       "source_id": "nabard",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "nagaland-psc",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "naval-coastguard-jobs",
@@ -569,10 +565,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "rrc-eastern",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "rrc-ecr",
       "error_type": "ConnectTimeout"
     },
@@ -594,10 +586,6 @@
     },
     {
       "source_id": "rrc-secr",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rrc-ser",
       "error_type": "ConnectTimeout"
     },
     {
@@ -642,7 +630,7 @@
     },
     {
       "source_id": "tnmrbrecruit",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "tnresults",
