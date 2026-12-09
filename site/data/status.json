@@ -1,24 +1,24 @@
 {
-  "last_checked_at": "2026-12-09T07:18:33.492769+00:00",
-  "scan_started_at": "2026-12-09T07:16:13.830319+00:00",
-  "sources_enabled": 40,
-  "sources_succeeded": 16,
-  "sources_failed": 24,
-  "new_candidates": 0,
-  "recovered_records": 31,
+  "last_checked_at": "2026-12-09T07:21:47.009901+00:00",
+  "scan_started_at": "2026-12-09T07:05:29.082369+00:00",
+  "sources_enabled": 34,
+  "sources_succeeded": 22,
+  "sources_failed": 12,
+  "new_candidates": 1,
+  "recovered_records": 58,
   "telegram_posts_sent": 0,
-  "alerts_pending": 0,
-  "alerts_held_for_review": 623,
+  "alerts_pending": 8,
+  "alerts_held_for_review": 622,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
     "Generic navigation or irrelevant title; held for review.": 112,
     "Existing backlog held for review after stricter filtering.": 241,
     "Generic, irrelevant, or unclassifiable title; held for review.": 31,
-    "Generic, irrelevant, speculative, or unclassifiable title.": 143,
+    "Generic, irrelevant, speculative, or unclassifiable title.": 142,
     "Explicitly dated notice is outside the live 90-day window.": 79
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 54, HTTPError: 17, ConnectionError: 16, SSLError: 14, ValueError: 1",
+  "failure_types": "ConnectTimeout: 50, HTTPError: 17, ConnectionError: 16, SSLError: 15, ValueError: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -69,10 +69,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "bssc",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "cbse-previous-years-results",
       "error_type": "ConnectionError"
     },
@@ -85,15 +81,7 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "cgbse",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "cgbse-results",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "cgpsc",
       "error_type": "ConnectTimeout"
     },
     {
@@ -139,10 +127,6 @@
     {
       "source_id": "ibps-spl-xvi",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "icmr-careers",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "indian-airforce-afcat",
@@ -205,16 +189,20 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "mizoram-psc",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "mpbse",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "mpesb",
-      "error_type": "ConnectTimeout"
+      "error_type": "SSLError"
     },
     {
       "source_id": "mppsc",
-      "error_type": "ConnectTimeout"
+      "error_type": "SSLError"
     },
     {
       "source_id": "naval-coastguard-jobs",
