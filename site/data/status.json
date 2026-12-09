@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-09T14:48:24.373286+00:00",
-  "scan_started_at": "2026-12-09T14:46:12.758288+00:00",
-  "sources_enabled": 40,
-  "sources_succeeded": 16,
-  "sources_failed": 24,
-  "new_candidates": 0,
-  "recovered_records": 31,
-  "telegram_posts_sent": 0,
+  "last_checked_at": "2026-12-09T14:52:01.464612+00:00",
+  "scan_started_at": "2026-12-09T14:31:06.386996+00:00",
+  "sources_enabled": 368,
+  "sources_succeeded": 225,
+  "sources_failed": 143,
+  "new_candidates": 4,
+  "recovered_records": 523,
+  "telegram_posts_sent": 4,
   "alerts_pending": 0,
   "alerts_held_for_review": 622,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 79
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 84, SSLError: 34, ConnectionError: 27, HTTPError: 22, ValueError: 3",
+  "failure_types": "ConnectTimeout: 94, ConnectionError: 27, SSLError: 26, HTTPError: 24, ValueError: 2",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -46,7 +46,7 @@
     },
     {
       "source_id": "ap-police",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ap-psc",
@@ -90,7 +90,7 @@
     },
     {
       "source_id": "bitsat",
-      "error_type": "ValueError"
+      "error_type": "SSLError"
     },
     {
       "source_id": "boi-recruitment",
@@ -213,10 +213,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "hal-careers",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "haryana-psc",
       "error_type": "ConnectTimeout"
     },
@@ -225,12 +221,20 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "hpbose-results",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "hppsc",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "hpsc",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "hpssc",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ibps-calendar",
@@ -271,6 +275,10 @@
     {
       "source_id": "indian-navy-jobs",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "irdai-careers",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "itbp-recruitment",
@@ -406,7 +414,7 @@
     },
     {
       "source_id": "nvs",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "nvs-recruitment",
@@ -437,12 +445,20 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "pnb-recruitment",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "pondicherry-university-old-results",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "punjab-psc",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "punjab-sssb",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rajasthan-police",
@@ -450,10 +466,6 @@
     },
     {
       "source_id": "rajasthan-rssb",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "rajasthan-university",
       "error_type": "ConnectTimeout"
     },
     {
@@ -502,7 +514,7 @@
     },
     {
       "source_id": "rrb-chandigarh",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-chennai",
@@ -538,7 +550,7 @@
     },
     {
       "source_id": "rrb-muzaffarpur",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-patna",
@@ -554,7 +566,7 @@
     },
     {
       "source_id": "rrb-siliguri",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-trivandrum",
@@ -678,15 +690,15 @@
     },
     {
       "source_id": "wb-police",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "wbpsc",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "wbpsc-results-archive",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "wbresults",
@@ -694,7 +706,7 @@
     },
     {
       "source_id": "westbengal-board-official",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "westbengal-psc",
