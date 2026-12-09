@@ -1,6 +1,6 @@
 {
-  "last_checked_at": "2026-12-09T17:40:12.600850+00:00",
-  "scan_started_at": "2026-12-09T17:36:26.633460+00:00",
+  "last_checked_at": "2026-12-09T17:45:29.245648+00:00",
+  "scan_started_at": "2026-12-09T17:42:11.888044+00:00",
   "sources_enabled": 40,
   "sources_succeeded": 16,
   "sources_failed": 24,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 79
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 47, ConnectionError: 19, SSLError: 19, HTTPError: 18, ReadTimeout: 2",
+  "failure_types": "ConnectTimeout: 48, ConnectionError: 19, HTTPError: 18, SSLError: 18, ReadTimeout: 2",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -222,7 +222,7 @@
     },
     {
       "source_id": "mpbse",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "mpesb",
