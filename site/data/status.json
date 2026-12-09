@@ -1,9 +1,9 @@
 {
-  "last_checked_at": "2026-12-09T07:06:48.842883+00:00",
-  "scan_started_at": "2026-12-09T07:03:40.249556+00:00",
+  "last_checked_at": "2026-12-09T07:09:45.819021+00:00",
+  "scan_started_at": "2026-12-09T07:07:41.069118+00:00",
   "sources_enabled": 40,
-  "sources_succeeded": 15,
-  "sources_failed": 25,
+  "sources_succeeded": 16,
+  "sources_failed": 24,
   "new_candidates": 0,
   "recovered_records": 31,
   "telegram_posts_sent": 0,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 79
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 54, HTTPError: 18, ConnectionError: 16, SSLError: 14, ValueError: 1",
+  "failure_types": "ConnectTimeout: 53, ConnectionError: 17, HTTPError: 17, SSLError: 14, ValueError: 1",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -102,10 +102,6 @@
     },
     {
       "source_id": "cisce-results",
-      "error_type": "HTTPError"
-    },
-    {
-      "source_id": "cuet",
       "error_type": "HTTPError"
     },
     {
@@ -294,7 +290,7 @@
     },
     {
       "source_id": "rrb-bbs",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "rrb-bhopal",
