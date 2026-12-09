@@ -1,9 +1,9 @@
 {
-  "last_checked_at": "2026-12-09T10:25:07.831472+00:00",
-  "scan_started_at": "2026-12-09T10:21:18.444342+00:00",
+  "last_checked_at": "2026-12-09T10:30:05.575615+00:00",
+  "scan_started_at": "2026-12-09T10:26:15.177447+00:00",
   "sources_enabled": 40,
-  "sources_succeeded": 15,
-  "sources_failed": 25,
+  "sources_succeeded": 16,
+  "sources_failed": 24,
   "new_candidates": 0,
   "recovered_records": 31,
   "telegram_posts_sent": 0,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 79
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 89, ConnectionError: 30, SSLError: 26, HTTPError: 23, ValueError: 3",
+  "failure_types": "ConnectTimeout: 89, ConnectionError: 30, SSLError: 26, HTTPError: 22, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -171,10 +171,6 @@
     {
       "source_id": "coast-guard-recruitment",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "cuet",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "drdo-careers",
