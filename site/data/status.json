@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-08T15:39:46.851725+00:00",
-  "scan_started_at": "2026-12-08T15:36:08.570758+00:00",
-  "sources_enabled": 40,
-  "sources_succeeded": 16,
-  "sources_failed": 24,
+  "last_checked_at": "2026-12-09T06:42:09.453326+00:00",
+  "scan_started_at": "2026-12-08T15:44:40.576447+00:00",
+  "sources_enabled": 33,
+  "sources_succeeded": 14,
+  "sources_failed": 19,
   "new_candidates": 0,
-  "recovered_records": 27,
+  "recovered_records": 30,
   "telegram_posts_sent": 0,
-  "alerts_pending": 0,
+  "alerts_pending": 3,
   "alerts_held_for_review": 623,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 79
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 53, ConnectionError: 17, HTTPError: 17, SSLError: 14, ValueError: 1",
+  "failure_types": "ConnectTimeout: 47, SSLError: 18, HTTPError: 16, ConnectionError: 15, ValueError: 2",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -69,10 +69,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "bssc",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "cbse-previous-years-results",
       "error_type": "ConnectionError"
     },
@@ -85,15 +81,7 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "cgbse",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "cgbse-results",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "cgpsc",
       "error_type": "ConnectTimeout"
     },
     {
@@ -133,16 +121,12 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-rrb-xv",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "ibps-spl-xvi",
       "error_type": "SSLError"
     },
     {
       "source_id": "icmr-careers",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "indian-airforce-afcat",
@@ -210,11 +194,11 @@
     },
     {
       "source_id": "mpesb",
-      "error_type": "ConnectTimeout"
+      "error_type": "SSLError"
     },
     {
       "source_id": "mppsc",
-      "error_type": "ConnectTimeout"
+      "error_type": "SSLError"
     },
     {
       "source_id": "naval-coastguard-jobs",
@@ -238,7 +222,7 @@
     },
     {
       "source_id": "ntpc-careers",
-      "error_type": "ConnectionError"
+      "error_type": "ValueError"
     },
     {
       "source_id": "nvs-recruitment",
@@ -286,11 +270,11 @@
     },
     {
       "source_id": "rrb-bangalore",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "rrb-bbs",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-bhopal",
@@ -310,11 +294,11 @@
     },
     {
       "source_id": "rrb-chennai",
-      "error_type": "ConnectTimeout"
+      "error_type": "SSLError"
     },
     {
       "source_id": "rrb-gorakhpur",
-      "error_type": "ConnectTimeout"
+      "error_type": "SSLError"
     },
     {
       "source_id": "rrb-guwahati",
@@ -330,7 +314,7 @@
     },
     {
       "source_id": "rrb-kolkata",
-      "error_type": "ConnectTimeout"
+      "error_type": "SSLError"
     },
     {
       "source_id": "rrb-malabar",
