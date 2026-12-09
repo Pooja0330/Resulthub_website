@@ -1,24 +1,24 @@
 {
-  "last_checked_at": "2026-12-09T07:24:02.303802+00:00",
-  "scan_started_at": "2026-12-09T06:59:55.755037+00:00",
-  "sources_enabled": 368,
-  "sources_succeeded": 224,
-  "sources_failed": 144,
-  "new_candidates": 4,
-  "recovered_records": 527,
-  "telegram_posts_sent": 7,
+  "last_checked_at": "2026-12-09T07:27:50.102032+00:00",
+  "scan_started_at": "2026-12-09T07:25:56.348448+00:00",
+  "sources_enabled": 40,
+  "sources_succeeded": 16,
+  "sources_failed": 24,
+  "new_candidates": 0,
+  "recovered_records": 31,
+  "telegram_posts_sent": 1,
   "alerts_pending": 0,
-  "alerts_held_for_review": 623,
+  "alerts_held_for_review": 622,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
     "Generic navigation or irrelevant title; held for review.": 112,
     "Existing backlog held for review after stricter filtering.": 241,
     "Generic, irrelevant, or unclassifiable title; held for review.": 31,
-    "Generic, irrelevant, speculative, or unclassifiable title.": 143,
+    "Generic, irrelevant, speculative, or unclassifiable title.": 142,
     "Explicitly dated notice is outside the live 90-day window.": 79
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 96, SSLError: 27, ConnectionError: 26, HTTPError: 22, ValueError: 2",
+  "failure_types": "ConnectTimeout: 96, SSLError: 28, ConnectionError: 25, HTTPError: 22, ValueError: 2",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -362,7 +362,7 @@
     },
     {
       "source_id": "mpbse",
-      "error_type": "ConnectTimeout"
+      "error_type": "SSLError"
     },
     {
       "source_id": "mpesb",
@@ -494,7 +494,7 @@
     },
     {
       "source_id": "rrb-bbs",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-bhopal",
