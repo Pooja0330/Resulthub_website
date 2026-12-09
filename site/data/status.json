@@ -1,6 +1,6 @@
 {
-  "last_checked_at": "2026-12-09T16:29:46.330543+00:00",
-  "scan_started_at": "2026-12-09T16:26:08.797547+00:00",
+  "last_checked_at": "2026-12-09T16:34:20.657996+00:00",
+  "scan_started_at": "2026-12-09T16:31:35.733249+00:00",
   "sources_enabled": 40,
   "sources_succeeded": 16,
   "sources_failed": 24,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 79
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 47, ConnectionError: 19, SSLError: 19, HTTPError: 18, ReadTimeout: 2",
+  "failure_types": "ConnectTimeout: 46, ConnectionError: 20, SSLError: 19, HTTPError: 18, ReadTimeout: 2",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -418,7 +418,7 @@
     },
     {
       "source_id": "upsssc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "vyapam-cg",
