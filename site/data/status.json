@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-10T03:59:07.893986+00:00",
-  "scan_started_at": "2026-12-10T03:56:05.697283+00:00",
+  "last_checked_at": "2026-12-10T04:05:30.060373+00:00",
+  "scan_started_at": "2026-12-10T04:01:46.346596+00:00",
   "sources_enabled": 40,
-  "sources_succeeded": 16,
-  "sources_failed": 24,
+  "sources_succeeded": 14,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 31,
+  "recovered_records": 24,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 622,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 79
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 47, ConnectionError: 19, SSLError: 19, HTTPError: 18, ReadTimeout: 2",
+  "failure_types": "ConnectTimeout: 47, ConnectionError: 22, HTTPError: 18, SSLError: 18, ReadTimeout: 2",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -49,6 +49,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "bihar-police",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "bitsat",
       "error_type": "ValueError"
     },
@@ -70,7 +74,11 @@
     },
     {
       "source_id": "bssc",
-      "error_type": "SSLError"
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "btsc",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "cbse-previous-years-results",
