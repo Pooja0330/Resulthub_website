@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-10T14:40:41.329387+00:00",
-  "scan_started_at": "2026-12-10T14:01:53.613945+00:00",
-  "sources_enabled": 13,
-  "sources_succeeded": 5,
-  "sources_failed": 8,
+  "last_checked_at": "2026-12-10T15:13:30.261598+00:00",
+  "scan_started_at": "2026-12-10T15:10:54.672836+00:00",
+  "sources_enabled": 38,
+  "sources_succeeded": 19,
+  "sources_failed": 19,
   "new_candidates": 0,
-  "recovered_records": 9,
+  "recovered_records": 42,
   "telegram_posts_sent": 0,
-  "alerts_pending": 2,
+  "alerts_pending": 4,
   "alerts_held_for_review": 627,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 79
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 40, SSLError: 27, ConnectionError: 20, HTTPError: 16, ValueError: 2",
+  "failure_types": "ConnectTimeout: 40, SSLError: 29, ConnectionError: 19, HTTPError: 16, ValueError: 2",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -125,6 +125,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "ibps-spl-xvi",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "indian-airforce-afcat",
       "error_type": "ConnectionError"
     },
@@ -147,10 +151,6 @@
     {
       "source_id": "indian-navy-jobs",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "irdai-careers",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "jkbose",
@@ -354,7 +354,7 @@
     },
     {
       "source_id": "rrb-mumbai",
-      "error_type": "ConnectionError"
+      "error_type": "SSLError"
     },
     {
       "source_id": "rrb-muzaffarpur",
