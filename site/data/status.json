@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-10T09:18:44.734267+00:00",
-  "scan_started_at": "2026-12-10T09:16:25.070705+00:00",
-  "sources_enabled": 40,
-  "sources_succeeded": 16,
-  "sources_failed": 24,
-  "new_candidates": 0,
-  "recovered_records": 31,
-  "telegram_posts_sent": 0,
+  "last_checked_at": "2026-12-10T09:19:53.283088+00:00",
+  "scan_started_at": "2026-12-10T08:59:28.871264+00:00",
+  "sources_enabled": 368,
+  "sources_succeeded": 226,
+  "sources_failed": 142,
+  "new_candidates": 3,
+  "recovered_records": 533,
+  "telegram_posts_sent": 3,
   "alerts_pending": 0,
   "alerts_held_for_review": 622,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 79
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 93, ConnectionError: 27, SSLError: 26, HTTPError: 23, ValueError: 2",
+  "failure_types": "ConnectTimeout: 93, ConnectionError: 29, SSLError: 26, HTTPError: 22, ValueError: 2",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -50,7 +50,7 @@
     },
     {
       "source_id": "ap-police",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-psc",
@@ -173,6 +173,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "columbia-institute-pharmacy-raipur",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "drdo-careers",
       "error_type": "ConnectionError"
     },
@@ -241,10 +245,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-rrb-xv",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "ignou",
       "error_type": "ConnectionError"
     },
@@ -279,10 +279,6 @@
     {
       "source_id": "indian-navy-jobs",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "indiapost-recruitment",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "itbp-recruitment",
@@ -353,6 +349,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "meghalaya-board",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "merchant-navy-imu",
       "error_type": "SSLError"
     },
@@ -418,7 +418,7 @@
     },
     {
       "source_id": "nvs",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "nvs-recruitment",
