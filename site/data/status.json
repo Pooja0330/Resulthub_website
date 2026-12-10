@@ -1,24 +1,24 @@
 {
-  "last_checked_at": "2026-12-10T11:10:35.319062+00:00",
-  "scan_started_at": "2026-12-10T11:06:38.060850+00:00",
-  "sources_enabled": 40,
-  "sources_succeeded": 16,
-  "sources_failed": 24,
-  "new_candidates": 0,
-  "recovered_records": 31,
-  "telegram_posts_sent": 0,
+  "last_checked_at": "2026-12-10T11:11:30.704819+00:00",
+  "scan_started_at": "2026-12-10T10:48:50.577081+00:00",
+  "sources_enabled": 368,
+  "sources_succeeded": 222,
+  "sources_failed": 146,
+  "new_candidates": 11,
+  "recovered_records": 516,
+  "telegram_posts_sent": 4,
   "alerts_pending": 0,
-  "alerts_held_for_review": 626,
+  "alerts_held_for_review": 627,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
     "Generic navigation or irrelevant title; held for review.": 112,
     "Existing backlog held for review after stricter filtering.": 241,
     "Generic, irrelevant, or unclassifiable title; held for review.": 31,
-    "Generic, irrelevant, speculative, or unclassifiable title.": 146,
+    "Generic, irrelevant, speculative, or unclassifiable title.": 147,
     "Explicitly dated notice is outside the live 90-day window.": 79
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 82, SSLError: 34, ConnectionError: 25, HTTPError: 21, ValueError: 4",
+  "failure_types": "ConnectTimeout: 84, SSLError: 35, ConnectionError: 29, HTTPError: 23, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -38,11 +38,15 @@
     },
     {
       "source_id": "andhra-board",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "andhra-university",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ap-cets",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-police",
@@ -110,7 +114,7 @@
     },
     {
       "source_id": "bsf-recruitment",
-      "error_type": "ValueError"
+      "error_type": "HTTPError"
     },
     {
       "source_id": "bssc",
@@ -157,6 +161,10 @@
       "error_type": "ValueError"
     },
     {
+      "source_id": "coal-india-careers",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "coast-guard-home",
       "error_type": "SSLError"
     },
@@ -165,12 +173,20 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "columbia-institute-pharmacy-raipur",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "drdo-careers",
       "error_type": "ConnectionError"
     },
     {
       "source_id": "drdo-rac",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "du",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "du-exam-branch",
@@ -227,14 +243,6 @@
     {
       "source_id": "ibps-calendar",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-po-mt",
-      "error_type": "Unknown"
-    },
-    {
-      "source_id": "ibps-recent-updates",
-      "error_type": "Unknown"
     },
     {
       "source_id": "ibps-rrb",
@@ -345,6 +353,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "meghalaya-board",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "merchant-navy-imu",
       "error_type": "SSLError"
     },
@@ -366,6 +378,10 @@
     },
     {
       "source_id": "mppsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "mumbai-university",
       "error_type": "ConnectTimeout"
     },
     {
@@ -391,6 +407,10 @@
     {
       "source_id": "nhb",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "nid-dat",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "nios",
@@ -451,6 +471,10 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "rajasthan-university",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "resultbharat-syllabus",
@@ -617,8 +641,12 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "tnea",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "tnmrbrecruit",
-      "error_type": "ConnectTimeout"
+      "error_type": "SSLError"
     },
     {
       "source_id": "tnresults",
@@ -643,6 +671,10 @@
     {
       "source_id": "ts-eapcet",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "tspsc",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "uiic-recruitment",
