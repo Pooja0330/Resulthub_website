@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-10T10:09:28.456707+00:00",
-  "scan_started_at": "2026-12-10T10:06:22.912358+00:00",
-  "sources_enabled": 40,
-  "sources_succeeded": 16,
-  "sources_failed": 24,
+  "last_checked_at": "2026-12-10T10:09:09.337146+00:00",
+  "scan_started_at": "2026-12-10T10:08:26.977812+00:00",
+  "sources_enabled": 11,
+  "sources_succeeded": 3,
+  "sources_failed": 8,
   "new_candidates": 0,
-  "recovered_records": 31,
+  "recovered_records": 8,
   "telegram_posts_sent": 0,
-  "alerts_pending": 0,
+  "alerts_pending": 2,
   "alerts_held_for_review": 626,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 79
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 48, SSLError: 18, ConnectionError: 16, HTTPError: 15, ValueError: 2",
+  "failure_types": "ConnectTimeout: 37, SSLError: 26, ConnectionError: 16, HTTPError: 15, ValueError: 2",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -69,10 +69,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "bssc",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "cbse-previous-years-results",
       "error_type": "ConnectionError"
     },
@@ -85,15 +81,7 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "cgbse",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "cgbse-results",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "cgpsc",
       "error_type": "ConnectTimeout"
     },
     {
@@ -126,6 +114,14 @@
     },
     {
       "source_id": "ibps-calendar",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-po-mt",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-recent-updates",
       "error_type": "SSLError"
     },
     {
@@ -197,16 +193,12 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "mpbse",
+      "source_id": "mpesb",
       "error_type": "SSLError"
     },
     {
-      "source_id": "mpesb",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "mppsc",
-      "error_type": "ConnectTimeout"
+      "error_type": "SSLError"
     },
     {
       "source_id": "naval-coastguard-jobs",
@@ -253,14 +245,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "rajasthan-university",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "ranchi-university",
-      "error_type": "ReadTimeout"
-    },
-    {
       "source_id": "resultbharat-syllabus",
       "error_type": "HTTPError"
     },
@@ -278,11 +262,11 @@
     },
     {
       "source_id": "rrb-bangalore",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "rrb-bbs",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-bhopal",
@@ -302,11 +286,11 @@
     },
     {
       "source_id": "rrb-chennai",
-      "error_type": "ConnectTimeout"
+      "error_type": "SSLError"
     },
     {
       "source_id": "rrb-gorakhpur",
-      "error_type": "ConnectTimeout"
+      "error_type": "SSLError"
     },
     {
       "source_id": "rrb-guwahati",
@@ -322,7 +306,7 @@
     },
     {
       "source_id": "rrb-kolkata",
-      "error_type": "ConnectTimeout"
+      "error_type": "SSLError"
     },
     {
       "source_id": "rrb-malabar",
@@ -330,7 +314,7 @@
     },
     {
       "source_id": "rrb-mumbai",
-      "error_type": "ConnectTimeout"
+      "error_type": "SSLError"
     },
     {
       "source_id": "rrb-muzaffarpur",
@@ -338,7 +322,7 @@
     },
     {
       "source_id": "rrb-patna",
-      "error_type": "ConnectTimeout"
+      "error_type": "SSLError"
     },
     {
       "source_id": "rrb-ranchi",
@@ -390,7 +374,7 @@
     },
     {
       "source_id": "upsssc",
-      "error_type": "ConnectTimeout"
+      "error_type": "SSLError"
     },
     {
       "source_id": "vyapam-cg",
