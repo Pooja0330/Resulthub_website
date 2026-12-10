@@ -1,6 +1,6 @@
 {
-  "last_checked_at": "2026-12-10T10:24:00.914609+00:00",
-  "scan_started_at": "2026-12-10T10:21:15.799589+00:00",
+  "last_checked_at": "2026-12-10T10:29:11.207308+00:00",
+  "scan_started_at": "2026-12-10T10:25:22.378244+00:00",
   "sources_enabled": 40,
   "sources_succeeded": 16,
   "sources_failed": 24,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 79
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 82, SSLError: 34, ConnectionError: 26, HTTPError: 21, ValueError: 4",
+  "failure_types": "ConnectTimeout: 81, SSLError: 34, ConnectionError: 25, HTTPError: 21, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -230,11 +230,11 @@
     },
     {
       "source_id": "ibps-po-mt",
-      "error_type": "SSLError"
+      "error_type": "Unknown"
     },
     {
       "source_id": "ibps-recent-updates",
-      "error_type": "SSLError"
+      "error_type": "Unknown"
     },
     {
       "source_id": "ibps-rrb",
@@ -453,10 +453,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "rajasthan-university",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "resultbharat-syllabus",
       "error_type": "HTTPError"
     },
@@ -482,7 +478,7 @@
     },
     {
       "source_id": "rrb-bangalore",
-      "error_type": "ConnectTimeout"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "rrb-bbs",
