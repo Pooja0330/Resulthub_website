@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-11T08:00:11.537784+00:00",
-  "scan_started_at": "2026-12-11T07:58:08.014825+00:00",
-  "sources_enabled": 34,
-  "sources_succeeded": 25,
-  "sources_failed": 9,
+  "last_checked_at": "2026-12-11T08:21:05.053420+00:00",
+  "scan_started_at": "2026-12-11T08:20:15.758444+00:00",
+  "sources_enabled": 13,
+  "sources_succeeded": 5,
+  "sources_failed": 8,
   "new_candidates": 0,
-  "recovered_records": 61,
+  "recovered_records": 9,
   "telegram_posts_sent": 0,
   "alerts_pending": 17,
   "alerts_held_for_review": 627,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 79
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 37, SSLError: 26, ConnectionError: 18, HTTPError: 15, ValueError: 2",
+  "failure_types": "ConnectTimeout: 37, SSLError: 25, ConnectionError: 19, HTTPError: 15, ValueError: 2",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -42,7 +42,7 @@
     },
     {
       "source_id": "arunachal-psc",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "asrb",
@@ -98,7 +98,7 @@
     },
     {
       "source_id": "epfindia",
-      "error_type": "HTTPError"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "gail-careers",
@@ -125,12 +125,12 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-recent-updates",
+      "source_id": "ibps-rrb",
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-rrb",
-      "error_type": "SSLError"
+      "source_id": "ibps-rrb-xv",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "indian-airforce-afcat",
@@ -147,6 +147,10 @@
     {
       "source_id": "indian-army-recruitment",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "indian-navy",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "indian-navy-careers",
