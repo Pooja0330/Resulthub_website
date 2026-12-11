@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-11T10:16:55.799701+00:00",
-  "scan_started_at": "2026-12-11T09:59:45.911157+00:00",
+  "last_checked_at": "2026-12-11T11:26:07.877670+00:00",
+  "scan_started_at": "2026-12-11T11:05:00.253248+00:00",
   "sources_enabled": 368,
-  "sources_succeeded": 226,
-  "sources_failed": 142,
+  "sources_succeeded": 225,
+  "sources_failed": 143,
   "new_candidates": 2,
-  "recovered_records": 530,
-  "telegram_posts_sent": 10,
-  "alerts_pending": 1,
+  "recovered_records": 524,
+  "telegram_posts_sent": 3,
+  "alerts_pending": 0,
   "alerts_held_for_review": 629,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 80
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 78, SSLError: 40, ConnectionError: 29, HTTPError: 22, ValueError: 3",
+  "failure_types": "ConnectTimeout: 85, SSLError: 35, ConnectionError: 27, HTTPError: 23, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -58,7 +58,7 @@
     },
     {
       "source_id": "appsc",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "apsc",
@@ -241,6 +241,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "ibps-recruitment",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "ibps-rrb",
       "error_type": "SSLError"
     },
@@ -342,6 +346,10 @@
     },
     {
       "source_id": "manipur-board",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "meghalaya-board",
       "error_type": "ConnectTimeout"
     },
     {
@@ -666,7 +674,7 @@
     },
     {
       "source_id": "upsssc",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "utkal-university",
@@ -677,24 +685,20 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "vtu",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "vyapam-cg",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "wb-police",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "wbpsc",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "wbpsc-results-archive",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "wbresults",
@@ -702,7 +706,7 @@
     },
     {
       "source_id": "westbengal-board-official",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "westbengal-psc",
