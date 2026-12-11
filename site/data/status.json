@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-10T15:22:34.292112+00:00",
-  "scan_started_at": "2026-12-10T15:21:07.375922+00:00",
-  "sources_enabled": 36,
-  "sources_succeeded": 31,
-  "sources_failed": 5,
-  "new_candidates": 0,
-  "recovered_records": 96,
+  "last_checked_at": "2026-12-11T07:02:20.479536+00:00",
+  "scan_started_at": "2026-12-11T06:43:04.055084+00:00",
+  "sources_enabled": 34,
+  "sources_succeeded": 25,
+  "sources_failed": 9,
+  "new_candidates": 4,
+  "recovered_records": 61,
   "telegram_posts_sent": 0,
-  "alerts_pending": 4,
+  "alerts_pending": 11,
   "alerts_held_for_review": 627,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -39,6 +39,10 @@
     {
       "source_id": "ap-results",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "arunachal-psc",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "asrb",
