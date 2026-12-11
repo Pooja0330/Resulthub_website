@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-11T07:02:20.479536+00:00",
-  "scan_started_at": "2026-12-11T06:43:04.055084+00:00",
-  "sources_enabled": 34,
-  "sources_succeeded": 25,
-  "sources_failed": 9,
-  "new_candidates": 4,
-  "recovered_records": 61,
+  "last_checked_at": "2026-12-11T07:40:43.475420+00:00",
+  "scan_started_at": "2026-12-11T07:39:59.177403+00:00",
+  "sources_enabled": 13,
+  "sources_succeeded": 5,
+  "sources_failed": 8,
+  "new_candidates": 0,
+  "recovered_records": 9,
   "telegram_posts_sent": 0,
-  "alerts_pending": 11,
+  "alerts_pending": 17,
   "alerts_held_for_review": 627,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 79
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 40, SSLError: 28, ConnectionError: 18, HTTPError: 16, ValueError: 2",
+  "failure_types": "ConnectTimeout: 37, SSLError: 24, ConnectionError: 18, HTTPError: 16, ValueError: 2",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -125,6 +125,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "ibps-rrb-xv",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "indian-airforce-afcat",
       "error_type": "ConnectionError"
     },
@@ -139,6 +143,10 @@
     {
       "source_id": "indian-army-recruitment",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "indian-navy",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "indian-navy-careers",
@@ -209,14 +217,6 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "nhb",
-      "error_type": "HTTPError"
-    },
-    {
-      "source_id": "nios",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
     },
@@ -237,52 +237,24 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "odisha-results",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "osmania-university",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "osssc",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "patna-university",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "pgimer",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "punjab-psc",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "punjab-sssb",
       "error_type": "SSLError"
     },
     {
-      "source_id": "rajasthan-police",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "rajasthan-rssb",
       "error_type": "SSLError"
     },
     {
+      "source_id": "rajasthan-university",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "resultbharat-syllabus",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "rites-careers",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "rpsc",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "rrb-ahmedabad",
@@ -298,11 +270,11 @@
     },
     {
       "source_id": "rrb-bangalore",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "rrb-bbs",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-bhopal",
