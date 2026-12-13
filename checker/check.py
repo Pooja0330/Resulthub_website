@@ -13,7 +13,8 @@ import threading
 from pathlib import Path
 from datetime import datetime, timezone, timedelta
 from urllib.parse import urlparse, urljoin, parse_qsl, urlencode, urlunparse, quote_plus
-from concurrent.futures import ThreadPoolExecutor, as_completed
+from concurrent.futures import ThreadPoolExecutor, as_completed, Future
+from concurrent.futures import TimeoutError as FuturesTimeoutError
 
 import requests
 import certifi
@@ -37,6 +38,37 @@ CHECKER_VERSION = "2026-11-30-source-recovery-v1"
 # timeouts and make every scan 3-4x slower, which delays NEW notices on the site.
 PARK_AFTER_FAILURES = max(1, int(os.getenv("PARK_AFTER_FAILURES", "3")))
 PARK_RETRY_HOURS = max(1, int(os.getenv("PARK_RETRY_HOURS", "2")))
+# Hard wall-clock budget for the source sweep (0 = no limit). When it runs out,
+# sources still loading are recorded as failed for this run, so the scan always
+# finishes, saves its results and publishes them before the job time limit.
+SCAN_TIME_BUDGET_SECONDS = max(0, int(os.getenv("SCAN_TIME_BUDGET_SECONDS", "0") or 0))
+# GitHub's overseas servers cannot reach many Indian portals that the India
+# scanner (a laptop) can. With this set, a source that keeps failing for THIS
+# scanner is parked even if the India scanner reached it recently.
+PARK_IGNORE_REMOTE_OK = os.getenv("PARK_IGNORE_REMOTE_OK", "0").strip() == "1"
+
+
+def completed_within_budget(jobs, budget_seconds):
+    """Yield futures as they finish; after the budget, yield timed-out stand-ins."""
+    if not budget_seconds:
+        yield from as_completed(jobs)
+        return
+    done = set()
+    try:
+        for future in as_completed(jobs, timeout=budget_seconds):
+            done.add(future)
+            yield future
+    except FuturesTimeoutError:
+        late = [f for f in list(jobs) if f not in done]
+        print(f"Scan time budget of {budget_seconds}s reached; "
+              f"{len(late)} slow sources are recorded as failed for this run")
+        for future in late:
+            future.cancel()
+            stand_in = Future()
+            stand_in.set_exception(TimeoutError(
+                f"scan time budget of {budget_seconds}s reached before this source answered"))
+            jobs[stand_in] = jobs[future]
+            yield stand_in
 MAX_NEW_PER_SOURCE = max(1, min(int(os.getenv("MAX_NEW_PER_SOURCE", "20")), 20))
 MAX_ARCHIVE_PER_SOURCE = max(20, min(int(os.getenv("MAX_ARCHIVE_PER_SOURCE", "250")), 500))
 MAX_AGE_DAYS = 90
@@ -1704,7 +1736,11 @@ def main():
             return False
         # A source that worked recently is merely flaky, not dead: keep scanning it
         # every run so a notice is not missed while it happens to be reachable.
+        # (Skipped on GitHub's servers: "worked recently" there usually means the
+        # India scanner reached it, which says nothing about reaching it from here.)
         try:
+            if PARK_IGNORE_REMOTE_OK:
+                raise ValueError("ignore last_ok_at written by another scanner")
             last_ok = datetime.fromisoformat(str(record.get("last_ok_at", "")).replace("Z", "+00:00"))
             if last_ok.tzinfo is None:
                 last_ok = last_ok.replace(tzinfo=timezone.utc)
@@ -1732,7 +1768,7 @@ def main():
     with ThreadPoolExecutor(max_workers=WORKERS) as executor:
         jobs = {executor.submit(fetch_source, s): s for s in active_sources}
 
-        for future in as_completed(jobs):
+        for future in completed_within_budget(jobs, SCAN_TIME_BUDGET_SECONDS):
             source = jobs[future]
             sid = source.get("id", source.get("name", "unknown"))
 
