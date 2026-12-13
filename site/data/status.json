@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-13T15:39:36.011338+00:00",
-  "scan_started_at": "2026-12-13T15:36:08.801611+00:00",
+  "last_checked_at": "2026-12-13T15:44:15.054810+00:00",
+  "scan_started_at": "2026-12-13T15:41:11.080179+00:00",
   "sources_enabled": 40,
   "sources_succeeded": 15,
   "sources_failed": 25,
   "new_candidates": 0,
   "recovered_records": 32,
-  "telegram_posts_sent": 2,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 80
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 78, SSLError: 30, ConnectionError: 28, HTTPError: 26, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 79, SSLError: 30, ConnectionError: 27, HTTPError: 26, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -662,7 +662,7 @@
     },
     {
       "source_id": "upsssc",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "utkal-university",
