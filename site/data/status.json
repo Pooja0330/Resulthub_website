@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-13T12:48:03.402849+00:00",
-  "scan_started_at": "2026-12-13T12:22:47.296249+00:00",
-  "sources_enabled": 37,
-  "sources_succeeded": 27,
-  "sources_failed": 10,
-  "new_candidates": 0,
-  "recovered_records": 103,
+  "last_checked_at": "2026-12-13T13:05:30.922119+00:00",
+  "scan_started_at": "2026-12-13T13:04:43.059722+00:00",
+  "sources_enabled": 33,
+  "sources_succeeded": 22,
+  "sources_failed": 11,
+  "new_candidates": 1,
+  "recovered_records": 41,
   "telegram_posts_sent": 0,
-  "alerts_pending": 5,
+  "alerts_pending": 6,
   "alerts_held_for_review": 630,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 80
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 78, ConnectionError: 25, HTTPError: 23, SSLError: 17, ValueError: 2",
+  "failure_types": "ConnectTimeout: 73, ConnectionError: 23, HTTPError: 22, SSLError: 12, ValueError: 2",
   "failed_source_samples": [
     {
       "source_id": "airforce-afcat",
@@ -153,19 +153,11 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "indian-army",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "indian-army-jobs",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "indian-army-recruitment",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "indian-navy",
       "error_type": "ConnectTimeout"
     },
     {
@@ -177,18 +169,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "itbp-recruitment",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "jadavpur-university",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "jipmer",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "jkbose",
       "error_type": "ConnectTimeout"
     },
@@ -197,23 +177,7 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "jkpsc",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "jkssb",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "karnataka-board",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "karnataka-board-official",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "karnataka-kea",
       "error_type": "ConnectTimeout"
     },
     {
@@ -233,10 +197,6 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "maha-rojgar",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "mahresult",
       "error_type": "ConnectionError"
     },
@@ -249,24 +209,12 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "merchant-navy-imu",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "mizoram-psc",
+      "source_id": "mizoram-university",
       "error_type": "HTTPError"
     },
     {
-      "source_id": "mizoram-university",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "mpbse",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "mpesb",
-      "error_type": "ConnectTimeout"
+      "error_type": "SSLError"
     },
     {
       "source_id": "mppsc",
