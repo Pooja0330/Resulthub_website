@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-13T14:52:55.042662+00:00",
-  "scan_started_at": "2026-12-13T14:49:11.899475+00:00",
+  "last_checked_at": "2026-12-13T14:56:43.354244+00:00",
+  "scan_started_at": "2026-12-13T14:53:54.157575+00:00",
   "sources_enabled": 40,
   "sources_succeeded": 15,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 504,
+  "recovered_records": 32,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 80
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 85, ConnectionError: 34, SSLError: 32, HTTPError: 28, ValueError: 4",
+  "failure_types": "ConnectTimeout: 85, ConnectionError: 32, SSLError: 32, HTTPError: 26, ValueError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -90,7 +90,7 @@
     },
     {
       "source_id": "atma",
-      "error_type": "ConnectionError"
+      "error_type": "Unknown"
     },
     {
       "source_id": "bel-careers",
@@ -98,7 +98,7 @@
     },
     {
       "source_id": "bharatresultfind-discovery",
-      "error_type": "ConnectionError"
+      "error_type": "Unknown"
     },
     {
       "source_id": "bihar-state-health-society-results-archive",
@@ -459,10 +459,6 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
