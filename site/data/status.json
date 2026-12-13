@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-13T14:48:00.747677+00:00",
-  "scan_started_at": "2026-12-13T14:45:00.542936+00:00",
-  "sources_enabled": 40,
-  "sources_succeeded": 15,
-  "sources_failed": 25,
+  "last_checked_at": "2026-12-13T14:50:30.090913+00:00",
+  "scan_started_at": "2026-12-13T14:26:17.602464+00:00",
+  "sources_enabled": 368,
+  "sources_succeeded": 211,
+  "sources_failed": 157,
   "new_candidates": 0,
-  "recovered_records": 32,
+  "recovered_records": 504,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 80
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 85, ConnectionError: 33, SSLError: 32, HTTPError: 26, ValueError: 5",
+  "failure_types": "ConnectTimeout: 85, ConnectionError: 34, SSLError: 32, HTTPError: 28, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -54,7 +54,7 @@
     },
     {
       "source_id": "ap-police",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ap-psc",
@@ -250,7 +250,7 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ibps",
@@ -373,6 +373,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "kerala-university",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "kurukshetra-university",
       "error_type": "HTTPError"
     },
@@ -457,6 +461,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -514,7 +522,7 @@
     },
     {
       "source_id": "rajasthan-university",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "rajeduboard",
