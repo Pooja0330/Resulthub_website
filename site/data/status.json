@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-13T14:22:19.071586+00:00",
-  "scan_started_at": "2026-12-13T14:08:54.891588+00:00",
+  "last_checked_at": "2026-12-13T14:25:10.202603+00:00",
+  "scan_started_at": "2026-12-13T14:02:00.866451+00:00",
   "sources_enabled": 368,
   "sources_succeeded": 215,
   "sources_failed": 153,
   "new_candidates": 1,
-  "recovered_records": 516,
+  "recovered_records": 525,
   "telegram_posts_sent": 4,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 80
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 77, SSLError: 38, ConnectionError: 35, HTTPError: 28, ValueError: 4",
+  "failure_types": "ConnectTimeout: 79, SSLError: 39, ConnectionError: 33, HTTPError: 28, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -47,10 +47,6 @@
     {
       "source_id": "andhra-university",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "ap-cets",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-police",
@@ -242,7 +238,7 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ibps",
@@ -251,6 +247,10 @@
     {
       "source_id": "ibps-calendar",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-careers",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "ibps-csa-xvi",
@@ -394,7 +394,7 @@
     },
     {
       "source_id": "mizoram-university",
-      "error_type": "HTTPError"
+      "error_type": "SSLError"
     },
     {
       "source_id": "mpbse",
@@ -499,10 +499,6 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rajasthan-university",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "rajeduboard",
@@ -658,6 +654,10 @@
     },
     {
       "source_id": "sikkim-psc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "sikkim-university",
       "error_type": "ConnectTimeout"
     },
     {
