@@ -410,6 +410,20 @@ def matching(items, match, exclude, source=""):
     return out
 
 
+def seo_name(name):
+    """Short exam name for the title tag: drop long bracketed notes such as
+    "(Delhi Police SI and CAPF SI)" but keep short codes such as "(BSEB)"."""
+    return re.sub(r"\s*\([^)]*\s[^)]*\)", "", str(name)).strip() or str(name)
+
+
+def meta_trim(text, limit=158):
+    """Keep meta descriptions short enough that Google shows them whole."""
+    text = re.sub(r"\s+", " ", text).strip()
+    if len(text) <= limit:
+        return text
+    return text[:limit].rsplit(" ", 1)[0].rstrip(" ,;:-") + "."
+
+
 def check_steps(group, name, url):
     site = re.sub(r"^https://(www\.)?", "", url).split("/")[0]
     if group == "School boards":
@@ -445,8 +459,20 @@ def render_exam(e, items, related):
     rel = "".join(f'<li><a href="{u}">{esc(t)}</a></li>' for u, t in related)
     site = re.sub(r"^https://(www\.)?", "", url).split("/")[0]
     year = TODAY.year
-    title = f"{name} {year}: Result, Admit Card, Notification &amp; Latest Updates | GoResultHub"
-    desc = f"{html.unescape(name)} latest updates in one place: results, admit cards, answer keys and notifications from {html.unescape(body)}, with the official link and how to check."
+    short_name = seo_name(name)
+    if group == "International tests":
+        title = f"{short_name} {year}: Scores, Test Dates &amp; Official Updates | GoResultHub"
+        desc = (f"{html.unescape(short_name)} {year} scores, test dates and official notices from {html.unescape(body)}, "
+                "with the official website and how to get your score report.")
+        hero = f"{esc(name)} {year}.<br><span>Scores, dates &amp; notices.</span>"
+    else:
+        title = f"{short_name} Result {year}, Admit Card &amp; Notification | GoResultHub"
+        desc = (f"{html.unescape(short_name)} result {year}, admit card, answer key and notification links from "
+                f"{html.unescape(body)}, with the official website and how to check.")
+        hero = f"{esc(name)} Result {year}.<br><span>Admit cards &amp; notices.</span>"
+    desc = meta_trim(desc)
+    if len(html.unescape(title)) > 65:
+        title = title.replace(" | GoResultHub", "")
     canon = f"{BASE}/{page_name(slug)}"
     faq = [
         (f"What is the official website for {html.unescape(name)}?", f"The official website is {site}. Always confirm results, admit cards and notices there."),
@@ -474,14 +500,14 @@ def render_exam(e, items, related):
 <script type="application/ld+json">{json.dumps(faq_ld, ensure_ascii=False)}</script>
 <script type="application/ld+json">{json.dumps(crumbs_ld, ensure_ascii=False)}</script>
 </head><body>{HEADER}
-<section class="hero"><p class="eyebrow">{esc(group.upper())} · {esc(name.upper())}</p><h1>{esc(name)}.<br><span>Results, admit cards &amp; notices.</span></h1><p class="lede">Every new {esc(name)} notice in one place, with the official link, what each stage means and how to check your result.</p><div class="pills"><a href="#latest">Latest notices</a><a href="#about">About the exam</a><a href="#check">How to check</a><a href="#faq">FAQs</a></div></section>
+<section class="hero"><p class="eyebrow">{esc(group.upper())} · {esc(name.upper())}</p><h1>{hero}</h1><p class="lede">Every new {esc(name)} notice in one place, with the official link, what each stage means and how to check your result.</p><div class="pills"><a href="#latest">Latest notices</a><a href="#about">About the exam</a><a href="#check">How to check</a><a href="#faq">FAQs</a></div></section>
 <main class="prose-wrap">
 <section id="latest" class="priority-exam-alerts" aria-labelledby="latestTitle" style="max-width:860px;margin:0 auto 24px"><div class="priority-exam-heading"><div><p class="eyebrow">LIVE MONITOR · OFFICIAL SOURCES</p><h2 id="latestTitle">Latest {esc(name)} notices</h2><p>Picked up automatically from official websites. Tap a title for details, or open the official link to confirm.</p></div><span class="priority-live-pill"><span></span> Auto-updated</span></div><div id="examLive" class="priority-exam-list" data-match="{esc(match)}" data-exclude="{esc(exclude)}" data-source="{esc(source)}">
 {"".join(rows)}
 </div></section>
 <article class="prose">
 <nav class="crumbs"><a href="./">Home</a> / <a href="all-exams.html">All exams</a> / {esc(name)}</nav>
-<h1 style="font-size:1.6rem">{esc(name)}: results, admit cards, notifications and how to check</h1>
+<h2 style="font-size:1.6rem">{esc(name)}: results, admit cards, notifications and how to check</h2>
 <p class="byline">By GoResultHub Editorial Team &middot; Updated {TODAY_TXT}</p>
 <a class="official-cta" href="{esc(url)}" target="_blank" rel="noopener noreferrer">Open the official {esc(name)} website ↗</a>
 <h2 id="about">About {esc(name)}</h2>
@@ -521,13 +547,13 @@ def render_hub():
     url = f"{BASE}/all-exams.html"
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>All Exams: Results, Admit Cards &amp; Notifications – Govt, Entrance, Boards, Private | GoResultHub</title>
-<meta name="description" content="Every major exam in one place: central and state government jobs, banking, railways, defence, teaching, entrance exams, school boards, professional, private-sector and international tests.">
+<title>All Exam Results {TODAY.year}, Admit Cards &amp; Notifications | GoResultHub</title>
+<meta name="description" content="Results, admit cards and notices for every major exam: central and state govt jobs, banking, railways, defence, entrance exams, school boards and more.">
 <meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="{url}">
 <meta name="theme-color" content="#123c75">
 <link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="styles.css">{HEAD_STYLE}
 </head><body>{HEADER}
-<section class="hero"><p class="eyebrow">EXAM DIRECTORY</p><h1>Every exam.<br><span>One place to check.</span></h1><p class="lede">Pick your exam to see the latest results, admit cards and notices, with the official link and a simple guide.</p><div class="pills"><a href="states-exam-results.html">Results by state</a><a href="latest-results.html">Latest results</a><a href="admit-cards.html">Admit cards</a><a href="latest-jobs.html">Latest jobs</a></div></section>
+<section class="hero"><p class="eyebrow">EXAM DIRECTORY</p><h1>All exam results.<br><span>Every exam, one place.</span></h1><p class="lede">Pick your exam to see the latest results, admit cards and notices, with the official link and a simple guide.</p><div class="pills"><a href="states-exam-results.html">Results by state</a><a href="latest-results.html">Latest results</a><a href="admit-cards.html">Admit cards</a><a href="latest-jobs.html">Latest jobs</a></div></section>
 <main class="prose-wrap"><article class="prose">
 <nav class="crumbs"><a href="./">Home</a> / All exams</nav>
 {sections}

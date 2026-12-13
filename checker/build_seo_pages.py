@@ -15,24 +15,32 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "site"
 BASE = "https://goresulthub.com"
 HUB_CATEGORIES = {"result", "merit_list", "cutoff", "admit_card", "answer_key", "notification", "exam_schedule"}
+YEAR = datetime.now(timezone.utc).year
 HUBS = [
     # slug, categories, H1, title tag, meta description, blurb
     ("latest-results.html", {"result", "merit_list", "cutoff"}, "Latest Exam Results",
-     "Exam Results & Merit Lists | GoResultHub",
-     "Latest UPSC, SSC, railway, banking and state exam results with official result links.",
+     f"Latest Exam Results {YEAR}, Merit Lists & Cut Offs | GoResultHub",
+     f"Latest exam results {YEAR} for UPSC, SSC, railway, banking, state PSC and board exams, with merit lists, cut offs and official result links.",
      "Newest results, merit lists and cutoffs detected on official examination websites."),
     ("admit-cards.html", {"admit_card"}, "Latest Admit Cards & Hall Tickets",
-     "Admit Cards & Hall Tickets | GoResultHub",
-     "Latest government and entrance exam admit cards, hall tickets and city slips with official links.",
+     f"Admit Card {YEAR}: Latest Hall Tickets & Call Letters | GoResultHub",
+     f"Latest admit cards {YEAR} for government and entrance exams: hall tickets, call letters and city slips, with official download links.",
      "Admit cards, hall tickets and call letters as soon as they appear on official sites."),
     ("answer-keys.html", {"answer_key"}, "Latest Answer Keys & Response Sheets",
-     "Exam Answer Keys & Response Sheets | GoResultHub",
-     "Latest provisional and final answer keys and response sheets from SSC, UPSC, NTA and state boards.",
+     f"Answer Key {YEAR}: Latest Provisional & Final Keys | GoResultHub",
+     f"Latest answer keys {YEAR} and response sheets from SSC, UPSC, NTA, railways and state boards, with objection dates and official links.",
      "Provisional and final answer keys with links to the issuing authority."),
     ("latest-jobs.html", {"notification", "exam_schedule"}, "Latest Government Job Notifications & Exam Schedules",
-     "Government Job Notifications & Exam Dates | GoResultHub",
-     "Latest central and state government recruitment notices, vacancies and exam schedules with official links.",
+     f"Latest Govt Jobs {YEAR}: Notifications & Exam Dates | GoResultHub",
+     f"Latest government job notifications {YEAR} from central and state recruitment boards: vacancies, last dates and exam schedules, with official links.",
      "Recruitment notifications and exam schedules published by official authorities."),
+]
+# Pages that most students search for, linked from every hub so Google finds them quickly.
+POPULAR = [
+    ("upsc-cse-2026.html", "UPSC result"), ("ssc-cgl-2026.html", "SSC CGL result"), ("exam-ssc-chsl.html", "SSC CHSL result"),
+    ("exam-ssc-gd-constable.html", "SSC GD result"), ("rrb-ntpc-2026.html", "RRB NTPC result"), ("ibps-po-2026.html", "IBPS PO result"),
+    ("sbi-po-2026.html", "SBI PO result"), ("exam-ctet.html", "CTET result"), ("exam-ugc-net.html", "UGC NET result"),
+    ("exam-cbse-board.html", "CBSE result"), ("ca-exam-january-2027.html", "CA result"), ("states-exam-results.html", "State-wise results"),
 ]
 BASE_SITEMAP = [
     "/", "/latest-results.html", "/admit-cards.html", "/answer-keys.html", "/latest-jobs.html", "/state.html", "/how-to-check-exam-results.html",
@@ -308,6 +316,11 @@ HUB_INTRO = {
 }
 
 
+def popular_links():
+    links = "".join(f'<a href="{u}">{esc(t)}</a>' for u, t in POPULAR if (SITE / u).exists() or u.startswith(("exam-", "states-")))
+    return f'<h2 style="font-size:1.1rem;margin:22px 0 6px">Popular result pages</h2><nav class="seo-hubnav" aria-label="Popular exams">{links}</nav>'
+
+
 def hub_intro(slug):
     text = HUB_INTRO.get(slug, "")
     return f'<p class="seo-intro">{text}</p>' if text else ""
@@ -344,7 +357,7 @@ def render_hub(hub, items):
 <header class="top"><a class="brand" href="./"><span class="logo">GR</span><span>GoResultHub<small>Exam updates with links to official websites</small></span></a><nav><a href="./#updates">Latest updates</a><a href="guides.html">Guides</a><a href="state.html">Browse states</a><a href="about.html">About</a></nav></header>
 <main class="seo-wrap"><article class="seo-card"><p><a href="./">Home</a> / {esc(h1)}</p><h1>{esc(h1)}</h1>
 <p>{esc(blurb)} Updated {esc(today)}. GoResultHub links every item to the issuing authority \u2014 always confirm details there.</p>
-{hub_intro(slug)}{hub_nav()}<ol class="seo-list">{"".join(rows) or "<li>No updates indexed yet. Please check back shortly.</li>"}</ol></article></main>
+{hub_intro(slug)}{hub_nav()}<ol class="seo-list">{"".join(rows) or "<li>No updates indexed yet. Please check back shortly.</li>"}</ol>{popular_links()}</article></main>
 <footer><div><a class="brand footbrand" href="./"><span class="logo">GR</span><span>GoResultHub<small>Exam updates with links to official websites</small></span></a></div><div class="footlinks"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="disclaimer.html">Disclaimer</a><a href="contact.html">Contact</a></div><p class="copyright">\u00a9 GoResultHub</p></footer>
 <script src="cookie-consent.js" defer></script><script src="monetization.js" defer></script>
 </body></html>

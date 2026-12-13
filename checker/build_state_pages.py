@@ -198,10 +198,15 @@ def render_state(state, portals, items, all_states):
                   f"Our monitoring system checks official {esc(state)} sources regularly and lists new notices here as soon as they appear."
     others = "".join(f'<li><a href="{page_name(s)}">{esc(s)}</a></li>' for s in all_states if s != state)
     national = "".join(f'<li><a href="{u}">{esc(t)}</a></li>' for u, t in NATIONAL_PAGES)
-    title = f"{state} Exam Results, Admit Cards &amp; Govt Job Notifications {TODAY.year} | GoResultHub"
+    title = f"{state} Exam Results {TODAY.year}, Admit Card &amp; Govt Jobs | GoResultHub"
+    if len(html.unescape(title)) > 65:
+        title = title.replace(" | GoResultHub", "")
     title_plain = html.unescape(title)
-    desc = (f"Latest {state} exam results, admit cards, answer keys and government job notifications from official "
-            f"{state} websites: state PSC, police, school board, recruitment boards and universities, updated automatically.")
+    desc = (f"Latest {state} exam results {TODAY.year}, admit cards, answer keys and govt job notices from the state PSC, "
+            f"police, school board and universities, with official links.")
+    if len(desc) > 158:
+        desc = (f"{state} exam results {TODAY.year}, admit cards and govt job notices from official state "
+                f"websites, with direct links.")
     url = f"{BASE}/{page_name(state)}"
     faq = [
         (f"Where can I check {state} exam results?",
@@ -232,14 +237,14 @@ def render_state(state, portals, items, all_states):
 <script type="application/ld+json">{json.dumps(faq_ld, ensure_ascii=False)}</script>
 <script type="application/ld+json">{json.dumps(crumbs_ld, ensure_ascii=False)}</script>
 </head><body>{HEADER}
-<section class="hero"><p class="eyebrow">STATE-WISE EXAM TRACKER · {esc(state.upper())}</p><h1>{esc(state)}.<br><span>Results, admit cards &amp; jobs.</span></h1><p class="lede">Every new {esc(state)} exam notice in one place – results, admit cards, answer keys and government job notifications – with direct links to the official websites.</p><div class="pills"><a href="#latest">Latest notices</a><a href="#portals">Official websites</a><a href="#how">How to check</a><a href="#states">Other states</a></div></section>
+<section class="hero"><p class="eyebrow">STATE-WISE EXAM TRACKER · {esc(state.upper())}</p><h1>{esc(state)} exam results.<br><span>Admit cards &amp; jobs.</span></h1><p class="lede">Every new {esc(state)} exam notice in one place – results, admit cards, answer keys and government job notifications – with direct links to the official websites.</p><div class="pills"><a href="#latest">Latest notices</a><a href="#portals">Official websites</a><a href="#how">How to check</a><a href="#states">Other states</a></div></section>
 <main class="prose-wrap">
 <section id="latest" class="priority-exam-alerts" aria-labelledby="latestTitle" style="max-width:860px;margin:0 auto 24px"><div class="priority-exam-heading"><div><p class="eyebrow">LIVE MONITOR · OFFICIAL {esc(state.upper())} SOURCES</p><h2 id="latestTitle">Latest {esc(state)} notices</h2><p>Picked up automatically from official websites. Tap a title for details, or open the official link to confirm.</p></div><span class="priority-live-pill"><span></span> Auto-updated</span></div><div id="stateLive" class="priority-exam-list" data-state="{esc(state)}">
 {"".join(rows)}
 </div></section>
 <article class="prose">
 <nav class="crumbs"><a href="./">Home</a> / <a href="states-exam-results.html">Results by state</a> / {esc(state)}</nav>
-<h1 style="font-size:1.6rem">{esc(state)} exam results, admit cards and government job notifications</h1>
+<h2 style="font-size:1.6rem">{esc(state)} exam results, admit cards and government job notifications</h2>
 <p class="byline">By GoResultHub Editorial Team &middot; Updated {TODAY_TXT}</p>
 <p>This page collects exam and recruitment notices from official {esc(state)} sources: the state public service commission, recruitment and police boards, the school board and universities. {intro_stats} Each notice links to its official source, so you can confirm it before acting on it.</p>
 {f'<div class="chips">{chips}</div>' if chips else ''}
@@ -282,13 +287,13 @@ def render_hub(states, items):
     url = f"{BASE}/states-exam-results.html"
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>State-wise Exam Results, Admit Cards &amp; Govt Jobs – All 36 States and UTs | GoResultHub</title>
+<title>State-wise Exam Results {TODAY.year}: All 36 States &amp; UTs | GoResultHub</title>
 <meta name="description" content="Exam results, admit cards and government job notifications for all 28 states and 8 union territories of India, with links to official state websites.">
 <meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="{url}">
 <meta name="theme-color" content="#123c75">
 <link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="styles.css">{HEAD_STYLE}
 </head><body>{HEADER}
-<section class="hero"><p class="eyebrow">STATE-WISE EXAM TRACKER</p><h1>Every state.<br><span>Every result, one place.</span></h1><p class="lede">Choose your state or union territory to see the latest exam results, admit cards and government job notices from official websites.</p></section>
+<section class="hero"><p class="eyebrow">STATE-WISE EXAM TRACKER</p><h1>State-wise exam results.<br><span>Every state, one place.</span></h1><p class="lede">Choose your state or union territory to see the latest exam results, admit cards and government job notices from official websites.</p></section>
 <main class="prose-wrap"><article class="prose">
 <nav class="crumbs"><a href="./">Home</a> / Results by state</nav>
 <h2>All states and union territories</h2>
