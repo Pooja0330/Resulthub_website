@@ -1,6 +1,6 @@
 {
-  "last_checked_at": "2026-12-14T09:12:51.215476+00:00",
-  "scan_started_at": "2026-12-14T09:11:04.378752+00:00",
+  "last_checked_at": "2026-12-14T09:22:49.615470+00:00",
+  "scan_started_at": "2026-12-14T09:16:19.396997+00:00",
   "sources_enabled": 40,
   "sources_succeeded": 15,
   "sources_failed": 25,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 95, ConnectionError: 30, HTTPError: 26, SSLError: 25, ReadTimeout: 4",
+  "failure_types": "ConnectTimeout: 95, ConnectionError: 29, HTTPError: 26, SSLError: 25, ReadTimeout: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -250,7 +250,7 @@
     },
     {
       "source_id": "ibps",
-      "error_type": "ConnectionError"
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "ibps-calendar",
