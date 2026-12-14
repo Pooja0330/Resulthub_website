@@ -87,8 +87,8 @@ def trust_pages():
         "Contact us",
         f"""<p class="lead">We would like to hear from you. Use the details below for corrections, suggestions, feedback or business enquiries.</p>
 <div class="info-grid">
-<div class="info-card"><h3>Email</h3><p><a href="mailto:{EMAIL}">{EMAIL}</a></p><p class="muted">We usually reply within 2 to 3 working days.</p></div>
-<div class="info-card"><h3>Telegram</h3><p><a href="{TELEGRAM}" target="_blank" rel="noopener noreferrer">Join the ResultHub channel</a></p><p class="muted">Result and notice alerts as they are announced.</p></div>
+<div class="info-card"><h2>Email</h2><p><a href="mailto:{EMAIL}">{EMAIL}</a></p><p class="muted">We usually reply within 2 to 3 working days.</p></div>
+<div class="info-card"><h2>Telegram</h2><p><a href="{TELEGRAM}" target="_blank" rel="noopener noreferrer">Join the ResultHub channel</a></p><p class="muted">Result and notice alerts as they are announced.</p></div>
 </div>
 <h2>What to include in your message</h2>
 <ul><li>For a wrong or broken link: the page address and the exam name.</li><li>For a suggestion: the exam or authority you would like us to cover.</li><li>For a correction: what is wrong and a link to the official source that shows the right information.</li></ul>
@@ -176,7 +176,7 @@ def add(**kw):
     GUIDES_DEFS.append(kw)
 
 
-add(slug="how-to-check-upsc-result", title="How to Check UPSC Result: Prelims, Mains and Final (Step by Step)",
+add(slug="how-to-check-upsc-result", title="How to Check UPSC Result: Prelims, Mains and Final",
     desc="Step-by-step guide to check the UPSC Civil Services result at upsc.gov.in, what the result PDF shows, when marks and cut-offs are released, and what comes next.",
     h1="How to check the UPSC result (Prelims, Mains and Final)", minutes=6,
     official=("UPSC official website", "https://upsc.gov.in"),
@@ -214,8 +214,8 @@ add(slug="how-to-check-upsc-result", title="How to Check UPSC Result: Prelims, M
           ("Does the Prelims score count in the final rank?", "No. Prelims only decides who qualifies for the Mains. The final rank is based on Mains and Personality Test marks."),
           ("Is the result sent by email or SMS?", "Candidates may receive a message, but the official notice on upsc.gov.in is the only source to rely on.")])
 
-add(slug="ibps-po-clerk-selection-process", title="IBPS PO and Clerk Selection Process: Stages, Marks and Result Guide",
-    desc="Understand the IBPS PO and Clerk selection process: Prelims, Mains and Interview stages, marks, sectional cut-offs, how to check results on ibps.in and what happens after.",
+add(slug="ibps-po-clerk-selection-process", title="IBPS PO and Clerk Selection Process and Result Guide",
+    desc="IBPS PO and Clerk selection process: Prelims, Mains and Interview stages, marks, sectional cut-offs and how to check results on ibps.in.",
     h1="IBPS PO and Clerk selection process and how to check the result", minutes=6,
     official=("IBPS official website", "https://www.ibps.in"),
     facts=[("Conducting body", "Institute of Banking Personnel Selection"), ("Result website", "ibps.in"),
@@ -255,8 +255,8 @@ add(slug="ibps-po-clerk-selection-process", title="IBPS PO and Clerk Selection P
           ("What is a sectional cut-off?", "A minimum score you must reach in each section in addition to the overall cut-off. Missing it in any one section can disqualify you."),
           ("Where can I see my IBPS scorecard?", "On the official ibps.in website, through the result link for your stage, after logging in with your registration or roll number and password or date of birth.")])
 
-add(slug="how-to-check-ca-exam-result", title="How to Check CA Foundation, Inter and Final Result on the ICAI Website",
-    desc="Step-by-step guide to check your CA Foundation, Intermediate or Final result on the ICAI website, passing marks, what to do if the site is down, and how to apply for verification.",
+add(slug="how-to-check-ca-exam-result", title="How to Check CA Foundation, Inter and Final Result",
+    desc="How to check your CA Foundation, Intermediate or Final result on the ICAI website, passing marks, and what to do if the site is down.",
     h1="How to check the CA Foundation, Inter and Final result", minutes=5,
     official=("ICAI official website", "https://www.icai.org"),
     facts=[("Conducting body", "Institute of Chartered Accountants of India (ICAI)"), ("Result website", "icai.nic.in / icai.org"),
@@ -288,8 +288,8 @@ add(slug="how-to-check-ca-exam-result", title="How to Check CA Foundation, Inter
           ("Can I get my answer script checked again?", "ICAI allows an application for verification of marks and for a copy of the answer script within a time limit and fee. Apply only on the official portal."),
           ("Is the result also sent by SMS?", "ICAI may send it to the registered mobile number or email, but always confirm on the official website.")])
 
-add(slug="ielts-score-guide", title="IELTS Score Guide: Band Scores, Results Timeline and Validity",
-    desc="Understand IELTS band scores, how the overall score is calculated and rounded, when results arrive, how long your Test Report Form is valid and how to send it to universities.",
+add(slug="ielts-score-guide", title="IELTS Score Guide: Band Scores, Results and Validity",
+    desc="IELTS band scores explained: how the overall score is rounded, when results arrive, how long the Test Report Form is valid and how to send it.",
     h1="IELTS score guide: band scores, results timeline and validity", minutes=5,
     official=("IELTS official website", "https://ielts.org"),
     facts=[("Scale", "Bands 0 to 9, in half-band steps"), ("Sections", "Listening, Reading, Writing, Speaking"),
@@ -329,7 +329,7 @@ add(slug="ielts-score-guide", title="IELTS Score Guide: Band Scores, Results Tim
           ("Can I get my IELTS result re-checked?", "Yes. You can apply for an Enquiry on Results within the time limit. The fee is refunded if the score changes.")])
 
 add(slug="gre-score-guide", title="GRE Score Guide: Score Range, Results Timeline and Validity",
-    desc="Understand GRE scoring: Verbal and Quant 130 to 170, Analytical Writing 0 to 6, when official scores arrive, five-year validity and how to send scores to universities.",
+    desc="GRE scoring explained: Verbal and Quant 130 to 170, Writing 0 to 6, when official scores arrive, five-year validity and sending scores.",
     h1="GRE score guide: scoring, results timeline and validity", minutes=5,
     official=("ETS GRE official page", "https://www.ets.org/gre"),
     facts=[("Verbal / Quant", "130 to 170 (1-point steps)"), ("Analytical Writing", "0 to 6 (half-point steps)"),
@@ -460,7 +460,7 @@ def build_guides():
         out[g["slug"] + ".html"] = shell(g["slug"] + ".html", g["title"], g["desc"], body, [art_ld, faq_ld, crumbs], "article")
 
     cards = "".join(
-        f'<a class="guide-card" href="{g["slug"]}.html"><h3>{esc(g["h1"])}</h3><p>{esc(g["desc"])}</p>'
+        f'<a class="guide-card" href="{g["slug"]}.html"><h2>{esc(g["h1"])}</h2><p>{esc(g["desc"])}</p>'
         f'<span>{g["minutes"]} min read &rarr;</span></a>' for g in GUIDES_DEFS)
     body = ('<main class="prose-wrap wide"><article class="prose"><p class="eyebrow dark">STUDENT GUIDES</p>'
             '<h1>Exam result and score guides</h1>'
@@ -494,10 +494,10 @@ CSS = """
 .guide-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px;margin:24px 0}
 .guide-card{display:flex;flex-direction:column;background:#fff;border:1px solid #dce6f2;border-radius:16px;padding:20px;text-decoration:none!important;color:inherit!important;transition:transform .15s,box-shadow .15s}
 .guide-card:hover{transform:translateY(-2px);box-shadow:0 10px 24px #153b6b18}
-.guide-card h3{margin:0 0 8px;color:#17345b;font-size:1.08rem;line-height:1.35}.guide-card p{margin:0 0 14px;font-size:.88rem;color:#5d6e86;line-height:1.55}
+.guide-card h3,.guide-card h2{margin:0 0 8px;color:#17345b;font-size:1.08rem;line-height:1.35}.guide-card p{margin:0 0 14px;font-size:.88rem;color:#5d6e86;line-height:1.55}
 .guide-card span{margin-top:auto;font-size:.82rem;font-weight:800;color:#174f9c}
 .info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:18px 0}
-.info-card{background:#f2f7ff;border:1px solid #d9e6f8;border-radius:14px;padding:16px 18px}.info-card h3{margin:0 0 6px}
+.info-card{background:#f2f7ff;border:1px solid #d9e6f8;border-radius:14px;padding:16px 18px}.info-card h3,.info-card h2{margin:0 0 6px;font-size:1.08rem}
 @media(max-width:580px){.prose{border-radius:14px;padding:20px 16px}.prose-wrap{padding:18px 10px 40px}}
 """
 
