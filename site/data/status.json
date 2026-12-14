@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-14T10:37:11.027942+00:00",
-  "scan_started_at": "2026-12-14T10:34:58.913395+00:00",
-  "sources_enabled": 36,
-  "sources_succeeded": 32,
-  "sources_failed": 4,
-  "new_candidates": 2,
-  "recovered_records": 91,
-  "telegram_posts_sent": 0,
-  "alerts_pending": 2,
+  "last_checked_at": "2026-12-14T10:54:04.902970+00:00",
+  "scan_started_at": "2026-12-14T10:47:32.081538+00:00",
+  "sources_enabled": 40,
+  "sources_succeeded": 15,
+  "sources_failed": 25,
+  "new_candidates": 0,
+  "recovered_records": 24,
+  "telegram_posts_sent": 2,
+  "alerts_pending": 0,
   "alerts_held_for_review": 631,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 79, ConnectionError: 21, HTTPError: 21, SSLError: 18, ReadTimeout: 4",
+  "failure_types": "ConnectTimeout: 81, HTTPError: 21, ConnectionError: 20, SSLError: 19, ReadTimeout: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -74,7 +74,11 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
+    },
+    {
+      "source_id": "bssc",
+      "error_type": "SSLError"
     },
     {
       "source_id": "cbse-previous-years-results",
@@ -89,7 +93,15 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "cgbse",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "cgbse-results",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "cgpsc",
       "error_type": "ConnectTimeout"
     },
     {
@@ -119,6 +131,10 @@
     {
       "source_id": "hppsc",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "ibps-calendar",
