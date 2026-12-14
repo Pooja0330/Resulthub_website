@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-14T16:03:45.574461+00:00",
-  "scan_started_at": "2026-12-14T15:44:38.128379+00:00",
-  "sources_enabled": 368,
-  "sources_succeeded": 215,
-  "sources_failed": 153,
-  "new_candidates": 7,
-  "recovered_records": 508,
-  "telegram_posts_sent": 6,
-  "alerts_pending": 1,
+  "last_checked_at": "2026-12-14T16:08:06.600011+00:00",
+  "scan_started_at": "2026-12-14T16:01:36.561384+00:00",
+  "sources_enabled": 40,
+  "sources_succeeded": 15,
+  "sources_failed": 25,
+  "new_candidates": 0,
+  "recovered_records": 24,
+  "telegram_posts_sent": 0,
+  "alerts_pending": 0,
   "alerts_held_for_review": 631,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, ConnectionError: 28, SSLError: 26, HTTPError: 22, ValueError: 4",
+  "failure_types": "ConnectTimeout: 98, ConnectionError: 27, SSLError: 26, HTTPError: 25, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -511,10 +511,6 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rajasthan-university",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "resultbharat-syllabus",
