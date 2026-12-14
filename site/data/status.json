@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-14T11:16:38.461319+00:00",
-  "scan_started_at": "2026-12-14T11:10:08.259551+00:00",
+  "last_checked_at": "2026-12-14T11:24:26.773308+00:00",
+  "scan_started_at": "2026-12-14T11:17:54.764953+00:00",
   "sources_enabled": 40,
   "sources_succeeded": 15,
   "sources_failed": 25,
   "new_candidates": 0,
   "recovered_records": 24,
-  "telegram_posts_sent": 0,
+  "telegram_posts_sent": 1,
   "alerts_pending": 0,
   "alerts_held_for_review": 631,
   "held_alert_reasons": {
@@ -14,11 +14,11 @@
     "Generic navigation or irrelevant title; held for review.": 112,
     "Existing backlog held for review after stricter filtering.": 241,
     "Generic, irrelevant, or unclassifiable title; held for review.": 31,
-    "Generic, irrelevant, speculative, or unclassifiable title.": 150,
+    "Generic, irrelevant, speculative, or unclassifiable title.": 149,
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, ConnectionError: 27, SSLError: 26, HTTPError: 25, ValueError: 4",
+  "failure_types": "ConnectTimeout: 98, ConnectionError: 27, SSLError: 26, HTTPError: 25, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -254,7 +254,7 @@
     },
     {
       "source_id": "ibps",
-      "error_type": "ConnectTimeout"
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "ibps-calendar",
