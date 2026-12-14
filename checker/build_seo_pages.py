@@ -19,19 +19,19 @@ YEAR = datetime.now(timezone.utc).year
 HUBS = [
     # slug, categories, H1, title tag, meta description, blurb
     ("latest-results.html", {"result", "merit_list", "cutoff"}, "Latest Exam Results",
-     f"Latest Exam Results {YEAR} & Merit Lists | GoResultHub",
+     f"Latest Exam Results {YEAR}, Merit Lists & Cut Offs | GoResultHub",
      f"Latest exam results {YEAR} for UPSC, SSC, railway, banking, state PSC and board exams, with merit lists, cut offs and official result links.",
      "Newest results, merit lists and cutoffs detected on official examination websites."),
     ("admit-cards.html", {"admit_card"}, "Latest Admit Cards & Hall Tickets",
-     f"Admit Card {YEAR}: Latest Hall Tickets | GoResultHub",
+     f"Admit Card {YEAR}: Latest Hall Tickets & Call Letters | GoResultHub",
      f"Latest admit cards {YEAR} for government and entrance exams: hall tickets, call letters and city slips, with official download links.",
      "Admit cards, hall tickets and call letters as soon as they appear on official sites."),
     ("answer-keys.html", {"answer_key"}, "Latest Answer Keys & Response Sheets",
-     f"Answer Key {YEAR}: Provisional & Final Keys | GoResultHub",
+     f"Answer Key {YEAR}: Latest Provisional & Final Keys | GoResultHub",
      f"Latest answer keys {YEAR} and response sheets from SSC, UPSC, NTA, railways and state boards, with objection dates and official links.",
      "Provisional and final answer keys with links to the issuing authority."),
     ("latest-jobs.html", {"notification", "exam_schedule"}, "Latest Government Job Notifications & Exam Schedules",
-     f"Latest Govt Jobs {YEAR} & Exam Dates | GoResultHub",
+     f"Latest Govt Jobs {YEAR}: Notifications & Exam Dates | GoResultHub",
      f"Latest government job notifications {YEAR} from central and state recruitment boards: vacancies, last dates and exam schedules, with official links.",
      "Recruitment notifications and exam schedules published by official authorities."),
 ]

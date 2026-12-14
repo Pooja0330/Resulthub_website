@@ -410,14 +410,6 @@ def matching(items, match, exclude, source=""):
     return out
 
 
-def fit_title(candidates, limit=60):
-    """Return the first title (plain text) that fits Google's ~60-character display, HTML-escaped."""
-    for c in candidates:
-        if len(c) <= limit:
-            return html.escape(c, quote=False)
-    return html.escape(candidates[-1], quote=False)
-
-
 def seo_name(name):
     """Short exam name for the title tag: drop long bracketed notes such as
     "(Delhi Police SI and CAPF SI)" but keep short codes such as "(BSEB)"."""
@@ -469,22 +461,18 @@ def render_exam(e, items, related):
     year = TODAY.year
     short_name = seo_name(name)
     if group == "International tests":
-        n = html.unescape(short_name)
-        title = fit_title([f"{n} {year}: Scores, Test Dates & Official Updates | GoResultHub",
-                           f"{n} {year}: Scores, Test Dates & Official Updates",
-                           f"{n} {year}: Scores & Test Dates", f"{n} {year} Scores"])
+        title = f"{short_name} {year}: Scores, Test Dates &amp; Official Updates | GoResultHub"
         desc = (f"{html.unescape(short_name)} {year} scores, test dates and official notices from {html.unescape(body)}, "
                 "with the official website and how to get your score report.")
         hero = f"{esc(name)} {year}.<br><span>Scores, dates &amp; notices.</span>"
     else:
-        n = html.unescape(short_name)
-        title = fit_title([f"{n} Result {year}, Admit Card & Notification | GoResultHub",
-                           f"{n} Result {year}, Admit Card & Notification",
-                           f"{n} Result {year} & Admit Card", f"{n} Result {year}"])
+        title = f"{short_name} Result {year}, Admit Card &amp; Notification | GoResultHub"
         desc = (f"{html.unescape(short_name)} result {year}, admit card, answer key and notification links from "
                 f"{html.unescape(body)}, with the official website and how to check.")
         hero = f"{esc(name)} Result {year}.<br><span>Admit cards &amp; notices.</span>"
     desc = meta_trim(desc)
+    if len(html.unescape(title)) > 65:
+        title = title.replace(" | GoResultHub", "")
     canon = f"{BASE}/{page_name(slug)}"
     faq = [
         (f"What is the official website for {html.unescape(name)}?", f"The official website is {site}. Always confirm results, admit cards and notices there."),
@@ -559,7 +547,7 @@ def render_hub():
     url = f"{BASE}/all-exams.html"
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>All Exam Results {TODAY.year} &amp; Admit Cards | GoResultHub</title>
+<title>All Exam Results {TODAY.year}, Admit Cards &amp; Notifications | GoResultHub</title>
 <meta name="description" content="Results, admit cards and notices for every major exam: central and state govt jobs, banking, railways, defence, entrance exams, school boards and more.">
 <meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="{url}">
 <meta name="theme-color" content="#123c75">

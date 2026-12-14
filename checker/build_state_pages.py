@@ -94,14 +94,6 @@ def esc(v):
     return html.escape(str(v or ""), quote=True)
 
 
-def fit_title(candidates, limit=60):
-    """Return the first title (plain text) that fits Google's ~60-character display, HTML-escaped."""
-    for c in candidates:
-        if len(c) <= limit:
-            return html.escape(c, quote=False)
-    return html.escape(candidates[-1], quote=False)
-
-
 def slug(name):
     return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 
@@ -206,10 +198,9 @@ def render_state(state, portals, items, all_states):
                   f"Our monitoring system checks official {esc(state)} sources regularly and lists new notices here as soon as they appear."
     others = "".join(f'<li><a href="{page_name(s)}">{esc(s)}</a></li>' for s in all_states if s != state)
     national = "".join(f'<li><a href="{u}">{esc(t)}</a></li>' for u, t in NATIONAL_PAGES)
-    y = TODAY.year
-    title = fit_title([f"{state} Exam Results {y}, Admit Card & Govt Jobs | GoResultHub",
-                       f"{state} Exam Results {y}, Admit Card & Govt Jobs",
-                       f"{state} Exam Results {y} & Govt Jobs", f"{state} Exam Results {y}"])
+    title = f"{state} Exam Results {TODAY.year}, Admit Card &amp; Govt Jobs | GoResultHub"
+    if len(html.unescape(title)) > 65:
+        title = title.replace(" | GoResultHub", "")
     title_plain = html.unescape(title)
     desc = (f"Latest {state} exam results {TODAY.year}, admit cards, answer keys and govt job notices from the state PSC, "
             f"police, school board and universities, with official links.")
@@ -296,7 +287,7 @@ def render_hub(states, items):
     url = f"{BASE}/states-exam-results.html"
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>State-wise Exam Results {TODAY.year}: All States | GoResultHub</title>
+<title>State-wise Exam Results {TODAY.year}: All 36 States &amp; UTs | GoResultHub</title>
 <meta name="description" content="Exam results, admit cards and government job notifications for all 28 states and 8 union territories of India, with links to official state websites.">
 <meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="{url}">
 <meta name="theme-color" content="#123c75">
