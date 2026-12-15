@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-15T15:33:01.586589+00:00",
-  "scan_started_at": "2026-12-15T15:25:46.885382+00:00",
+  "last_checked_at": "2026-12-15T15:40:43.183239+00:00",
+  "scan_started_at": "2026-12-15T15:34:10.031743+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 38,
-  "sources_failed": 32,
+  "sources_succeeded": 37,
+  "sources_failed": 33,
   "new_candidates": 0,
-  "recovered_records": 94,
+  "recovered_records": 65,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 631,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 62, SSLError: 40, ConnectionError: 19, HTTPError: 17, TimeoutError: 10",
+  "failure_types": "ConnectTimeout: 67, SSLError: 40, ConnectionError: 20, HTTPError: 18, TimeoutError: 9",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -357,10 +357,6 @@
       "error_type": "TimeoutError"
     },
     {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -431,6 +427,10 @@
     {
       "source_id": "rites-careers",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "rpsc",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "rrb-ahmedabad",
@@ -533,12 +533,36 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "rrc-ner",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rrc-nfr",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "rrc-northern",
       "error_type": "HTTPError"
     },
     {
+      "source_id": "rrc-secr",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rrc-south-central",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rrc-wcr",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "rrcb-central",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "secl-careers",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "sikkim-board",
