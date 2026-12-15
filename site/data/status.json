@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-15T14:40:31.917339+00:00",
-  "scan_started_at": "2026-12-15T14:33:08.560700+00:00",
+  "last_checked_at": "2026-12-15T14:48:24.653884+00:00",
+  "scan_started_at": "2026-12-15T14:41:54.204389+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 38,
-  "sources_failed": 32,
+  "sources_succeeded": 36,
+  "sources_failed": 34,
   "new_candidates": 0,
-  "recovered_records": 96,
+  "recovered_records": 76,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 628,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 53, SSLError: 40, ConnectionError: 17, HTTPError: 17, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 60, SSLError: 40, HTTPError: 18, ConnectionError: 16, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -127,10 +127,6 @@
     {
       "source_id": "cisce-results",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "coast-guard-home",
@@ -325,10 +321,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -497,12 +489,24 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "secl-careers",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "sikkim-board",
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "sikkim-psc",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "tamilnadu-board-official",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "telangana-results",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "territorial-army",
@@ -513,12 +517,32 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "tnmrbrecruit",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "tnresults",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "tntrb",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "tnusrb",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "tripura-board",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "tripura-psc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ts-eapcet",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "tspsc",
