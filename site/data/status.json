@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-15T15:12:29.815787+00:00",
-  "scan_started_at": "2026-12-15T15:05:47.092875+00:00",
+  "last_checked_at": "2026-12-15T15:24:29.535794+00:00",
+  "scan_started_at": "2026-12-15T15:14:06.945590+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 38,
-  "sources_failed": 32,
+  "sources_succeeded": 32,
+  "sources_failed": 38,
   "new_candidates": 0,
-  "recovered_records": 62,
-  "telegram_posts_sent": 6,
+  "recovered_records": 60,
+  "telegram_posts_sent": 4,
   "alerts_pending": 0,
   "alerts_held_for_review": 631,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 57, SSLError: 40, ConnectionError: 17, HTTPError: 17, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 61, SSLError: 39, HTTPError: 17, ConnectionError: 16, TimeoutError: 8",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -161,6 +161,14 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "hpsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "hpssc",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "ibps",
       "error_type": "TimeoutError"
     },
@@ -169,8 +177,36 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "ibps-careers",
+      "error_type": "TimeoutError"
+    },
+    {
+      "source_id": "ibps-csa-xvi",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ibps-po-mt",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ibps-recent-updates",
+      "error_type": "TimeoutError"
+    },
+    {
+      "source_id": "ibps-recruitment",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "ibps-rrb",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-rrb-xv",
+      "error_type": "TimeoutError"
+    },
+    {
+      "source_id": "ibps-spl-xvi",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "indian-airforce-afcat",
@@ -181,6 +217,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "indian-army",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "indian-army-jobs",
       "error_type": "ConnectTimeout"
     },
@@ -189,11 +229,23 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "indian-navy",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "indian-navy-careers",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "indian-navy-jobs",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "irdai-careers",
+      "error_type": "ReadTimeout"
+    },
+    {
+      "source_id": "itbp-recruitment",
       "error_type": "ConnectTimeout"
     },
     {
@@ -297,20 +349,12 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "nios",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
     },
     {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
-    },
-    {
-      "source_id": "nvs",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "nvs-recruitment",
@@ -321,15 +365,7 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "odisha-results",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "osmania-university",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "osssc",
       "error_type": "SSLError"
     },
     {
@@ -351,10 +387,6 @@
     {
       "source_id": "punjab-sssb",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "rajasthan-police",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rajasthan-rssb",
