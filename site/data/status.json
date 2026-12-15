@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-15T14:48:24.653884+00:00",
-  "scan_started_at": "2026-12-15T14:41:54.204389+00:00",
+  "last_checked_at": "2026-12-15T14:56:22.556517+00:00",
+  "scan_started_at": "2026-12-15T14:49:42.312112+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 36,
   "sources_failed": 34,
   "new_candidates": 0,
-  "recovered_records": 76,
+  "recovered_records": 65,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 628,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 60, SSLError: 40, HTTPError: 18, ConnectionError: 16, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 65, SSLError: 40, HTTPError: 18, ConnectionError: 17, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -321,6 +321,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -361,6 +365,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "rajasthan-police",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "rajasthan-rssb",
       "error_type": "SSLError"
     },
@@ -379,6 +387,10 @@
     {
       "source_id": "rites-careers",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "rpsc",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "rrb-ahmedabad",
@@ -481,8 +493,24 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "rrc-ner",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rrc-nfr",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "rrc-northern",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "rrc-secr",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rrc-south-central",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrcb-central",
