@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-15T16:58:28.887341+00:00",
-  "scan_started_at": "2026-12-15T16:51:59.056349+00:00",
+  "last_checked_at": "2026-12-15T17:06:05.688869+00:00",
+  "scan_started_at": "2026-12-15T16:59:34.760297+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 35,
-  "sources_failed": 35,
+  "sources_succeeded": 40,
+  "sources_failed": 30,
   "new_candidates": 0,
-  "recovered_records": 58,
+  "recovered_records": 100,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 631,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 82, SSLError: 37, ConnectionError: 26, HTTPError: 24, TimeoutError: 9",
+  "failure_types": "ConnectTimeout: 81, SSLError: 38, ConnectionError: 26, HTTPError: 24, TimeoutError: 8",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -445,16 +445,12 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "nta-data-public-notices",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
     {
       "source_id": "nvs",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "nvs-recruitment",
@@ -470,6 +466,10 @@
     },
     {
       "source_id": "osmania-university",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "osssc",
       "error_type": "SSLError"
     },
     {
@@ -643,10 +643,6 @@
     {
       "source_id": "rrcb-central",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "sbi-careers",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "sebi-careers",
