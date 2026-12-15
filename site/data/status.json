@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-15T16:50:56.666120+00:00",
-  "scan_started_at": "2026-12-15T16:40:50.794468+00:00",
+  "last_checked_at": "2026-12-15T16:58:28.887341+00:00",
+  "scan_started_at": "2026-12-15T16:51:59.056349+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 39,
-  "sources_failed": 31,
+  "sources_succeeded": 35,
+  "sources_failed": 35,
   "new_candidates": 0,
-  "recovered_records": 95,
+  "recovered_records": 58,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 631,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 80, SSLError: 37, ConnectionError: 25, HTTPError: 24, TimeoutError: 11",
+  "failure_types": "ConnectTimeout: 82, SSLError: 37, ConnectionError: 26, HTTPError: 24, TimeoutError: 9",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -441,19 +441,11 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "nta",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
     },
     {
       "source_id": "nta-data-public-notices",
-      "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
       "error_type": "TimeoutError"
     },
     {
@@ -653,6 +645,14 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "sbi-careers",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "sebi-careers",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "secl-careers",
       "error_type": "HTTPError"
     },
@@ -702,6 +702,10 @@
     },
     {
       "source_id": "tripura-psc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "tripura-university",
       "error_type": "ConnectTimeout"
     },
     {
