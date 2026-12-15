@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-15T15:24:29.535794+00:00",
-  "scan_started_at": "2026-12-15T15:14:06.945590+00:00",
+  "last_checked_at": "2026-12-15T15:33:01.586589+00:00",
+  "scan_started_at": "2026-12-15T15:25:46.885382+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 32,
-  "sources_failed": 38,
+  "sources_succeeded": 38,
+  "sources_failed": 32,
   "new_candidates": 0,
-  "recovered_records": 60,
-  "telegram_posts_sent": 4,
+  "recovered_records": 94,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 631,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 61, SSLError: 39, HTTPError: 17, ConnectionError: 16, TimeoutError: 8",
+  "failure_types": "ConnectTimeout: 62, SSLError: 40, ConnectionError: 19, HTTPError: 17, TimeoutError: 10",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -353,8 +353,20 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "nta-data-public-notices",
+      "error_type": "TimeoutError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
+    },
+    {
+      "source_id": "nvs",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "nvs-recruitment",
@@ -365,7 +377,15 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "odisha-results",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "osmania-university",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "osssc",
       "error_type": "SSLError"
     },
     {
@@ -389,8 +409,16 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "rajasthan-police",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "rajasthan-rssb",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "rajasthan-university",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ranchi-university",
