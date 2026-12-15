@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-15T17:44:49.264594+00:00",
-  "scan_started_at": "2026-12-15T17:38:18.695391+00:00",
+  "last_checked_at": "2026-12-15T17:53:01.584754+00:00",
+  "scan_started_at": "2026-12-15T17:46:29.535368+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 40,
-  "sources_failed": 30,
+  "sources_succeeded": 41,
+  "sources_failed": 29,
   "new_candidates": 0,
-  "recovered_records": 90,
+  "recovered_records": 92,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 631,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 81, SSLError: 40, ConnectionError: 26, HTTPError: 24, TimeoutError: 8",
+  "failure_types": "ConnectTimeout: 81, SSLError: 40, ConnectionError: 26, HTTPError: 24, TimeoutError: 9",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -453,6 +453,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -471,6 +475,10 @@
     {
       "source_id": "odisha-results",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "ongc-recruitment",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "osmania-university",
@@ -507,6 +515,10 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "rajasthan-university",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "ranchi-university",
