@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-15T17:13:42.904677+00:00",
-  "scan_started_at": "2026-12-15T17:07:11.056855+00:00",
+  "last_checked_at": "2026-12-15T17:21:29.602407+00:00",
+  "scan_started_at": "2026-12-15T17:14:59.414851+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 38,
-  "sources_failed": 32,
+  "sources_succeeded": 37,
+  "sources_failed": 33,
   "new_candidates": 0,
-  "recovered_records": 67,
+  "recovered_records": 112,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 631,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 81, SSLError: 38, ConnectionError: 27, HTTPError: 24, TimeoutError: 8",
+  "failure_types": "ConnectTimeout: 81, SSLError: 40, ConnectionError: 27, HTTPError: 24, TimeoutError: 8",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -171,6 +171,14 @@
     {
       "source_id": "coal-india-careers",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "coast-guard-home",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "coast-guard-recruitment",
+      "error_type": "SSLError"
     },
     {
       "source_id": "drdo-careers",
