@@ -1,24 +1,24 @@
 {
-  "last_checked_at": "2026-12-15T12:06:22.491921+00:00",
-  "scan_started_at": "2026-12-15T11:59:47.701109+00:00",
+  "last_checked_at": "2026-12-15T12:15:25.054174+00:00",
+  "scan_started_at": "2026-12-15T12:07:40.205199+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
-  "new_candidates": 3,
-  "recovered_records": 94,
-  "telegram_posts_sent": 2,
-  "alerts_pending": 1,
-  "alerts_held_for_review": 630,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
+  "new_candidates": 0,
+  "recovered_records": 89,
+  "telegram_posts_sent": 1,
+  "alerts_pending": 0,
+  "alerts_held_for_review": 629,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
     "Generic navigation or irrelevant title; held for review.": 112,
     "Existing backlog held for review after stricter filtering.": 241,
     "Generic, irrelevant, or unclassifiable title; held for review.": 31,
-    "Generic, irrelevant, speculative, or unclassifiable title.": 148,
+    "Generic, irrelevant, speculative, or unclassifiable title.": 147,
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, ConnectionError: 27, SSLError: 26, HTTPError: 22, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 99, ConnectionError: 27, SSLError: 26, HTTPError: 22, TimeoutError: 6",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -373,6 +373,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "kerala-university",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "kurukshetra-university",
       "error_type": "HTTPError"
     },
@@ -454,6 +458,10 @@
     },
     {
       "source_id": "nta-data-public-notices",
+      "error_type": "TimeoutError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
       "error_type": "TimeoutError"
     },
     {
