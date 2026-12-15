@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-15T15:56:23.398479+00:00",
-  "scan_started_at": "2026-12-15T15:49:53.002751+00:00",
+  "last_checked_at": "2026-12-15T16:04:14.801326+00:00",
+  "scan_started_at": "2026-12-15T15:57:32.842527+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 39,
-  "sources_failed": 31,
+  "sources_succeeded": 41,
+  "sources_failed": 29,
   "new_candidates": 0,
-  "recovered_records": 95,
-  "telegram_posts_sent": 0,
+  "recovered_records": 71,
+  "telegram_posts_sent": 7,
   "alerts_pending": 0,
   "alerts_held_for_review": 631,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 78, SSLError: 40, ConnectionError: 23, HTTPError: 19, TimeoutError: 9",
+  "failure_types": "ConnectTimeout: 75, SSLError: 38, ConnectionError: 23, HTTPError: 22, TimeoutError: 6",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -173,14 +173,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "coast-guard-home",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "coast-guard-recruitment",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "drdo-careers",
       "error_type": "ConnectionError"
     },
@@ -221,40 +213,12 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "hpsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "hpssc",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "ibps",
       "error_type": "TimeoutError"
     },
     {
       "source_id": "ibps-calendar",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-careers",
-      "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "ibps-csa-xvi",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "ibps-po-mt",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "ibps-recent-updates",
-      "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "ibps-recruitment",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "ibps-rrb",
@@ -361,6 +325,10 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "maha-rojgar",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "mahresult",
       "error_type": "ConnectionError"
     },
@@ -371,6 +339,10 @@
     {
       "source_id": "merchant-navy-imu",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "mizoram-psc",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "mizoram-university",
@@ -386,6 +358,10 @@
     },
     {
       "source_id": "mppsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "mumbai-university",
       "error_type": "ConnectTimeout"
     },
     {
@@ -406,6 +382,10 @@
     },
     {
       "source_id": "neet-pg-nbems",
+      "error_type": "HTTPError"
+    },
+    {
+      "source_id": "nhb",
       "error_type": "HTTPError"
     },
     {
