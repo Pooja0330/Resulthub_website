@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-15T17:53:01.584754+00:00",
-  "scan_started_at": "2026-12-15T17:46:29.535368+00:00",
+  "last_checked_at": "2026-12-15T18:04:24.484898+00:00",
+  "scan_started_at": "2026-12-15T17:54:08.784532+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 41,
-  "sources_failed": 29,
+  "sources_succeeded": 33,
+  "sources_failed": 37,
   "new_candidates": 0,
-  "recovered_records": 92,
+  "recovered_records": 65,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 631,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 81, SSLError: 40, ConnectionError: 26, HTTPError: 24, TimeoutError: 9",
+  "failure_types": "ConnectTimeout: 82, SSLError: 40, ConnectionError: 25, HTTPError: 24, TimeoutError: 8",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -250,7 +250,7 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ibps",
@@ -323,10 +323,6 @@
     {
       "source_id": "indian-navy-jobs",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "irdai-careers",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "itbp-recruitment",
@@ -451,10 +447,6 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
