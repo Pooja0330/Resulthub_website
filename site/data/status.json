@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-15T15:40:43.183239+00:00",
-  "scan_started_at": "2026-12-15T15:34:10.031743+00:00",
+  "last_checked_at": "2026-12-15T15:48:23.188325+00:00",
+  "scan_started_at": "2026-12-15T15:41:52.189561+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 37,
-  "sources_failed": 33,
+  "sources_succeeded": 35,
+  "sources_failed": 35,
   "new_candidates": 0,
-  "recovered_records": 65,
+  "recovered_records": 41,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 631,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 67, SSLError: 40, ConnectionError: 20, HTTPError: 18, TimeoutError: 9",
+  "failure_types": "ConnectTimeout: 75, SSLError: 40, ConnectionError: 21, HTTPError: 19, TimeoutError: 9",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -41,6 +41,22 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "andhra-board",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "andhra-university",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ap-cets",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "ap-police",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "ap-psc",
       "error_type": "ConnectTimeout"
     },
@@ -49,7 +65,23 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "appsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "apsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "arunachal-psc",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "asrb",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "assam-direct",
       "error_type": "ConnectTimeout"
     },
     {
@@ -87,6 +119,10 @@
     {
       "source_id": "bseb",
       "error_type": "ReadTimeout"
+    },
+    {
+      "source_id": "bsf-recruitment",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "bssc",
@@ -626,6 +662,10 @@
     },
     {
       "source_id": "upsssc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "uttarakhand-psc",
       "error_type": "ConnectTimeout"
     },
     {
