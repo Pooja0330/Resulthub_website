@@ -1,6 +1,6 @@
 {
-  "last_checked_at": "2026-12-15T04:24:46.230411+00:00",
-  "scan_started_at": "2026-12-15T04:18:16.285552+00:00",
+  "last_checked_at": "2026-12-15T04:32:29.357875+00:00",
+  "scan_started_at": "2026-12-15T04:26:01.414704+00:00",
   "sources_enabled": 40,
   "sources_succeeded": 15,
   "sources_failed": 25,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 97, ConnectionError: 28, SSLError: 26, HTTPError: 22, ReadTimeout: 4",
+  "failure_types": "ConnectTimeout: 98, ConnectionError: 28, SSLError: 26, HTTPError: 22, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -542,7 +542,7 @@
     },
     {
       "source_id": "rrb-bangalore",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-bbs",
