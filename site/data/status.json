@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-15T18:34:52.514991+00:00",
-  "scan_started_at": "2026-12-15T18:28:21.966182+00:00",
+  "last_checked_at": "2026-12-15T18:42:41.140856+00:00",
+  "scan_started_at": "2026-12-15T18:36:09.555482+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 40,
-  "sources_failed": 30,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 99,
+  "recovered_records": 101,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 631,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 83, SSLError: 40, ConnectionError: 27, HTTPError: 24, TimeoutError: 8",
+  "failure_types": "ConnectTimeout: 84, SSLError: 40, ConnectionError: 27, HTTPError: 24, TimeoutError: 8",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -477,10 +477,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "ongc-recruitment",
-      "error_type": "ReadTimeout"
-    },
-    {
       "source_id": "osmania-university",
       "error_type": "SSLError"
     },
@@ -518,7 +514,7 @@
     },
     {
       "source_id": "rajasthan-university",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ranchi-university",
