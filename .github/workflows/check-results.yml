@@ -163,6 +163,9 @@ jobs:
           # Fast scheduled runs cover high-priority official portals every 10 minutes.
           # The half-hourly sweep scans the full enabled registry.
           SOURCE_IDS: ${{ env.PRIORITY_LANE == 'true' && 'upsc,upsc-results,ssc,ibps,sbi-careers,rbi-opportunities,nta,nta-notice-board-archive,nta-exam-results,jeemain,neet,cuet,ugcnet,rrb-bbs,rrb-sec,rrb-ahmedabad,rrb-ajmer,rrb-allahabad,rrb-bangalore,rrb-bhopal,rrb-bilaspur,rrb-chennai,rrb-gorakhpur,rrb-guwahati,rrb-kolkata,rrb-mumbai,rrb-patna,rrb-ranchi,vyapam-cg,cgpsc,cgbse,mpbse,mppsc,mpesb,bseb,bssc,btsc,upsssc,uppsc,bihar-police' || '' }}
+          # Each fast scan also checks 30 other sources in turn, so every
+          # reachable source is checked about once an hour. "0" switches it off.
+          ROTATE_EXTRA_SOURCES: "30"
           SOURCE_TIMEOUT_SECONDS: "12"
           SOURCE_RETRIES: "2"
           # Stop waiting for slow sources after this many seconds so the scan always

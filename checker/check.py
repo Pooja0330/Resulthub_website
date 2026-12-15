@@ -1695,6 +1695,7 @@ def main():
     # PIB has its own independent publisher and must never enter the exam-alert queue.
     # Its all-releases feed contains general government press releases, not just exams.
     sources = coalesce_sources_by_url([s for s in registry["sources"] if is_exam_alert_source(s)])
+    all_alert_sources = list(sources)
     # Scheduled fast lane: check a curated set of high-priority official portals
     # every five minutes. The full registry is still scanned by the slower
     # scheduled run, manual dispatch, and code-push runs.
@@ -1709,6 +1710,29 @@ def main():
         if not sources:
             raise SystemExit("SOURCE_IDS did not match any active exam sources; refusing an empty scan.")
         print(f"Priority scan selected {len(sources)} official sources from SOURCE_IDS.")
+        # Rotation: GitHub often skips the scheduled full sweep, which left the
+        # other sources unchecked for 5-10 hours. Each fast scan also checks the
+        # next ROTATE_EXTRA_SOURCES of them in turn, so every reachable source is
+        # checked about once an hour. Sources failing repeatedly are left to the
+        # full sweep. Set ROTATE_EXTRA_SOURCES to 0 to switch this off.
+        rotate_count = max(0, min(int(os.getenv("ROTATE_EXTRA_SOURCES", "0") or 0), 100))
+        if rotate_count:
+            def _rotation_ok(source):
+                record = health.get(str(source.get("id", source.get("name", ""))), {})
+                return not (record.get("status") == "failed"
+                            and int(record.get("fail_streak", 0) or 0) >= PARK_AFTER_FAILURES)
+            others = sorted(
+                (s for s in all_alert_sources
+                 if str(s.get("id", "")).strip() not in requested_ids and _rotation_ok(s)),
+                key=lambda s: str(s.get("id", "")),
+            )
+            if others:
+                take = min(rotate_count, len(others))
+                start = (int(time.time() // 300) * take) % len(others)
+                extra = (others + others)[start:start + take]
+                sources = sources + extra
+                print(f"Rotation added {len(extra)} of {len(others)} other sources "
+                      f"(starting at {extra[0].get('id')}).")
     candidates = []
     reported_candidates = []
     historical_candidates = []
