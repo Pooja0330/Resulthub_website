@@ -153,6 +153,14 @@ jobs:
         if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
         run: python -m unittest discover -s checker -p "test_*.py" -v
 
+      # Remember what main looked like before this scan, so the save step can
+      # keep notices the phone or laptop scanner pushes while this scan runs.
+      - name: Remember the feed this scan starts from
+        run: |
+          mkdir -p "$RUNNER_TEMP/scan-out"
+          cp site/data/results.json "$RUNNER_TEMP/scan-out/base-results.json"
+          cp checker/state.json "$RUNNER_TEMP/scan-out/base-state.json"
+
       - name: Run exam checker
         id: exam_checker
         continue-on-error: true
@@ -269,43 +277,41 @@ jobs:
 
           git commit -m "Update exam notification data"
 
-          # Retry if a manual repository change races this commit.
+          # If the phone or laptop scanner pushed to main during this scan,
+          # merge this scan into the newer main instead of replacing their
+          # notices (checker/merge_newer_main.py), then rebuild the pages.
+          OUT="$RUNNER_TEMP/scan-out"
+          cp checker/state.json "$OUT/state.json"
+          cp site/data/results.json "$OUT/results.json"
+          cp site/data/status.json "$OUT/status.json"
+          cp checker/approved.json "$OUT/approved.json"
           for attempt in 1 2 3 4 5; do
             git fetch origin main
-            git rebase --abort >/dev/null 2>&1 || true
-            if ! git rebase -X theirs origin/main; then
-              echo "Rebase conflict on attempt $attempt; preserving latest generated notice pages from main."
-              # The SEO builder can remove an old update page while another scan
-              # refreshes that same page. During rebase, keep the upstream copy
-              # for these modify/delete conflicts; the next scan rebuilds pages
-              # from the merged current feed.
-              if [ -d "$(git rev-parse --git-path rebase-merge)" ] || [ -d "$(git rev-parse --git-path rebase-apply)" ]; then
-                git checkout --ours -- site/updates/ 2>/dev/null || true
-                git add -A site/updates/
-                GIT_EDITOR=true git rebase --continue || true
-              fi
-              if [ -n "$(git diff --name-only --diff-filter=U)" ]; then
-                echo "Unresolved non-SEO conflicts remain; retrying from latest main."
-                git rebase --abort >/dev/null 2>&1 || true
-                sleep 2
+            if ! git merge-base --is-ancestor origin/main HEAD; then
+              echo "main moved during this scan; merging into the newer main (attempt $attempt)"
+              git reset -q --hard origin/main
+              if ! python checker/merge_newer_main.py "$OUT"; then
+                echo "Merge failed; trying again"
+                sleep 3
                 continue
               fi
-              if [ -n "$(git status --porcelain)" ] && [ -d "$(git rev-parse --git-path rebase-merge)" ]; then
-                GIT_EDITOR=true git rebase --continue || true
+              python checker/build_seo_pages.py
+              python checker/write_version.py
+              git add checker/state.json checker/approved.json site/data/results.json site/results.json
+              git add site/data/status.json site/data/version.json site/updates/ site/sitemap.xml
+              git add site/index.html site/latest-results.html site/admit-cards.html site/answer-keys.html site/latest-jobs.html
+              if git diff --cached --quiet; then
+                echo "Nothing new after merging with main"
+                echo "changed=false" >> "$GITHUB_OUTPUT"
+                exit 0
               fi
-              if [ -d "$(git rev-parse --git-path rebase-merge)" ] || [ -d "$(git rev-parse --git-path rebase-apply)" ]; then
-                echo "Rebase still in progress; retrying from latest main."
-                git rebase --abort >/dev/null 2>&1 || true
-                sleep 2
-                continue
-              fi
+              git commit -q -m "Update exam notification data"
             fi
             if git push origin HEAD:main; then
               echo "changed=true" >> "$GITHUB_OUTPUT"
               exit 0
             fi
             echo "Concurrent repository update; retrying push ($attempt/5)"
-            git rebase --abort >/dev/null 2>&1 || true
             sleep 3
           done
           echo "Could not push exam data after five attempts"
