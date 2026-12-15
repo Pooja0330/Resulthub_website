@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-15T09:14:29.817040+00:00",
-  "scan_started_at": "2026-12-15T09:07:59.806258+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 38,
-  "sources_failed": 32,
-  "new_candidates": 0,
-  "recovered_records": 124,
-  "telegram_posts_sent": 0,
+  "last_checked_at": "2026-12-15T09:14:39.025075+00:00",
+  "scan_started_at": "2026-12-15T08:57:56.262998+00:00",
+  "sources_enabled": 368,
+  "sources_succeeded": 215,
+  "sources_failed": 153,
+  "new_candidates": 6,
+  "recovered_records": 500,
+  "telegram_posts_sent": 4,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, SSLError: 26, ConnectionError: 25, HTTPError: 24, ValueError: 4",
+  "failure_types": "ConnectTimeout: 100, ConnectionError: 28, SSLError: 25, HTTPError: 22, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -85,8 +85,16 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "atma",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "bel-careers",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "bharatresultfind-discovery",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bihar-daroga",
@@ -205,6 +213,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "gate",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "goa-psc",
       "error_type": "HTTPError"
     },
@@ -315,6 +327,10 @@
     {
       "source_id": "indian-navy-jobs",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "irdai-careers",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "itbp-recruitment",
@@ -454,7 +470,7 @@
     },
     {
       "source_id": "nvs",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "nvs-recruitment",
@@ -470,10 +486,6 @@
     },
     {
       "source_id": "osmania-university",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "osssc",
       "error_type": "SSLError"
     },
     {
@@ -501,8 +513,8 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "rajasthan-university",
-      "error_type": "ReadTimeout"
+      "source_id": "rajeduboard",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "resultbharat-syllabus",
@@ -614,7 +626,7 @@
     },
     {
       "source_id": "rrc-ncr",
-      "error_type": "HTTPError"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "rrc-ner",
@@ -662,15 +674,11 @@
     },
     {
       "source_id": "telangana-results",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "territorial-army",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "tnea",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "tnmrbrecruit",
@@ -699,10 +707,6 @@
     {
       "source_id": "ts-eapcet",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "tspsc",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "uiic-recruitment",
