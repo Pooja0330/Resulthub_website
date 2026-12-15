@@ -1,6 +1,6 @@
 {
-  "last_checked_at": "2026-12-15T07:19:34.356801+00:00",
-  "scan_started_at": "2026-12-15T07:13:04.321191+00:00",
+  "last_checked_at": "2026-12-15T07:27:24.452173+00:00",
+  "scan_started_at": "2026-12-15T07:20:54.412959+00:00",
   "sources_enabled": 40,
   "sources_succeeded": 15,
   "sources_failed": 25,
@@ -8,17 +8,17 @@
   "recovered_records": 23,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
-  "alerts_held_for_review": 631,
+  "alerts_held_for_review": 630,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
     "Generic navigation or irrelevant title; held for review.": 112,
     "Existing backlog held for review after stricter filtering.": 241,
     "Generic, irrelevant, or unclassifiable title; held for review.": 31,
-    "Generic, irrelevant, speculative, or unclassifiable title.": 149,
+    "Generic, irrelevant, speculative, or unclassifiable title.": 148,
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, ConnectionError: 27, HTTPError: 25, SSLError: 25, TimeoutError: 5",
+  "failure_types": "ConnectTimeout: 98, ConnectionError: 27, HTTPError: 25, SSLError: 25, TimeoutError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -250,7 +250,7 @@
     },
     {
       "source_id": "ibps",
-      "error_type": "ConnectTimeout"
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "ibps-calendar",
@@ -462,10 +462,6 @@
     },
     {
       "source_id": "nta-data-public-notices",
-      "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
       "error_type": "TimeoutError"
     },
     {
