@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-16T19:08:20.212523+00:00",
-  "scan_started_at": "2026-12-16T19:01:48.981517+00:00",
+  "last_checked_at": "2026-12-16T19:16:18.861476+00:00",
+  "scan_started_at": "2026-12-16T19:09:47.270260+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 112,
+  "recovered_records": 69,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -131,6 +131,10 @@
     {
       "source_id": "bssc",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "btsc",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "cbse-previous-years-results",
