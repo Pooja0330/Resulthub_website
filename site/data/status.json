@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-16T23:14:56.863525+00:00",
-  "scan_started_at": "2026-12-16T22:47:37.405001+00:00",
-  "sources_enabled": 368,
-  "sources_succeeded": 209,
-  "sources_failed": 159,
+  "last_checked_at": "2026-12-16T23:22:27.948435+00:00",
+  "scan_started_at": "2026-12-16T23:15:54.206014+00:00",
+  "sources_enabled": 70,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 475,
+  "recovered_records": 80,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 97, ConnectionError: 28, SSLError: 27, HTTPError: 26, TimeoutError: 7",
+  "failure_types": "ConnectTimeout: 97, ConnectionError: 28, SSLError: 27, HTTPError: 26, TimeoutError: 6",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -187,6 +187,10 @@
     {
       "source_id": "drdo-rac",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "du",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "du-exam-branch",
@@ -655,10 +659,6 @@
     {
       "source_id": "rrc-secr",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rrc-ser",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "rrc-south-central",
