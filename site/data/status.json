@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-16T18:37:19.058513+00:00",
-  "scan_started_at": "2026-12-16T18:30:48.604699+00:00",
+  "last_checked_at": "2026-12-16T18:44:53.311103+00:00",
+  "scan_started_at": "2026-12-16T18:38:23.526032+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 114,
+  "recovered_records": 68,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 96, ConnectionError: 31, SSLError: 26, HTTPError: 25, TimeoutError: 5",
+  "failure_types": "ConnectTimeout: 95, ConnectionError: 31, SSLError: 27, HTTPError: 25, TimeoutError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -385,6 +385,10 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "ladakh-administration",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "maha-rojgar",
       "error_type": "HTTPError"
     },
@@ -394,10 +398,6 @@
     },
     {
       "source_id": "manipur-board",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "meghalaya-board",
       "error_type": "ConnectTimeout"
     },
     {
