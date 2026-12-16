@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-16T11:52:43.972014+00:00",
-  "scan_started_at": "2026-12-16T11:45:07.355527+00:00",
+  "last_checked_at": "2026-12-16T12:00:24.254173+00:00",
+  "scan_started_at": "2026-12-16T11:53:47.293544+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 37,
-  "sources_failed": 33,
-  "new_candidates": 0,
-  "recovered_records": 50,
-  "telegram_posts_sent": 0,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
+  "new_candidates": 4,
+  "recovered_records": 94,
+  "telegram_posts_sent": 4,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 86, SSLError: 31, ConnectionError: 26, HTTPError: 23, ValueError: 4",
+  "failure_types": "ConnectTimeout: 86, SSLError: 32, ConnectionError: 26, HTTPError: 23, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -335,6 +335,10 @@
     {
       "source_id": "kurukshetra-university-results-archive",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "kvs",
+      "error_type": "SSLError"
     },
     {
       "source_id": "maha-rojgar",
