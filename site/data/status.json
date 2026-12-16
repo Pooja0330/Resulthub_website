@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-16T08:41:27.672920+00:00",
-  "scan_started_at": "2026-12-16T08:34:56.715984+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
-  "new_candidates": 0,
-  "recovered_records": 78,
+  "last_checked_at": "2026-12-16T08:34:52.656917+00:00",
+  "scan_started_at": "2026-12-16T08:32:25.002241+00:00",
+  "sources_enabled": 36,
+  "sources_succeeded": 32,
+  "sources_failed": 4,
+  "new_candidates": 3,
+  "recovered_records": 98,
   "telegram_posts_sent": 0,
-  "alerts_pending": 0,
+  "alerts_pending": 4,
   "alerts_held_for_review": 630,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 88, HTTPError: 23, ConnectionError: 20, SSLError: 20, TimeoutError: 5",
+  "failure_types": "ConnectTimeout: 82, HTTPError: 22, ConnectionError: 21, SSLError: 19, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -65,10 +65,6 @@
       "error_type": "ValueError"
     },
     {
-      "source_id": "bob-careers",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "boi-recruitment",
       "error_type": "HTTPError"
     },
@@ -82,11 +78,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
-    },
-    {
-      "source_id": "bssc",
-      "error_type": "SSLError"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "cbse-previous-years-results",
@@ -101,15 +93,7 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "cgbse",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "cgbse-results",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "cgpsc",
       "error_type": "ConnectTimeout"
     },
     {
@@ -141,32 +125,8 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "ibps-calendar",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-careers",
-      "error_type": "HTTPError"
-    },
-    {
-      "source_id": "ibps-csa-xvi",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "ibps-po-mt",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "ibps-recent-updates",
-      "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "ibps-recruitment",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "ibps-rrb",
@@ -294,10 +254,6 @@
     },
     {
       "source_id": "manipur-board",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "meghalaya-board",
       "error_type": "ConnectTimeout"
     },
     {
