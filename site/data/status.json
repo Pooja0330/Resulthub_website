@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-16T14:13:47.891940+00:00",
-  "scan_started_at": "2026-12-16T14:07:17.540299+00:00",
+  "last_checked_at": "2026-12-16T14:22:17.343861+00:00",
+  "scan_started_at": "2026-12-16T14:15:06.807050+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 38,
-  "sources_failed": 32,
+  "sources_succeeded": 41,
+  "sources_failed": 29,
   "new_candidates": 0,
-  "recovered_records": 53,
+  "recovered_records": 61,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 94, SSLError: 31, ConnectionError: 30, HTTPError: 25, TimeoutError: 5",
+  "failure_types": "ConnectTimeout: 95, SSLError: 31, ConnectionError: 30, HTTPError: 26, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -266,11 +266,11 @@
     },
     {
       "source_id": "ibps-recent-updates",
-      "error_type": "TimeoutError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ibps-recruitment",
-      "error_type": "TimeoutError"
+      "error_type": "HTTPError"
     },
     {
       "source_id": "ibps-rrb",
@@ -283,6 +283,10 @@
     {
       "source_id": "ibps-spl-xvi",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "icmr-careers",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "indian-airforce-afcat",
