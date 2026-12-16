@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-16T02:44:46.430371+00:00",
-  "scan_started_at": "2026-12-16T02:38:18.108600+00:00",
+  "last_checked_at": "2026-12-16T02:52:22.893206+00:00",
+  "scan_started_at": "2026-12-16T02:45:51.781480+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 42,
-  "sources_failed": 28,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 60,
+  "recovered_records": 120,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 631,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 86, SSLError: 40, ConnectionError: 27, HTTPError: 25, TimeoutError: 6",
+  "failure_types": "ConnectTimeout: 86, SSLError: 40, ConnectionError: 27, HTTPError: 26, TimeoutError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -333,6 +333,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "irdai-careers",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "itbp-recruitment",
       "error_type": "ConnectTimeout"
     },
@@ -387,10 +391,6 @@
     {
       "source_id": "kerala-board-official",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "kerala-university",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "kurukshetra-university",
