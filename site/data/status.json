@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-16T06:32:59.699295+00:00",
-  "scan_started_at": "2026-12-16T06:26:30.087194+00:00",
+  "last_checked_at": "2026-12-16T06:40:35.674532+00:00",
+  "scan_started_at": "2026-12-16T06:34:06.551370+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 134,
+  "recovered_records": 96,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 631,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, ConnectionError: 28, HTTPError: 26, SSLError: 25, ValueError: 3",
+  "failure_types": "ConnectTimeout: 99, ConnectionError: 28, HTTPError: 26, SSLError: 25, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -314,10 +314,6 @@
     },
     {
       "source_id": "indian-navy-jobs",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "indianbank-careers",
       "error_type": "ConnectTimeout"
     },
     {
