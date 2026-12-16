@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-16T07:27:40.161423+00:00",
-  "scan_started_at": "2026-12-16T07:18:59.481916+00:00",
+  "last_checked_at": "2026-12-16T07:35:26.103719+00:00",
+  "scan_started_at": "2026-12-16T07:28:57.743821+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 40,
-  "sources_failed": 30,
-  "new_candidates": 1,
-  "recovered_records": 98,
-  "telegram_posts_sent": 1,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
+  "new_candidates": 0,
+  "recovered_records": 45,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 631,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, ConnectionError: 28, HTTPError: 26, SSLError: 26, TimeoutError: 6",
+  "failure_types": "ConnectTimeout: 100, ConnectionError: 28, HTTPError: 27, SSLError: 26, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -99,10 +99,6 @@
     {
       "source_id": "bitsat",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "bob-careers",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "boi-recruitment",
@@ -469,10 +465,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -531,6 +523,10 @@
     {
       "source_id": "ranchi-university",
       "error_type": "TimeoutError"
+    },
+    {
+      "source_id": "rbi-opportunities",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "resultbharat-syllabus",
