@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-16T02:37:05.627348+00:00",
-  "scan_started_at": "2026-12-16T02:29:48.673363+00:00",
+  "last_checked_at": "2026-12-16T02:44:46.430371+00:00",
+  "scan_started_at": "2026-12-16T02:38:18.108600+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
   "new_candidates": 0,
-  "recovered_records": 105,
+  "recovered_records": 60,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 631,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 86, SSLError: 40, HTTPError: 25, ConnectionError: 24, TimeoutError: 7",
+  "failure_types": "ConnectTimeout: 86, SSLError: 40, ConnectionError: 27, HTTPError: 25, TimeoutError: 6",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -47,6 +47,10 @@
     {
       "source_id": "andhra-university",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ap-cets",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-police",
@@ -85,8 +89,16 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "atma",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "bel-careers",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "bharatresultfind-discovery",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bihar-daroga",
@@ -459,10 +471,6 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
