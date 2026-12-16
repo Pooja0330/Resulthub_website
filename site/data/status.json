@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-16T19:24:04.318934+00:00",
-  "scan_started_at": "2026-12-16T19:17:34.061998+00:00",
+  "last_checked_at": "2026-12-16T19:32:35.785717+00:00",
+  "scan_started_at": "2026-12-16T19:25:16.767101+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 73,
+  "recovered_records": 115,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 95, ConnectionError: 30, SSLError: 27, HTTPError: 25, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 95, ConnectionError: 30, SSLError: 27, HTTPError: 25, TimeoutError: 6",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -373,6 +373,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "kerala-university",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "kurukshetra-university",
       "error_type": "HTTPError"
     },
@@ -455,6 +459,10 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
