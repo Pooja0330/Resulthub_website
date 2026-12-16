@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-16T17:41:57.015621+00:00",
-  "scan_started_at": "2026-12-16T17:35:24.216865+00:00",
+  "last_checked_at": "2026-12-16T17:49:38.798611+00:00",
+  "scan_started_at": "2026-12-16T17:43:08.987998+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 90,
+  "recovered_records": 52,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -49,6 +49,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "ap-cets",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "ap-police",
       "error_type": "ConnectionError"
     },
@@ -83,10 +87,6 @@
     {
       "source_id": "assam-rifles",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "atma",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "bel-careers",
