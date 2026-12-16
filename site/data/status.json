@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-16T22:58:50.276559+00:00",
-  "scan_started_at": "2026-12-16T22:52:18.124193+00:00",
+  "last_checked_at": "2026-12-16T23:06:40.035878+00:00",
+  "scan_started_at": "2026-12-16T23:00:09.476357+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 93,
+  "recovered_records": 120,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 97, ConnectionError: 30, SSLError: 27, HTTPError: 25, TimeoutError: 5",
+  "failure_types": "ConnectTimeout: 96, ConnectionError: 30, SSLError: 27, HTTPError: 25, TimeoutError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -181,16 +181,16 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "columbia-institute-pharmacy-raipur",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "drdo-careers",
       "error_type": "ConnectionError"
     },
     {
       "source_id": "drdo-rac",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "du",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "du-exam-branch",
