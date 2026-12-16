@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-16T08:33:42.286314+00:00",
-  "scan_started_at": "2026-12-16T08:26:33.059457+00:00",
+  "last_checked_at": "2026-12-16T08:41:27.672920+00:00",
+  "scan_started_at": "2026-12-16T08:34:56.715984+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 40,
-  "sources_failed": 30,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 71,
-  "telegram_posts_sent": 4,
+  "recovered_records": 78,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 87, HTTPError: 23, ConnectionError: 20, SSLError: 20, TimeoutError: 5",
+  "failure_types": "ConnectTimeout: 88, HTTPError: 23, ConnectionError: 20, SSLError: 20, TimeoutError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -294,6 +294,10 @@
     },
     {
       "source_id": "manipur-board",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "meghalaya-board",
       "error_type": "ConnectTimeout"
     },
     {
