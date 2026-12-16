@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-16T08:24:15.089782+00:00",
-  "scan_started_at": "2026-12-16T08:17:45.094849+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 37,
-  "sources_failed": 33,
-  "new_candidates": 0,
-  "recovered_records": 71,
+  "last_checked_at": "2026-12-16T08:14:56.519114+00:00",
+  "scan_started_at": "2026-12-16T08:12:26.375915+00:00",
+  "sources_enabled": 36,
+  "sources_succeeded": 32,
+  "sources_failed": 4,
+  "new_candidates": 4,
+  "recovered_records": 98,
   "telegram_posts_sent": 0,
-  "alerts_pending": 0,
+  "alerts_pending": 4,
   "alerts_held_for_review": 630,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 85, SSLError: 24, HTTPError: 23, ConnectionError: 21, ValueError: 4",
+  "failure_types": "ConnectTimeout: 83, HTTPError: 22, ConnectionError: 21, SSLError: 19, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -61,12 +61,12 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "bihar-state-health-society-results-archive",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "bitsat",
       "error_type": "ValueError"
+    },
+    {
+      "source_id": "bob-careers",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "boi-recruitment",
@@ -82,15 +82,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
-    },
-    {
-      "source_id": "bsf-recruitment",
-      "error_type": "HTTPError"
-    },
-    {
-      "source_id": "bssc",
-      "error_type": "SSLError"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "cbse-previous-years-results",
@@ -105,20 +97,8 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "cgbse",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "cgbse-results",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "cgpsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "chandigarh-administration",
-      "error_type": "SSLError"
     },
     {
       "source_id": "cisce",
@@ -127,26 +107,6 @@
     {
       "source_id": "cisce-results",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "cisf-recruitment",
-      "error_type": "ValueError"
-    },
-    {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "coast-guard-home",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "coast-guard-recruitment",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "columbia-institute-pharmacy-raipur",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "epfindia",
@@ -167,10 +127,6 @@
     {
       "source_id": "hppsc",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "ibps-calendar",
