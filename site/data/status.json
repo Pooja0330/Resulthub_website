@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-16T10:15:53.916943+00:00",
-  "scan_started_at": "2026-12-16T10:09:13.515540+00:00",
+  "last_checked_at": "2026-12-16T10:23:40.126745+00:00",
+  "scan_started_at": "2026-12-16T10:17:09.494821+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 39,
-  "sources_failed": 31,
+  "sources_succeeded": 33,
+  "sources_failed": 37,
   "new_candidates": 0,
-  "recovered_records": 75,
-  "telegram_posts_sent": 5,
+  "recovered_records": 51,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 80, SSLError: 25, HTTPError: 22, ConnectionError: 21, ValueError: 3",
+  "failure_types": "ConnectTimeout: 86, SSLError: 28, ConnectionError: 23, HTTPError: 23, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -33,8 +33,28 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "amu",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "andaman-administration",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "andhra-board",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "andhra-university",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ap-cets",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "ap-police",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ap-psc",
@@ -45,11 +65,23 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "appsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "apsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "arunachal-psc",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "asrb",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "assam-direct",
       "error_type": "ConnectTimeout"
     },
     {
@@ -57,7 +89,15 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "bel-careers",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "bihar-daroga",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "bihar-state-health-society-results-archive",
       "error_type": "SSLError"
     },
     {
@@ -79,6 +119,10 @@
     {
       "source_id": "bseb",
       "error_type": "ReadTimeout"
+    },
+    {
+      "source_id": "bsf-recruitment",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "bssc",
