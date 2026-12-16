@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-16T14:30:09.164534+00:00",
-  "scan_started_at": "2026-12-16T14:23:38.886753+00:00",
+  "last_checked_at": "2026-12-16T14:38:04.108286+00:00",
+  "scan_started_at": "2026-12-16T14:31:33.438416+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 39,
-  "sources_failed": 31,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 75,
+  "recovered_records": 101,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 95, SSLError: 32, ConnectionError: 30, HTTPError: 26, ValueError: 4",
+  "failure_types": "ConnectTimeout: 95, SSLError: 31, ConnectionError: 29, HTTPError: 26, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -325,6 +325,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "indiapost-recruitment",
+      "error_type": "ReadTimeout"
+    },
+    {
       "source_id": "irdai-careers",
       "error_type": "HTTPError"
     },
@@ -395,14 +399,6 @@
     {
       "source_id": "kurukshetra-university-results-archive",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "kvs",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "kvs-recruitment",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "maha-rojgar",
