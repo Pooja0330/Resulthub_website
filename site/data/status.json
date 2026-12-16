@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-16T14:22:17.343861+00:00",
-  "scan_started_at": "2026-12-16T14:15:06.807050+00:00",
+  "last_checked_at": "2026-12-16T14:30:09.164534+00:00",
+  "scan_started_at": "2026-12-16T14:23:38.886753+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 41,
-  "sources_failed": 29,
+  "sources_succeeded": 39,
+  "sources_failed": 31,
   "new_candidates": 0,
-  "recovered_records": 61,
+  "recovered_records": 75,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 95, SSLError: 31, ConnectionError: 30, HTTPError: 26, ValueError: 4",
+  "failure_types": "ConnectTimeout: 95, SSLError: 32, ConnectionError: 30, HTTPError: 26, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -174,6 +174,10 @@
     },
     {
       "source_id": "coast-guard-home",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "coast-guard-recruitment",
       "error_type": "SSLError"
     },
     {
