@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-16T16:45:08.737667+00:00",
-  "scan_started_at": "2026-12-16T16:38:39.075762+00:00",
+  "last_checked_at": "2026-12-16T16:52:52.842120+00:00",
+  "scan_started_at": "2026-12-16T16:46:23.152127+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 97,
+  "recovered_records": 51,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 96, ConnectionError: 31, SSLError: 26, HTTPError: 25, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 96, ConnectionError: 30, SSLError: 26, HTTPError: 25, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -47,10 +47,6 @@
     {
       "source_id": "andhra-university",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "ap-cets",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-police",
