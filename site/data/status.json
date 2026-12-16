@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-16T09:04:42.536462+00:00",
-  "scan_started_at": "2026-12-16T08:58:12.369915+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 38,
-  "sources_failed": 32,
-  "new_candidates": 0,
-  "recovered_records": 118,
+  "last_checked_at": "2026-12-16T08:53:32.476183+00:00",
+  "scan_started_at": "2026-12-16T08:51:23.531471+00:00",
+  "sources_enabled": 36,
+  "sources_succeeded": 32,
+  "sources_failed": 4,
+  "new_candidates": 3,
+  "recovered_records": 98,
   "telegram_posts_sent": 0,
-  "alerts_pending": 0,
+  "alerts_pending": 4,
   "alerts_held_for_review": 630,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 90, ConnectionError: 25, SSLError: 25, HTTPError: 24, ValueError: 4",
+  "failure_types": "ConnectTimeout: 84, ConnectionError: 22, HTTPError: 22, SSLError: 19, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -53,23 +53,11 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "assam-direct",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "assam-rifles",
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "bel-careers",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "bihar-daroga",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "bihar-state-health-society-results-archive",
       "error_type": "SSLError"
     },
     {
@@ -94,15 +82,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
-    },
-    {
-      "source_id": "bsf-recruitment",
-      "error_type": "HTTPError"
-    },
-    {
-      "source_id": "bssc",
-      "error_type": "SSLError"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "cbse-previous-years-results",
@@ -117,20 +97,8 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "cgbse",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "cgbse-results",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "cgpsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "chandigarh-administration",
-      "error_type": "SSLError"
     },
     {
       "source_id": "cisce",
@@ -141,55 +109,11 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "cisf-recruitment",
-      "error_type": "ValueError"
-    },
-    {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "coast-guard-home",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "coast-guard-recruitment",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "drdo-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "drdo-rac",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "du-exam-branch",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "du-exam-results-archive",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "epfindia",
       "error_type": "HTTPError"
     },
     {
-      "source_id": "esic-recruitment",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "gail-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "goa-psc",
-      "error_type": "HTTPError"
-    },
-    {
-      "source_id": "gpsc",
       "error_type": "ConnectionError"
     },
     {
@@ -203,10 +127,6 @@
     {
       "source_id": "hppsc",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "ibps-calendar",
