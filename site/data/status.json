@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-16T13:50:27.381850+00:00",
-  "scan_started_at": "2026-12-16T13:43:56.867490+00:00",
+  "last_checked_at": "2026-12-16T13:58:15.017688+00:00",
+  "scan_started_at": "2026-12-16T13:51:44.763044+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
+  "sources_succeeded": 35,
+  "sources_failed": 35,
   "new_candidates": 0,
-  "recovered_records": 52,
+  "recovered_records": 101,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 92, ConnectionError: 28, SSLError: 28, HTTPError: 24, TimeoutError: 5",
+  "failure_types": "ConnectTimeout: 94, ConnectionError: 30, SSLError: 28, HTTPError: 24, TimeoutError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -155,6 +155,22 @@
     {
       "source_id": "cisce-results",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "drdo-careers",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "drdo-rac",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "du-exam-branch",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "du-exam-results-archive",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "epfindia",
