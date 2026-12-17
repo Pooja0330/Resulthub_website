@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-17T15:55:41.509558+00:00",
-  "scan_started_at": "2026-12-17T15:46:28.864027+00:00",
+  "last_checked_at": "2026-12-17T16:03:09.263174+00:00",
+  "scan_started_at": "2026-12-17T15:57:10.203025+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 42,
-  "sources_failed": 28,
-  "new_candidates": 0,
-  "recovered_records": 112,
-  "telegram_posts_sent": 0,
-  "alerts_pending": 0,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
+  "new_candidates": 3,
+  "recovered_records": 95,
+  "telegram_posts_sent": 2,
+  "alerts_pending": 1,
   "alerts_held_for_review": 630,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, ConnectionError: 30, SSLError: 27, HTTPError: 25, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 29, SSLError: 27, HTTPError: 25, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -473,10 +473,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -754,7 +750,7 @@
     },
     {
       "source_id": "upsssc",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "utkal-university",
