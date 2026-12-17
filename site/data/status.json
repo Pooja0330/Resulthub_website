@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-17T13:03:23.230847+00:00",
-  "scan_started_at": "2026-12-17T12:56:52.697938+00:00",
+  "last_checked_at": "2026-12-17T13:08:53.700126+00:00",
+  "scan_started_at": "2026-12-17T13:04:50.337369+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 87,
+  "recovered_records": 121,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 102, ConnectionError: 28, SSLError: 27, HTTPError: 22, ValueError: 4",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 28, SSLError: 27, HTTPError: 23, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -217,10 +217,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "goa-government",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "goa-psc",
       "error_type": "HTTPError"
     },
@@ -261,10 +257,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "ibps",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "ibps-calendar",
       "error_type": "SSLError"
     },
@@ -301,6 +293,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "icmai",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "indian-airforce-afcat",
       "error_type": "ConnectionError"
     },
@@ -331,6 +327,10 @@
     {
       "source_id": "indian-navy-jobs",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "indiapost-recruitment",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "itbp-recruitment",
