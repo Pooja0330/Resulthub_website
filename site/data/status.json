@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-17T16:03:09.263174+00:00",
-  "scan_started_at": "2026-12-17T15:57:10.203025+00:00",
+  "last_checked_at": "2026-12-17T16:08:16.666479+00:00",
+  "scan_started_at": "2026-12-17T16:05:35.670456+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
-  "new_candidates": 3,
-  "recovered_records": 95,
-  "telegram_posts_sent": 2,
-  "alerts_pending": 1,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
+  "new_candidates": 2,
+  "recovered_records": 40,
+  "telegram_posts_sent": 3,
+  "alerts_pending": 0,
   "alerts_held_for_review": 630,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, ConnectionError: 29, SSLError: 27, HTTPError: 25, ValueError: 4",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 28, SSLError: 28, HTTPError: 25, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -47,10 +47,6 @@
     {
       "source_id": "andhra-university",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "ap-cets",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-police",
@@ -255,6 +251,10 @@
     {
       "source_id": "hpssc",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ibps",
+      "error_type": "SSLError"
     },
     {
       "source_id": "ibps-calendar",
