@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-17T21:59:28.442201+00:00",
-  "scan_started_at": "2026-12-17T21:54:34.070076+00:00",
+  "last_checked_at": "2026-12-17T22:07:04.275135+00:00",
+  "scan_started_at": "2026-12-17T22:00:48.382033+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 136,
+  "recovered_records": 101,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 95, ConnectionError: 30, SSLError: 27, HTTPError: 22, ValueError: 3",
+  "failure_types": "ConnectTimeout: 95, ConnectionError: 29, SSLError: 27, HTTPError: 22, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -341,6 +341,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "kerala-university",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "kurukshetra-university",
       "error_type": "HTTPError"
     },
@@ -351,10 +355,6 @@
     {
       "source_id": "ladakh-administration",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "magadh-university",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "maha-rojgar",
