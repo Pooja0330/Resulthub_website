@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-17T05:48:15.247810+00:00",
-  "scan_started_at": "2026-12-17T05:41:40.206971+00:00",
+  "last_checked_at": "2026-12-17T05:56:04.933776+00:00",
+  "scan_started_at": "2026-12-17T05:49:36.127860+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
-  "new_candidates": 20,
-  "recovered_records": 108,
-  "telegram_posts_sent": 3,
+  "new_candidates": 0,
+  "recovered_records": 70,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, ConnectionError: 28, SSLError: 27, HTTPError: 25, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 99, ConnectionError: 28, SSLError: 27, HTTPError: 25, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -409,10 +409,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "meghalaya-psc",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "merchant-navy-imu",
       "error_type": "SSLError"
     },
@@ -463,10 +459,6 @@
     {
       "source_id": "nhb",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "nid-dat",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "nios",
