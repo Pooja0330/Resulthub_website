@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-17T10:51:37.122376+00:00",
-  "scan_started_at": "2026-12-17T10:45:04.066652+00:00",
+  "last_checked_at": "2026-12-17T10:59:21.304047+00:00",
+  "scan_started_at": "2026-12-17T10:52:51.957682+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 44,
   "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 94,
+  "recovered_records": 92,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, ConnectionError: 27, SSLError: 27, HTTPError: 22, ValueError: 4",
+  "failure_types": "ConnectTimeout: 99, SSLError: 28, ConnectionError: 27, HTTPError: 22, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -457,10 +457,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -703,6 +699,10 @@
     {
       "source_id": "tripura-psc",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "tripura-university",
+      "error_type": "SSLError"
     },
     {
       "source_id": "ts-eapcet",
