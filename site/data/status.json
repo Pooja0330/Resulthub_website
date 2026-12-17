@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-17T11:41:57.861394+00:00",
-  "scan_started_at": "2026-12-17T11:35:27.825819+00:00",
+  "last_checked_at": "2026-12-17T11:49:39.363259+00:00",
+  "scan_started_at": "2026-12-17T11:43:03.731832+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
-  "new_candidates": 0,
-  "recovered_records": 87,
-  "telegram_posts_sent": 0,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
+  "new_candidates": 2,
+  "recovered_records": 86,
+  "telegram_posts_sent": 2,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
   "held_alert_reasons": {
@@ -379,6 +379,10 @@
     {
       "source_id": "kerala-board-official",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "kerala-university",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "kurukshetra-university",
