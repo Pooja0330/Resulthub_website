@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-17T04:23:01.973072+00:00",
-  "scan_started_at": "2026-12-17T04:15:01.101563+00:00",
+  "last_checked_at": "2026-12-17T04:30:45.236386+00:00",
+  "scan_started_at": "2026-12-17T04:24:15.210808+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 81,
+  "recovered_records": 46,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,15 +18,11 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, SSLError: 27, ConnectionError: 26, HTTPError: 25, TimeoutError: 5",
+  "failure_types": "ConnectTimeout: 99, SSLError: 27, ConnectionError: 26, HTTPError: 25, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
       "error_type": "ValueError"
-    },
-    {
-      "source_id": "ailet-nlu-delhi",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "airforce-afcat",
@@ -463,10 +459,6 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
