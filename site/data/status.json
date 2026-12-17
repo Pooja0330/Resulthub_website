@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-17T13:45:30.171551+00:00",
-  "scan_started_at": "2026-12-17T13:36:03.279314+00:00",
+  "last_checked_at": "2026-12-17T13:50:18.505334+00:00",
+  "scan_started_at": "2026-12-17T13:46:41.346981+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 41,
-  "sources_failed": 29,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 84,
+  "recovered_records": 50,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, ConnectionError: 28, SSLError: 27, HTTPError: 24, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 27, SSLError: 27, HTTPError: 24, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -47,10 +47,6 @@
     {
       "source_id": "andhra-university",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "ap-cets",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-police",
@@ -466,10 +462,6 @@
     },
     {
       "source_id": "nta-data-public-notices",
-      "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
       "error_type": "TimeoutError"
     },
     {
