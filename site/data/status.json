@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-17T11:57:32.205115+00:00",
-  "scan_started_at": "2026-12-17T11:50:59.501625+00:00",
+  "last_checked_at": "2026-12-17T12:05:12.817401+00:00",
+  "scan_started_at": "2026-12-17T11:58:41.587779+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
-  "new_candidates": 0,
-  "recovered_records": 80,
-  "telegram_posts_sent": 0,
+  "new_candidates": 1,
+  "recovered_records": 70,
+  "telegram_posts_sent": 1,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, ConnectionError: 28, SSLError: 28, HTTPError: 22, ValueError: 4",
+  "failure_types": "ConnectTimeout: 99, ConnectionError: 28, SSLError: 27, HTTPError: 22, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -711,10 +711,6 @@
     {
       "source_id": "tripura-psc",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "tripura-university",
-      "error_type": "SSLError"
     },
     {
       "source_id": "ts-eapcet",
