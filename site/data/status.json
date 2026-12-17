@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-17T22:24:14.406061+00:00",
-  "scan_started_at": "2026-12-17T22:21:36.836649+00:00",
+  "last_checked_at": "2026-12-17T22:30:13.491818+00:00",
+  "scan_started_at": "2026-12-17T22:26:10.047050+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 36,
-  "sources_failed": 34,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 54,
+  "recovered_records": 121,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 108, ConnectionError: 28, SSLError: 24, HTTPError: 22, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 100, ConnectionError: 29, SSLError: 27, HTTPError: 22, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -198,10 +198,6 @@
     },
     {
       "source_id": "csir-hrdg",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "cuet",
       "error_type": "ConnectTimeout"
     },
     {
@@ -406,7 +402,7 @@
     },
     {
       "source_id": "mpbse",
-      "error_type": "ConnectTimeout"
+      "error_type": "SSLError"
     },
     {
       "source_id": "mpesb",
@@ -534,7 +530,7 @@
     },
     {
       "source_id": "rrb-allahabad",
-      "error_type": "ConnectTimeout"
+      "error_type": "SSLError"
     },
     {
       "source_id": "rrb-bangalore",
@@ -542,7 +538,7 @@
     },
     {
       "source_id": "rrb-bbs",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "rrb-bhopal",
@@ -602,7 +598,7 @@
     },
     {
       "source_id": "rrb-ranchi",
-      "error_type": "ConnectTimeout"
+      "error_type": "SSLError"
     },
     {
       "source_id": "rrb-sec",
@@ -723,18 +719,6 @@
     {
       "source_id": "uiic-recruitment",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "uppsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "upsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "upsc-results",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "upsssc",
