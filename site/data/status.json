@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-17T20:45:47.443839+00:00",
-  "scan_started_at": "2026-12-17T20:43:10.655324+00:00",
+  "last_checked_at": "2026-12-17T20:53:48.214251+00:00",
+  "scan_started_at": "2026-12-17T20:47:06.275167+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
   "new_candidates": 0,
-  "recovered_records": 114,
+  "recovered_records": 63,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, SSLError: 29, ConnectionError: 28, HTTPError: 23, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 97, ConnectionError: 29, SSLError: 29, HTTPError: 23, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -373,6 +373,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "magadh-university",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "maha-rojgar",
       "error_type": "HTTPError"
     },
@@ -382,10 +386,6 @@
     },
     {
       "source_id": "manipur-board",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "meghalaya-board",
       "error_type": "ConnectTimeout"
     },
     {
@@ -421,10 +421,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "nagaland-psc",
-      "error_type": "ReadTimeout"
-    },
-    {
       "source_id": "naval-coastguard-jobs",
       "error_type": "SSLError"
     },
@@ -447,6 +443,10 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
