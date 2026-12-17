@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-17T04:38:25.061856+00:00",
-  "scan_started_at": "2026-12-17T04:31:54.027311+00:00",
+  "last_checked_at": "2026-12-17T04:46:18.263986+00:00",
+  "scan_started_at": "2026-12-17T04:39:47.938366+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 125,
+  "recovered_records": 103,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, SSLError: 27, ConnectionError: 26, HTTPError: 25, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 99, SSLError: 28, ConnectionError: 26, HTTPError: 25, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -346,6 +346,10 @@
     },
     {
       "source_id": "jkssb",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "jntua",
       "error_type": "SSLError"
     },
     {
