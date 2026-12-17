@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-17T21:08:23.530473+00:00",
-  "scan_started_at": "2026-12-17T21:02:22.812856+00:00",
+  "last_checked_at": "2026-12-17T21:16:06.820035+00:00",
+  "scan_started_at": "2026-12-17T21:09:43.104079+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 44,
   "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 85,
+  "recovered_records": 92,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 95, ConnectionError: 31, SSLError: 28, HTTPError: 22, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 95, ConnectionError: 30, SSLError: 28, HTTPError: 22, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -667,10 +667,6 @@
     {
       "source_id": "tamilnadu-board-official",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "telangana-board",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "telangana-results",
