@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-17T19:08:54.332596+00:00",
-  "scan_started_at": "2026-12-17T19:04:14.328791+00:00",
+  "last_checked_at": "2026-12-17T19:15:49.398847+00:00",
+  "scan_started_at": "2026-12-17T19:10:13.164156+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 126,
+  "recovered_records": 99,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, SSLError: 28, ConnectionError: 27, HTTPError: 24, ValueError: 3",
+  "failure_types": "ConnectTimeout: 97, SSLError: 28, ConnectionError: 27, HTTPError: 24, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -471,10 +471,6 @@
     {
       "source_id": "pondicherry-university-old-results",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "puducherry-government",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "punjab-psc",
