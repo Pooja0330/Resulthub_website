@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-17T10:09:03.687811+00:00",
-  "scan_started_at": "2026-12-17T09:58:35.607527+00:00",
+  "last_checked_at": "2026-12-17T10:21:05.606843+00:00",
+  "scan_started_at": "2026-12-17T10:10:14.576590+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 42,
-  "sources_failed": 28,
-  "new_candidates": 0,
+  "sources_succeeded": 40,
+  "sources_failed": 30,
+  "new_candidates": 1,
   "recovered_records": 83,
-  "telegram_posts_sent": 0,
+  "telegram_posts_sent": 1,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, ConnectionError: 28, SSLError: 27, HTTPError: 22, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 100, ConnectionError: 29, SSLError: 27, HTTPError: 23, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -109,6 +109,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "bob-careers",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "boi-recruitment",
       "error_type": "HTTPError"
     },
@@ -177,12 +181,20 @@
       "error_type": "ValueError"
     },
     {
+      "source_id": "coal-india-careers",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "coast-guard-home",
       "error_type": "SSLError"
     },
     {
       "source_id": "coast-guard-recruitment",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "comedk",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "drdo-careers",
@@ -465,10 +477,6 @@
       "error_type": "TimeoutError"
     },
     {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -527,6 +535,10 @@
     {
       "source_id": "ranchi-university",
       "error_type": "TimeoutError"
+    },
+    {
+      "source_id": "rbi-opportunities",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "resultbharat-syllabus",
