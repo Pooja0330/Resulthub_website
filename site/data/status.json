@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-17T22:20:06.265117+00:00",
-  "scan_started_at": "2026-12-17T22:14:50.291518+00:00",
+  "last_checked_at": "2026-12-17T22:24:14.406061+00:00",
+  "scan_started_at": "2026-12-17T22:21:36.836649+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 36,
+  "sources_failed": 34,
   "new_candidates": 0,
-  "recovered_records": 84,
+  "recovered_records": 54,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 95, ConnectionError: 29, SSLError: 27, HTTPError: 22, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 108, ConnectionError: 28, SSLError: 24, HTTPError: 22, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -149,6 +149,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "cgdte-admissions",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "cgpsc",
       "error_type": "ConnectTimeout"
     },
@@ -179,6 +183,26 @@
     {
       "source_id": "coast-guard-recruitment",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "crpf-recruitment",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "crpf-results",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "csir-careers",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "csir-hrdg",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "cuet",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "drdo-careers",
@@ -382,7 +406,7 @@
     },
     {
       "source_id": "mpbse",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "mpesb",
@@ -510,7 +534,7 @@
     },
     {
       "source_id": "rrb-allahabad",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-bangalore",
@@ -518,7 +542,7 @@
     },
     {
       "source_id": "rrb-bbs",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-bhopal",
@@ -578,7 +602,7 @@
     },
     {
       "source_id": "rrb-ranchi",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-sec",
@@ -699,6 +723,18 @@
     {
       "source_id": "uiic-recruitment",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "uppsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-results",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "upsssc",
