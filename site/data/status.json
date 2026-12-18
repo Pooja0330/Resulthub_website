@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-18T06:45:28.260834+00:00",
-  "scan_started_at": "2026-12-18T06:41:32.094494+00:00",
+  "last_checked_at": "2026-12-18T06:52:45.796307+00:00",
+  "scan_started_at": "2026-12-18T06:46:58.973329+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
-  "new_candidates": 2,
-  "recovered_records": 96,
-  "telegram_posts_sent": 2,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
+  "new_candidates": 0,
+  "recovered_records": 93,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 96, ConnectionError: 29, SSLError: 29, HTTPError: 21, ReadTimeout: 3",
+  "failure_types": "ConnectTimeout: 99, ConnectionError: 29, SSLError: 28, HTTPError: 21, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -394,7 +394,7 @@
     },
     {
       "source_id": "mpbse",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "mpesb",
@@ -429,8 +429,16 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "nic-admissions-counselling",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "nid-dat",
       "error_type": "ReadTimeout"
+    },
+    {
+      "source_id": "nielit-recruitment",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "nios",
