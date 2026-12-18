@@ -1,24 +1,24 @@
 {
-  "last_checked_at": "2026-12-18T18:52:08.908763+00:00",
-  "scan_started_at": "2026-12-18T18:48:13.975071+00:00",
+  "last_checked_at": "2026-12-18T18:56:29.008877+00:00",
+  "scan_started_at": "2026-12-18T18:53:34.707969+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
-  "new_candidates": 0,
-  "recovered_records": 114,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
+  "new_candidates": 6,
+  "recovered_records": 102,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
-  "alerts_held_for_review": 632,
+  "alerts_held_for_review": 638,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
     "Generic navigation or irrelevant title; held for review.": 112,
     "Existing backlog held for review after stricter filtering.": 241,
     "Generic, irrelevant, or unclassifiable title; held for review.": 31,
-    "Generic, irrelevant, speculative, or unclassifiable title.": 150,
+    "Generic, irrelevant, speculative, or unclassifiable title.": 156,
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, ConnectionError: 28, SSLError: 28, HTTPError: 23, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 98, ConnectionError: 28, SSLError: 27, HTTPError: 24, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -253,12 +253,12 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-recent-updates",
+      "source_id": "ibps-rrb",
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-rrb",
-      "error_type": "SSLError"
+      "source_id": "ibps-rrb-xv",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "indian-airforce-afcat",
