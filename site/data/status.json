@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-18T05:45:10.419729+00:00",
-  "scan_started_at": "2026-12-18T05:42:31.058721+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "last_checked_at": "2026-12-18T05:45:47.163078+00:00",
+  "scan_started_at": "2026-12-18T05:17:07.030015+00:00",
+  "sources_enabled": 368,
+  "sources_succeeded": 213,
+  "sources_failed": 155,
   "new_candidates": 0,
-  "recovered_records": 96,
+  "recovered_records": 474,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 96, ConnectionError: 30, SSLError: 29, HTTPError: 23, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 95, ConnectionError: 29, SSLError: 29, HTTPError: 21, TimeoutError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -42,7 +42,7 @@
     },
     {
       "source_id": "andhra-board",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "andhra-university",
@@ -413,6 +413,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "nagaland-psc",
+      "error_type": "ReadTimeout"
+    },
+    {
       "source_id": "naval-coastguard-jobs",
       "error_type": "SSLError"
     },
@@ -435,6 +439,14 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "nta-data-public-notices",
+      "error_type": "TimeoutError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
@@ -477,10 +489,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "pondicherry-university-old-results",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "punjab-psc",
       "error_type": "ConnectTimeout"
     },
@@ -497,16 +505,8 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "rajasthan-university",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "ranchi-university",
       "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "rbi-opportunities",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "resultbharat-syllabus",
@@ -534,7 +534,7 @@
     },
     {
       "source_id": "rrb-bangalore",
-      "error_type": "ConnectTimeout"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "rrb-bbs",
