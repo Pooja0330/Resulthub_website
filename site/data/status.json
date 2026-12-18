@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-18T08:02:25.600944+00:00",
-  "scan_started_at": "2026-12-18T07:57:14.201861+00:00",
+  "last_checked_at": "2026-12-18T08:08:08.777521+00:00",
+  "scan_started_at": "2026-12-18T08:03:43.587658+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
-  "new_candidates": 1,
-  "recovered_records": 86,
-  "telegram_posts_sent": 1,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
+  "new_candidates": 0,
+  "recovered_records": 94,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 632,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 106, ConnectionError: 30, SSLError: 29, HTTPError: 22, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 100, ConnectionError: 30, SSLError: 29, HTTPError: 22, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -715,30 +715,6 @@
     {
       "source_id": "uiic-recruitment",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "ukssc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "up-police",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "upsc-active-examinations",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "upsc-active-exams",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "upsc-cms-advertisements",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "upsc-exam-calendar",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "upsc-final-results",
