@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-18T08:08:08.777521+00:00",
-  "scan_started_at": "2026-12-18T08:03:43.587658+00:00",
+  "last_checked_at": "2026-12-18T08:12:54.861441+00:00",
+  "scan_started_at": "2026-12-18T08:09:29.119599+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 94,
+  "recovered_records": 61,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 632,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, ConnectionError: 30, SSLError: 29, HTTPError: 22, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 96, ConnectionError: 30, SSLError: 29, HTTPError: 22, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -717,18 +717,6 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "upsc-final-results",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "upsc-online-ora",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "upsc-recruitment",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "upsssc",
       "error_type": "ConnectTimeout"
     },
@@ -746,10 +734,6 @@
     },
     {
       "source_id": "wb-police",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "wbjee",
       "error_type": "ConnectTimeout"
     },
     {
