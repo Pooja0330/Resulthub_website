@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-18T20:28:41.581549+00:00",
-  "scan_started_at": "2026-12-18T20:24:12.263664+00:00",
+  "last_checked_at": "2026-12-18T20:34:29.948160+00:00",
+  "scan_started_at": "2026-12-18T20:30:09.929858+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 29,
+  "sources_failed": 41,
   "new_candidates": 0,
-  "recovered_records": 101,
+  "recovered_records": 41,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 638,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, ConnectionError: 28, SSLError: 27, HTTPError: 24, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 117, ConnectionError: 29, HTTPError: 24, SSLError: 24, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -83,6 +83,10 @@
     {
       "source_id": "assam-rifles",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "atma",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bel-careers",
@@ -182,6 +186,10 @@
     },
     {
       "source_id": "columbia-institute-pharmacy-raipur",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "cuet",
       "error_type": "ConnectTimeout"
     },
     {
@@ -394,7 +402,7 @@
     },
     {
       "source_id": "mpbse",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "mpesb",
@@ -530,7 +538,7 @@
     },
     {
       "source_id": "rrb-allahabad",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-bangalore",
@@ -598,7 +606,7 @@
     },
     {
       "source_id": "rrb-ranchi",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-sec",
@@ -721,8 +729,60 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "ubse-results",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "uiic-recruitment",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "ukssc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "up-police",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "uppsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-active-examinations",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-active-exams",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-cms-advertisements",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-exam-calendar",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-final-results",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-online-ora",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-recruitment",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-results",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "upsssc",
@@ -745,6 +805,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "wbjee",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "wbpsc",
       "error_type": "ConnectTimeout"
     },
@@ -754,14 +818,6 @@
     },
     {
       "source_id": "wbresults",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "westbengal-board-official",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "westbengal-psc",
       "error_type": "ConnectTimeout"
     }
   ],
