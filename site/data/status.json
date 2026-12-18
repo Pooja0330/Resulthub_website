@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-18T21:07:36.981140+00:00",
-  "scan_started_at": "2026-12-18T21:04:16.744432+00:00",
+  "last_checked_at": "2026-12-18T21:16:31.687643+00:00",
+  "scan_started_at": "2026-12-18T21:08:59.595311+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 80,
+  "recovered_records": 99,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 638,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 103, ConnectionError: 29, SSLError: 27, HTTPError: 23, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 103, ConnectionError: 29, SSLError: 27, HTTPError: 23, TimeoutError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -431,6 +431,14 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "nta-data-public-notices",
+      "error_type": "TimeoutError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
