@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-18T21:16:31.687643+00:00",
-  "scan_started_at": "2026-12-18T21:08:59.595311+00:00",
+  "last_checked_at": "2026-12-18T21:21:19.949345+00:00",
+  "scan_started_at": "2026-12-18T21:17:48.480860+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 99,
+  "recovered_records": 58,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 638,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 103, ConnectionError: 29, SSLError: 27, HTTPError: 23, TimeoutError: 5",
+  "failure_types": "ConnectTimeout: 98, ConnectionError: 28, SSLError: 27, HTTPError: 23, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -83,10 +83,6 @@
     {
       "source_id": "assam-rifles",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "atma",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "bel-careers",
@@ -437,10 +433,6 @@
       "error_type": "TimeoutError"
     },
     {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -729,22 +721,6 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "upsc-exam-calendar",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "upsc-final-results",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "upsc-online-ora",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "upsc-recruitment",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "upsssc",
       "error_type": "ConnectTimeout"
     },
@@ -762,10 +738,6 @@
     },
     {
       "source_id": "wb-police",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "wbjee",
       "error_type": "ConnectTimeout"
     },
     {
