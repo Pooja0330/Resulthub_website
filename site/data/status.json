@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-18T03:39:57.087374+00:00",
-  "scan_started_at": "2026-12-18T03:36:59.309035+00:00",
+  "last_checked_at": "2026-12-18T03:46:20.034913+00:00",
+  "scan_started_at": "2026-12-18T03:41:42.434837+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 42,
-  "sources_failed": 28,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 50,
+  "recovered_records": 135,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 96, ConnectionError: 30, SSLError: 30, HTTPError: 24, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 96, SSLError: 30, ConnectionError: 29, HTTPError: 24, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -234,10 +234,6 @@
     },
     {
       "source_id": "gujarat-ojas",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gujarat-university",
       "error_type": "ConnectionError"
     },
     {
