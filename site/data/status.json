@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-18T04:25:53.540566+00:00",
-  "scan_started_at": "2026-12-18T04:21:35.899865+00:00",
+  "last_checked_at": "2026-12-18T04:31:55.182656+00:00",
+  "scan_started_at": "2026-12-18T04:27:22.255413+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 44,
   "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 86,
+  "recovered_records": 135,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 97, SSLError: 30, ConnectionError: 28, HTTPError: 24, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 96, SSLError: 30, ConnectionError: 28, HTTPError: 24, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -234,7 +234,7 @@
     },
     {
       "source_id": "hal-careers",
-      "error_type": "ConnectTimeout"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "haryana-psc",
