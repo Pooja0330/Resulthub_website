@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-18T13:24:04.951638+00:00",
-  "scan_started_at": "2026-12-18T13:21:15.340598+00:00",
+  "last_checked_at": "2026-12-18T13:28:36.720062+00:00",
+  "scan_started_at": "2026-12-18T13:25:39.366947+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 74,
+  "recovered_records": 112,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 632,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, SSLError: 28, ConnectionError: 27, HTTPError: 22, ReadTimeout: 3",
+  "failure_types": "ConnectTimeout: 98, SSLError: 28, ConnectionError: 27, HTTPError: 21, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -369,10 +369,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "meghalaya-board",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "merchant-navy-imu",
       "error_type": "SSLError"
     },
@@ -499,10 +495,6 @@
     {
       "source_id": "ranchi-university",
       "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "rbi-opportunities",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "resultbharat-syllabus",
