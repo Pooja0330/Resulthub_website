@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-18T07:15:13.854834+00:00",
-  "scan_started_at": "2026-12-18T07:12:13.919402+00:00",
+  "last_checked_at": "2026-12-18T07:19:53.284138+00:00",
+  "scan_started_at": "2026-12-18T07:16:36.317962+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 124,
+  "recovered_records": 77,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -385,6 +385,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "meghalaya-board",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "merchant-navy-imu",
       "error_type": "SSLError"
     },
@@ -431,14 +435,6 @@
     {
       "source_id": "neet-pg-nbems",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "nic-admissions-counselling",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "nid-dat",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "nielit-recruitment",
