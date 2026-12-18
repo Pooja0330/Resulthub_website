@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-18T05:49:17.624261+00:00",
-  "scan_started_at": "2026-12-18T05:46:37.542581+00:00",
+  "last_checked_at": "2026-12-18T05:56:22.299514+00:00",
+  "scan_started_at": "2026-12-18T05:51:21.528750+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 82,
+  "recovered_records": 88,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -491,6 +491,10 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rajasthan-university",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "ranchi-university",
