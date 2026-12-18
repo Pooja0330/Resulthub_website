@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-18T18:19:14.997727+00:00",
-  "scan_started_at": "2026-12-18T18:15:51.602899+00:00",
+  "last_checked_at": "2026-12-18T18:23:02.010476+00:00",
+  "scan_started_at": "2026-12-18T18:20:29.130194+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 44,
   "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 116,
+  "recovered_records": 129,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 632,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, ConnectionError: 28, SSLError: 28, HTTPError: 23, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 98, ConnectionError: 28, SSLError: 28, HTTPError: 23, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -295,6 +295,10 @@
     {
       "source_id": "indian-navy-jobs",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "irdai-careers",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "itbp-recruitment",
