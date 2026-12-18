@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-18T04:09:43.687381+00:00",
-  "scan_started_at": "2026-12-18T04:05:06.746235+00:00",
+  "last_checked_at": "2026-12-18T04:14:07.662564+00:00",
+  "scan_started_at": "2026-12-18T04:11:03.523831+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 84,
+  "recovered_records": 69,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 96, SSLError: 31, ConnectionError: 29, HTTPError: 23, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 96, SSLError: 30, ConnectionError: 28, HTTPError: 24, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -86,7 +86,7 @@
     },
     {
       "source_id": "atma",
-      "error_type": "SSLError"
+      "error_type": "HTTPError"
     },
     {
       "source_id": "bel-careers",
@@ -94,7 +94,7 @@
     },
     {
       "source_id": "bharatresultfind-discovery",
-      "error_type": "ConnectionError"
+      "error_type": "HTTPError"
     },
     {
       "source_id": "bihar-daroga",
@@ -143,10 +143,6 @@
     {
       "source_id": "cbse-results-official",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "ccl-careers",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "cg-vyapam",
