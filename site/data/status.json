@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-18T02:22:25.727792+00:00",
-  "scan_started_at": "2026-12-18T02:16:33.306498+00:00",
+  "last_checked_at": "2026-12-18T02:28:56.002806+00:00",
+  "scan_started_at": "2026-12-18T02:23:48.195577+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 110,
+  "recovered_records": 83,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 96, ConnectionError: 28, SSLError: 27, HTTPError: 22, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 97, ConnectionError: 28, SSLError: 27, HTTPError: 22, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -465,10 +465,6 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "punjab-board",
-      "error_type": "ReadTimeout"
-    },
-    {
       "source_id": "punjab-psc",
       "error_type": "ConnectTimeout"
     },
@@ -594,6 +590,10 @@
     },
     {
       "source_id": "rrb-trivandrum",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rrc-eastern",
       "error_type": "ConnectTimeout"
     },
     {
