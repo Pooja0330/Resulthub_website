@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-18T03:25:49.898588+00:00",
-  "scan_started_at": "2026-12-18T03:23:11.398934+00:00",
+  "last_checked_at": "2026-12-18T03:34:58.255577+00:00",
+  "scan_started_at": "2026-12-18T03:27:06.643546+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
   "new_candidates": 0,
-  "recovered_records": 86,
+  "recovered_records": 74,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 97, ConnectionError: 30, SSLError: 28, HTTPError: 23, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 96, ConnectionError: 30, SSLError: 29, HTTPError: 23, TimeoutError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -441,6 +441,14 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "nta-data-public-notices",
+      "error_type": "TimeoutError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -462,6 +470,10 @@
     },
     {
       "source_id": "osmania-university",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "ossc",
       "error_type": "SSLError"
     },
     {
@@ -606,10 +618,6 @@
     },
     {
       "source_id": "rrb-trivandrum",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rrc-eastern",
       "error_type": "ConnectTimeout"
     },
     {
