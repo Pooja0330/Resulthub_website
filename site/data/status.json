@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-18T13:01:45.238046+00:00",
-  "scan_started_at": "2026-12-18T12:57:23.334308+00:00",
+  "last_checked_at": "2026-12-18T13:09:58.350734+00:00",
+  "scan_started_at": "2026-12-18T13:03:03.289182+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 43,
   "sources_failed": 27,
-  "new_candidates": 1,
-  "recovered_records": 87,
-  "telegram_posts_sent": 1,
+  "new_candidates": 0,
+  "recovered_records": 77,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 632,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, ConnectionError: 28, SSLError: 28, HTTPError: 21, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 98, ConnectionError: 28, SSLError: 28, HTTPError: 21, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -433,6 +433,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -471,6 +475,10 @@
     {
       "source_id": "pgimer",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "pondicherry-university-old-results",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "punjab-psc",
