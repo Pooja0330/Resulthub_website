@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-18T01:54:07.112491+00:00",
-  "scan_started_at": "2026-12-18T01:47:24.051771+00:00",
+  "last_checked_at": "2026-12-18T01:58:30.456497+00:00",
+  "scan_started_at": "2026-12-18T01:55:22.041333+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 84,
+  "recovered_records": 74,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 630,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 96, ConnectionError: 29, SSLError: 28, HTTPError: 22, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 96, ConnectionError: 28, SSLError: 28, HTTPError: 22, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -47,10 +47,6 @@
     {
       "source_id": "andhra-university",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "ap-cets",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-police",
@@ -431,10 +427,6 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
