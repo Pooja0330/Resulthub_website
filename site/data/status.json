@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-19T09:43:24.340327+00:00",
-  "scan_started_at": "2026-12-19T09:40:30.497656+00:00",
+  "last_checked_at": "2026-12-19T09:49:20.566159+00:00",
+  "scan_started_at": "2026-12-19T09:44:56.308846+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 37,
   "sources_failed": 33,
   "new_candidates": 0,
-  "recovered_records": 108,
-  "telegram_posts_sent": 3,
+  "recovered_records": 123,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 638,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, SSLError: 29, HTTPError: 25, ConnectionError: 20, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 97, SSLError: 29, HTTPError: 25, ConnectionError: 21, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -177,6 +177,10 @@
       "error_type": "ValueError"
     },
     {
+      "source_id": "coal-india-careers",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "coast-guard-home",
       "error_type": "SSLError"
     },
@@ -211,10 +215,6 @@
     {
       "source_id": "gail-careers",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gate",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "haryana-psc",
