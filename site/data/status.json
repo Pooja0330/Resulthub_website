@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-19T10:18:24.959043+00:00",
-  "scan_started_at": "2026-12-19T10:13:21.227051+00:00",
+  "last_checked_at": "2026-12-19T10:22:31.872727+00:00",
+  "scan_started_at": "2026-12-19T10:20:04.096217+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 36,
   "sources_failed": 34,
-  "new_candidates": 1,
-  "recovered_records": 55,
-  "telegram_posts_sent": 1,
+  "new_candidates": 0,
+  "recovered_records": 96,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 638,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 112, SSLError: 28, HTTPError: 24, ConnectionError: 21, ReadTimeout: 3",
+  "failure_types": "ConnectTimeout: 115, SSLError: 28, ConnectionError: 24, HTTPError: 24, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -209,6 +209,22 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "goa-psc",
+      "error_type": "HTTPError"
+    },
+    {
+      "source_id": "gpsc",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "gujarat-gsssb",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "gujarat-ojas",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "haryana-psc",
       "error_type": "ConnectTimeout"
     },
@@ -217,16 +233,24 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "hpbose-results",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "hppsc",
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-calendar",
-      "error_type": "SSLError"
+      "source_id": "hpsc",
+      "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "ibps-careers",
-      "error_type": "HTTPError"
+      "source_id": "hpssc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ibps-calendar",
+      "error_type": "SSLError"
     },
     {
       "source_id": "ibps-rrb",
