@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-19T16:57:21.904824+00:00",
-  "scan_started_at": "2026-12-19T16:53:12.197417+00:00",
+  "last_checked_at": "2026-12-19T17:01:47.550662+00:00",
+  "scan_started_at": "2026-12-19T16:58:51.994804+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
-  "new_candidates": 0,
-  "recovered_records": 74,
-  "telegram_posts_sent": 0,
+  "sources_succeeded": 41,
+  "sources_failed": 29,
+  "new_candidates": 4,
+  "recovered_records": 109,
+  "telegram_posts_sent": 4,
   "alerts_pending": 0,
   "alerts_held_for_review": 638,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, ConnectionError: 26, SSLError: 26, HTTPError: 23, ReadTimeout: 4",
+  "failure_types": "ConnectTimeout: 102, ConnectionError: 26, SSLError: 26, HTTPError: 25, ReadTimeout: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -213,8 +213,16 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "exim-careers",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "gail-careers",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "gate",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "goa-psc",
@@ -259,6 +267,10 @@
     {
       "source_id": "ibps-calendar",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-careers",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "ibps-rrb",
@@ -495,6 +507,10 @@
     {
       "source_id": "rajasthan-university",
       "error_type": "ReadTimeout"
+    },
+    {
+      "source_id": "rbi-opportunities",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "resultbharat-syllabus",
