@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-19T10:11:44.376086+00:00",
-  "scan_started_at": "2026-12-19T10:06:53.783567+00:00",
+  "last_checked_at": "2026-12-19T10:18:24.959043+00:00",
+  "scan_started_at": "2026-12-19T10:13:21.227051+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 40,
-  "sources_failed": 30,
+  "sources_succeeded": 36,
+  "sources_failed": 34,
   "new_candidates": 1,
-  "recovered_records": 81,
+  "recovered_records": 55,
   "telegram_posts_sent": 1,
   "alerts_pending": 0,
   "alerts_held_for_review": 638,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 105, SSLError: 28, HTTPError: 26, ConnectionError: 21, ReadTimeout: 3",
+  "failure_types": "ConnectTimeout: 112, SSLError: 28, HTTPError: 24, ConnectionError: 21, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -85,16 +85,8 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "atma",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "bel-careers",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "bharatresultfind-discovery",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "bihar-daroga",
@@ -733,7 +725,35 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "upsc-active-exams",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-cms-advertisements",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-exam-calendar",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-final-results",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-online-ora",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-recruitment",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "upsc-results",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-written-results-archive",
       "error_type": "ConnectTimeout"
     },
     {
