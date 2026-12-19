@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-19T17:01:47.550662+00:00",
-  "scan_started_at": "2026-12-19T16:58:51.994804+00:00",
+  "last_checked_at": "2026-12-19T17:07:54.825249+00:00",
+  "scan_started_at": "2026-12-19T17:03:11.969896+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 41,
-  "sources_failed": 29,
-  "new_candidates": 4,
-  "recovered_records": 109,
-  "telegram_posts_sent": 4,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
+  "new_candidates": 0,
+  "recovered_records": 121,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 638,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 102, ConnectionError: 26, SSLError: 26, HTTPError: 25, ReadTimeout: 5",
+  "failure_types": "ConnectTimeout: 102, ConnectionError: 26, SSLError: 26, HTTPError: 24, ReadTimeout: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -507,10 +507,6 @@
     {
       "source_id": "rajasthan-university",
       "error_type": "ReadTimeout"
-    },
-    {
-      "source_id": "rbi-opportunities",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "resultbharat-syllabus",
