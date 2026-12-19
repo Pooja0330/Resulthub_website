@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-19T08:07:07.144908+00:00",
-  "scan_started_at": "2026-12-19T08:04:16.357298+00:00",
+  "last_checked_at": "2026-12-19T08:10:45.095426+00:00",
+  "scan_started_at": "2026-12-19T08:08:20.407709+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 39,
-  "sources_failed": 31,
+  "sources_succeeded": 34,
+  "sources_failed": 36,
   "new_candidates": 0,
-  "recovered_records": 85,
-  "telegram_posts_sent": 0,
+  "recovered_records": 99,
+  "telegram_posts_sent": 7,
   "alerts_pending": 0,
   "alerts_held_for_review": 638,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 94, SSLError: 29, HTTPError: 23, ConnectionError: 21, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 100, SSLError: 29, ConnectionError: 25, HTTPError: 23, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -185,11 +185,39 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "du-exam-branch",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "du-exam-results-archive",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "epfindia",
       "error_type": "HTTPError"
     },
     {
+      "source_id": "esic-recruitment",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "gail-careers",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "goa-psc",
+      "error_type": "HTTPError"
+    },
+    {
+      "source_id": "gpsc",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "gujarat-gsssb",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "gujarat-ojas",
       "error_type": "ConnectionError"
     },
     {
@@ -201,8 +229,20 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "hpbose-results",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "hppsc",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "hpsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "hpssc",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ibps-calendar",
@@ -449,10 +489,6 @@
       "error_type": "TimeoutError"
     },
     {
-      "source_id": "rbi-opportunities",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "resultbharat-syllabus",
       "error_type": "HTTPError"
     },
@@ -591,6 +627,10 @@
     {
       "source_id": "rrcb-central",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "sbi-careers",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "sbi-current-openings",
