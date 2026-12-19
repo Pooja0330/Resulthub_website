@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-19T10:05:37.628080+00:00",
-  "scan_started_at": "2026-12-19T10:00:31.132649+00:00",
+  "last_checked_at": "2026-12-19T10:11:44.376086+00:00",
+  "scan_started_at": "2026-12-19T10:06:53.783567+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
-  "new_candidates": 0,
-  "recovered_records": 97,
-  "telegram_posts_sent": 0,
+  "sources_succeeded": 40,
+  "sources_failed": 30,
+  "new_candidates": 1,
+  "recovered_records": 81,
+  "telegram_posts_sent": 1,
   "alerts_pending": 0,
   "alerts_held_for_review": 638,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 102, SSLError: 28, HTTPError: 26, ConnectionError: 21, ReadTimeout: 3",
+  "failure_types": "ConnectTimeout: 105, SSLError: 28, HTTPError: 26, ConnectionError: 21, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -649,7 +649,15 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "ssb-recruitment",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "ssc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ssc-northern-region-whats-new",
       "error_type": "ConnectTimeout"
     },
     {
@@ -718,6 +726,10 @@
     },
     {
       "source_id": "upsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-active-examinations",
       "error_type": "ConnectTimeout"
     },
     {
