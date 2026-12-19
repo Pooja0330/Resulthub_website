@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-19T10:56:03.735688+00:00",
-  "scan_started_at": "2026-12-19T10:53:32.622140+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 40,
-  "sources_failed": 30,
-  "new_candidates": 0,
-  "recovered_records": 89,
+  "last_checked_at": "2026-12-19T10:46:24.055963+00:00",
+  "scan_started_at": "2026-12-19T10:44:21.665085+00:00",
+  "sources_enabled": 36,
+  "sources_succeeded": 32,
+  "sources_failed": 4,
+  "new_candidates": 3,
+  "recovered_records": 98,
   "telegram_posts_sent": 0,
-  "alerts_pending": 0,
+  "alerts_pending": 3,
   "alerts_held_for_review": 638,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, SSLError: 29, HTTPError: 24, ConnectionError: 23, ReadTimeout: 3",
+  "failure_types": "ConnectTimeout: 105, SSLError: 27, HTTPError: 23, ConnectionError: 18, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -165,51 +165,11 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "cisf-recruitment",
-      "error_type": "ValueError"
-    },
-    {
-      "source_id": "coast-guard-home",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "coast-guard-recruitment",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "drdo-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "drdo-rac",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "epfindia",
       "error_type": "HTTPError"
     },
     {
       "source_id": "gail-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gate",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "goa-psc",
-      "error_type": "HTTPError"
-    },
-    {
-      "source_id": "gpsc",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gujarat-gsssb",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gujarat-ojas",
       "error_type": "ConnectionError"
     },
     {
@@ -221,20 +181,8 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "hpbose-results",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "hppsc",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "hpsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "hpssc",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ibps-calendar",
@@ -419,10 +367,6 @@
     {
       "source_id": "neet-pg-nbems",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "nid-dat",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "nios",
@@ -723,6 +667,38 @@
     {
       "source_id": "up-board",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "upsc-active-examinations",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-active-exams",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-cms-advertisements",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-exam-calendar",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-final-results",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-online-ora",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-recruitment",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-written-results-archive",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "upsssc",
