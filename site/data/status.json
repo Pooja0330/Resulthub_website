@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-19T23:14:53.134487+00:00",
-  "scan_started_at": "2026-12-19T23:11:14.421526+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "last_checked_at": "2026-12-19T23:17:03.145644+00:00",
+  "scan_started_at": "2026-12-19T23:00:41.487610+00:00",
+  "sources_enabled": 368,
+  "sources_succeeded": 209,
+  "sources_failed": 159,
   "new_candidates": 0,
-  "recovered_records": 87,
+  "recovered_records": 460,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, SSLError: 27, ConnectionError: 26, HTTPError: 22, ReadTimeout: 4",
+  "failure_types": "ConnectTimeout: 102, ConnectionError: 30, SSLError: 27, HTTPError: 21, ReadTimeout: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -87,6 +87,10 @@
     {
       "source_id": "assam-rifles",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "atma",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bel-careers",
@@ -219,6 +223,10 @@
     {
       "source_id": "gail-careers",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "gate",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "goa-psc",
@@ -421,6 +429,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "nagaland-psc",
+      "error_type": "ReadTimeout"
+    },
+    {
       "source_id": "naval-coastguard-jobs",
       "error_type": "SSLError"
     },
@@ -506,11 +518,11 @@
     },
     {
       "source_id": "rajasthan-university",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
-      "source_id": "ranchi-university",
-      "error_type": "TimeoutError"
+      "source_id": "rajeduboard",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "resultbharat-syllabus",
@@ -622,7 +634,7 @@
     },
     {
       "source_id": "rrc-ncr",
-      "error_type": "HTTPError"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "rrc-ner",
