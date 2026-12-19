@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-19T15:58:10.702321+00:00",
-  "scan_started_at": "2026-12-19T15:53:50.519363+00:00",
+  "last_checked_at": "2026-12-19T16:04:43.250279+00:00",
+  "scan_started_at": "2026-12-19T15:59:36.458136+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 66,
+  "recovered_records": 137,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 638,
@@ -181,6 +181,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "columbia-institute-pharmacy-raipur",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "drdo-careers",
       "error_type": "ConnectionError"
     },
@@ -207,10 +211,6 @@
     {
       "source_id": "gail-careers",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gate",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "goa-psc",
