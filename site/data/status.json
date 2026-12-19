@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-19T14:36:25.608614+00:00",
-  "scan_started_at": "2026-12-19T14:32:51.198725+00:00",
+  "last_checked_at": "2026-12-19T14:41:51.852987+00:00",
+  "scan_started_at": "2026-12-19T14:37:33.276269+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 121,
+  "recovered_records": 87,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 638,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, SSLError: 29, ConnectionError: 27, HTTPError: 24, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 99, SSLError: 29, ConnectionError: 27, HTTPError: 24, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -371,10 +371,6 @@
     {
       "source_id": "mat-aima",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "meghalaya-board",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "merchant-navy-imu",
