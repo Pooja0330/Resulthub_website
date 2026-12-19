@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-19T10:46:08.299191+00:00",
-  "scan_started_at": "2026-12-19T10:39:27.192029+00:00",
+  "last_checked_at": "2026-12-19T10:52:01.237206+00:00",
+  "scan_started_at": "2026-12-19T10:47:35.870844+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 101,
+  "recovered_records": 62,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 638,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 109, SSLError: 27, HTTPError: 24, ConnectionError: 21, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 101, SSLError: 27, HTTPError: 24, ConnectionError: 21, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -413,10 +413,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -707,38 +703,6 @@
     {
       "source_id": "up-board",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "upsc-active-examinations",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "upsc-active-exams",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "upsc-cms-advertisements",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "upsc-exam-calendar",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "upsc-final-results",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "upsc-online-ora",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "upsc-recruitment",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "upsc-written-results-archive",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "upsssc",
