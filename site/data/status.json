@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-19T10:22:31.872727+00:00",
-  "scan_started_at": "2026-12-19T10:20:04.096217+00:00",
+  "last_checked_at": "2026-12-19T10:26:26.424091+00:00",
+  "scan_started_at": "2026-12-19T10:23:57.625189+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 36,
-  "sources_failed": 34,
+  "sources_succeeded": 35,
+  "sources_failed": 35,
   "new_candidates": 0,
-  "recovered_records": 96,
+  "recovered_records": 78,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 638,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 115, SSLError: 28, ConnectionError: 24, HTTPError: 24, ReadTimeout: 3",
+  "failure_types": "ConnectTimeout: 116, SSLError: 28, ConnectionError: 24, HTTPError: 24, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -207,6 +207,10 @@
     {
       "source_id": "gail-careers",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "gate",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "goa-psc",
@@ -814,10 +818,6 @@
     },
     {
       "source_id": "westbengal-board-official",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "westbengal-psc",
       "error_type": "ConnectTimeout"
     }
   ],
