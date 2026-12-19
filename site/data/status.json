@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-19T14:20:10.860156+00:00",
-  "scan_started_at": "2026-12-19T14:13:04.501873+00:00",
+  "last_checked_at": "2026-12-19T14:24:40.984061+00:00",
+  "scan_started_at": "2026-12-19T14:21:27.667317+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 42,
-  "sources_failed": 28,
-  "new_candidates": 1,
-  "recovered_records": 74,
-  "telegram_posts_sent": 1,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
+  "new_candidates": 0,
+  "recovered_records": 78,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 638,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, SSLError: 29, ConnectionError: 28, HTTPError: 24, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 100, SSLError: 29, ConnectionError: 28, HTTPError: 24, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -47,6 +47,10 @@
     {
       "source_id": "andhra-university",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ap-cets",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-police",
@@ -85,10 +89,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "bceceb",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "bel-careers",
       "error_type": "SSLError"
     },
@@ -111,10 +111,6 @@
     {
       "source_id": "boi-recruitment",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "bpsc",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "bse-ap",
@@ -441,10 +437,6 @@
       "error_type": "TimeoutError"
     },
     {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -655,6 +647,10 @@
     {
       "source_id": "rrcb-central",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "sbi-careers",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "secl-careers",
