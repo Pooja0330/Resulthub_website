@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-19T06:11:21.478392+00:00",
-  "scan_started_at": "2026-12-19T05:45:32.020140+00:00",
-  "sources_enabled": 368,
-  "sources_succeeded": 214,
-  "sources_failed": 154,
+  "last_checked_at": "2026-12-19T06:15:48.860416+00:00",
+  "scan_started_at": "2026-12-19T06:11:30.465981+00:00",
+  "sources_enabled": 70,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 475,
+  "recovered_records": 121,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 638,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, SSLError: 28, ConnectionError: 25, HTTPError: 22, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 101, SSLError: 28, ConnectionError: 26, HTTPError: 22, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -47,10 +47,6 @@
     {
       "source_id": "andhra-university",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "ap-cets",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-police",
@@ -126,7 +122,7 @@
     },
     {
       "source_id": "bsf-recruitment",
-      "error_type": "HTTPError"
+      "error_type": "ValueError"
     },
     {
       "source_id": "bssc",
@@ -254,10 +250,6 @@
     },
     {
       "source_id": "ibps-calendar",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-recent-updates",
       "error_type": "SSLError"
     },
     {
@@ -437,16 +429,12 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
     {
       "source_id": "nvs",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "nvs-recruitment",
@@ -473,12 +461,20 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "osssc",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "patna-university",
       "error_type": "SSLError"
     },
     {
       "source_id": "pgimer",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "pondicherry-university-old-results",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "punjab-psc",
@@ -494,6 +490,10 @@
     },
     {
       "source_id": "rajasthan-rssb",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rajasthan-university",
       "error_type": "ConnectTimeout"
     },
     {
@@ -610,7 +610,7 @@
     },
     {
       "source_id": "rrc-ncr",
-      "error_type": "HTTPError"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "rrc-ner",
@@ -714,6 +714,10 @@
     },
     {
       "source_id": "uiic-recruitment",
+      "error_type": "HTTPError"
+    },
+    {
+      "source_id": "up-board",
       "error_type": "HTTPError"
     },
     {
