@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-19T02:37:44.061458+00:00",
-  "scan_started_at": "2026-12-19T02:34:13.929289+00:00",
+  "last_checked_at": "2026-12-19T02:42:06.563048+00:00",
+  "scan_started_at": "2026-12-19T02:39:16.817799+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 57,
+  "recovered_records": 135,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 638,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 102, SSLError: 29, ConnectionError: 26, HTTPError: 21, ValueError: 4",
+  "failure_types": "ConnectTimeout: 101, SSLError: 29, ConnectionError: 26, HTTPError: 21, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -179,10 +179,6 @@
     {
       "source_id": "coast-guard-recruitment",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "columbia-ciet-raipur",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "drdo-careers",
