@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-19T18:44:13.640218+00:00",
-  "scan_started_at": "2026-12-19T18:36:21.499364+00:00",
+  "last_checked_at": "2026-12-19T18:48:30.106084+00:00",
+  "scan_started_at": "2026-12-19T18:45:41.450883+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 41,
-  "sources_failed": 29,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 93,
+  "recovered_records": 48,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 638,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, SSLError: 27, ConnectionError: 26, HTTPError: 23, ReadTimeout: 6",
+  "failure_types": "ConnectTimeout: 100, SSLError: 27, ConnectionError: 26, HTTPError: 23, ReadTimeout: 7",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -135,6 +135,10 @@
     {
       "source_id": "bssc",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "btsc",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "cbse-previous-years-results",
@@ -442,10 +446,6 @@
     },
     {
       "source_id": "nta-data-public-notices",
-      "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
       "error_type": "TimeoutError"
     },
     {
