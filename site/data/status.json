@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-19T00:58:46.664055+00:00",
-  "scan_started_at": "2026-12-19T00:52:55.647236+00:00",
+  "last_checked_at": "2026-12-19T01:03:29.196505+00:00",
+  "scan_started_at": "2026-12-19T01:00:04.599433+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 89,
+  "recovered_records": 57,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 638,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, SSLError: 29, ConnectionError: 27, HTTPError: 21, ValueError: 4",
+  "failure_types": "ConnectTimeout: 101, SSLError: 29, ConnectionError: 26, HTTPError: 21, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -87,10 +87,6 @@
     {
       "source_id": "bel-careers",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "bharatresultfind-discovery",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "bihar-daroga",
