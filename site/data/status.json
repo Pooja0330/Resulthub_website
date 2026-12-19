@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-19T11:16:42.174201+00:00",
-  "scan_started_at": "2026-12-19T11:01:45.422782+00:00",
-  "sources_enabled": 368,
-  "sources_succeeded": 216,
-  "sources_failed": 152,
+  "last_checked_at": "2026-12-19T11:16:58.374940+00:00",
+  "scan_started_at": "2026-12-19T11:11:25.097960+00:00",
+  "sources_enabled": 70,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 463,
-  "telegram_posts_sent": 3,
+  "recovered_records": 92,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 638,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, SSLError: 29, ConnectionError: 26, HTTPError: 24, ValueError: 3",
+  "failure_types": "ConnectTimeout: 110, SSLError: 27, HTTPError: 23, ConnectionError: 21, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -101,6 +101,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "bob-careers",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "boi-recruitment",
       "error_type": "HTTPError"
     },
@@ -159,30 +163,6 @@
     {
       "source_id": "cisce-results",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "cisf-recruitment",
-      "error_type": "ValueError"
-    },
-    {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "coast-guard-home",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "coast-guard-recruitment",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "drdo-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "drdo-rac",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "du-exam-branch",
@@ -251,10 +231,6 @@
     {
       "source_id": "ibps-rrb",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-rrb-xv",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "indian-airforce-afcat",
@@ -339,6 +315,10 @@
     {
       "source_id": "kerala-board-official",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "kerala-university",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "kurukshetra-university",
@@ -430,7 +410,7 @@
     },
     {
       "source_id": "nvs",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "nvs-recruitment",
@@ -485,8 +465,8 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "rajasthan-university",
-      "error_type": "ConnectionError"
+      "source_id": "ranchi-university",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "resultbharat-syllabus",
@@ -641,7 +621,15 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "ssb-recruitment",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "ssc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ssc-northern-region-whats-new",
       "error_type": "ConnectTimeout"
     },
     {
@@ -707,6 +695,38 @@
     {
       "source_id": "up-board",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "upsc-active-examinations",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-active-exams",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-cms-advertisements",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-exam-calendar",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-final-results",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-online-ora",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-recruitment",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "upsc-written-results-archive",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "upsssc",
