@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-19T16:18:44.983433+00:00",
-  "scan_started_at": "2026-12-19T16:13:46.188562+00:00",
+  "last_checked_at": "2026-12-19T16:22:47.808091+00:00",
+  "scan_started_at": "2026-12-19T16:20:10.650937+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 105,
+  "recovered_records": 141,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 638,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, SSLError: 30, ConnectionError: 25, HTTPError: 23, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 100, ConnectionError: 26, SSLError: 26, HTTPError: 24, ReadTimeout: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -47,6 +47,10 @@
     {
       "source_id": "andhra-university",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ap-cets",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-police",
@@ -181,10 +185,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "columbia-institute-pharmacy-raipur",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "drdo-careers",
       "error_type": "ConnectionError"
     },
@@ -242,7 +242,7 @@
     },
     {
       "source_id": "hppsc",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "hpsc",
@@ -257,8 +257,8 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-recent-updates",
-      "error_type": "SSLError"
+      "source_id": "ibps-recruitment",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "ibps-rrb",
@@ -295,6 +295,10 @@
     {
       "source_id": "indian-navy-jobs",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "indiapost-recruitment",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "itbp-recruitment",
@@ -437,10 +441,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "nta-data-public-notices",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -466,14 +466,6 @@
     },
     {
       "source_id": "osmania-university",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "ossc",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "osssc",
       "error_type": "SSLError"
     },
     {
@@ -507,10 +499,6 @@
     {
       "source_id": "rajasthan-university",
       "error_type": "ReadTimeout"
-    },
-    {
-      "source_id": "ranchi-university",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "resultbharat-syllabus",
