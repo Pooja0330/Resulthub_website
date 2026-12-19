@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-19T20:06:28.013958+00:00",
-  "scan_started_at": "2026-12-19T19:49:57.762426+00:00",
-  "sources_enabled": 368,
-  "sources_succeeded": 216,
-  "sources_failed": 152,
+  "last_checked_at": "2026-12-19T20:12:51.278002+00:00",
+  "scan_started_at": "2026-12-19T20:05:56.884862+00:00",
+  "sources_enabled": 70,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 499,
+  "recovered_records": 106,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, SSLError: 27, ConnectionError: 24, HTTPError: 21, ReadTimeout: 5",
+  "failure_types": "ConnectTimeout: 103, SSLError: 27, ConnectionError: 26, HTTPError: 23, ReadTimeout: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -126,7 +126,7 @@
     },
     {
       "source_id": "bsf-recruitment",
-      "error_type": "ValueError"
+      "error_type": "HTTPError"
     },
     {
       "source_id": "bssc",
@@ -173,12 +173,20 @@
       "error_type": "ValueError"
     },
     {
+      "source_id": "coal-india-careers",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "coast-guard-home",
       "error_type": "SSLError"
     },
     {
       "source_id": "coast-guard-recruitment",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "columbia-ciet-raipur",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "drdo-careers",
@@ -207,10 +215,6 @@
     {
       "source_id": "gail-careers",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gate",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "goa-psc",
@@ -341,6 +345,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "kashmir-university",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "kerala-board-official",
       "error_type": "ConnectTimeout"
     },
@@ -373,8 +381,12 @@
       "error_type": "ReadTimeout"
     },
     {
+      "source_id": "mat-aima",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "meghalaya-psc",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "merchant-navy-imu",
@@ -401,12 +413,12 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "nabard",
+      "source_id": "mumbai-university",
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "nagaland-psc",
-      "error_type": "ReadTimeout"
+      "source_id": "nabard",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "naval-coastguard-jobs",
@@ -431,6 +443,10 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
@@ -474,7 +490,7 @@
     },
     {
       "source_id": "pondicherry-university-old-results",
-      "error_type": "HTTPError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "punjab-psc",
@@ -495,6 +511,10 @@
     {
       "source_id": "rajasthan-university",
       "error_type": "ReadTimeout"
+    },
+    {
+      "source_id": "ranchi-university",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "resultbharat-syllabus",
@@ -669,6 +689,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "tnea",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "tnmrbrecruit",
       "error_type": "ConnectTimeout"
     },
@@ -699,6 +723,10 @@
     {
       "source_id": "ts-eapcet",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "tspsc",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "uiic-recruitment",
