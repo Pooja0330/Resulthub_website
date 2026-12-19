@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-19T09:54:01.071360+00:00",
-  "scan_started_at": "2026-12-19T09:50:39.455184+00:00",
+  "last_checked_at": "2026-12-19T09:59:06.155551+00:00",
+  "scan_started_at": "2026-12-19T09:55:31.202653+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 40,
-  "sources_failed": 30,
+  "sources_succeeded": 41,
+  "sources_failed": 29,
   "new_candidates": 0,
-  "recovered_records": 114,
+  "recovered_records": 74,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 638,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, SSLError: 28, HTTPError: 26, ConnectionError: 21, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 102, SSLError: 28, HTTPError: 26, ConnectionError: 21, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -369,6 +369,10 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "meghalaya-board",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "merchant-navy-imu",
       "error_type": "SSLError"
     },
@@ -399,6 +403,10 @@
     {
       "source_id": "nabard",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "nagaland-psc",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "naval-coastguard-jobs",
