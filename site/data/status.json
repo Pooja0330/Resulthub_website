@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-19T08:34:03.769452+00:00",
-  "scan_started_at": "2026-12-19T08:31:07.376941+00:00",
+  "last_checked_at": "2026-12-19T08:39:06.404531+00:00",
+  "scan_started_at": "2026-12-19T08:35:23.812204+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 34,
-  "sources_failed": 36,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
   "new_candidates": 0,
-  "recovered_records": 100,
-  "telegram_posts_sent": 3,
+  "recovered_records": 76,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 638,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, SSLError: 27, HTTPError: 25, ConnectionError: 24, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 100, SSLError: 28, ConnectionError: 24, HTTPError: 23, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -225,12 +225,20 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "hpsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "hpssc",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "ibps-calendar",
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-recruitment",
-      "error_type": "HTTPError"
+      "source_id": "ibps-recent-updates",
+      "error_type": "SSLError"
     },
     {
       "source_id": "ibps-rrb",
@@ -471,10 +479,6 @@
     {
       "source_id": "ranchi-university",
       "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "rbi-opportunities",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "resultbharat-syllabus",
