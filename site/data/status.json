@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-19T14:06:04.117110+00:00",
-  "scan_started_at": "2026-12-19T14:02:07.881368+00:00",
+  "last_checked_at": "2026-12-19T14:11:36.648438+00:00",
+  "scan_started_at": "2026-12-19T14:07:29.789358+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 41,
-  "sources_failed": 29,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
   "new_candidates": 0,
-  "recovered_records": 65,
+  "recovered_records": 132,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 638,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, ConnectionError: 30, SSLError: 28, HTTPError: 24, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 100, SSLError: 29, ConnectionError: 27, HTTPError: 24, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -97,10 +97,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "bihar-police",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "bihar-state-health-society-results-archive",
       "error_type": "SSLError"
     },
@@ -138,11 +134,7 @@
     },
     {
       "source_id": "bssc",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "btsc",
-      "error_type": "ConnectionError"
+      "error_type": "SSLError"
     },
     {
       "source_id": "cbse-previous-years-results",
@@ -223,10 +215,6 @@
     {
       "source_id": "gail-careers",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gate",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "goa-psc",
