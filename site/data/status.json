@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-20T23:11:31.103337+00:00",
-  "scan_started_at": "2026-12-20T23:07:49.764849+00:00",
+  "last_checked_at": "2026-12-20T23:15:26.827266+00:00",
+  "scan_started_at": "2026-12-20T23:12:40.908317+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 57,
+  "recovered_records": 110,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, SSLError: 27, ConnectionError: 26, HTTPError: 24, ReadTimeout: 4",
+  "failure_types": "ConnectTimeout: 100, SSLError: 27, ConnectionError: 26, HTTPError: 24, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -107,10 +107,6 @@
     {
       "source_id": "boi-recruitment",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "bpsc",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bse-ap",
