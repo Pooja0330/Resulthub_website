@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-20T13:21:48.477801+00:00",
-  "scan_started_at": "2026-12-20T13:18:07.022768+00:00",
+  "last_checked_at": "2026-12-20T13:25:55.113059+00:00",
+  "scan_started_at": "2026-12-20T13:23:18.130822+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 44,
   "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 78,
+  "recovered_records": 92,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, ConnectionError: 29, SSLError: 28, HTTPError: 24, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 100, ConnectionError: 29, SSLError: 28, HTTPError: 25, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -393,10 +393,6 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "meghalaya-board",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "meghalaya-psc",
       "error_type": "ConnectTimeout"
     },
@@ -519,6 +515,10 @@
     {
       "source_id": "ranchi-university",
       "error_type": "TimeoutError"
+    },
+    {
+      "source_id": "rbi-opportunities",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "resultbharat-syllabus",
