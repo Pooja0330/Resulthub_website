@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-20T21:07:25.540796+00:00",
-  "scan_started_at": "2026-12-20T21:04:08.722404+00:00",
+  "last_checked_at": "2026-12-20T21:12:26.963322+00:00",
+  "scan_started_at": "2026-12-20T21:08:45.202179+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 87,
+  "recovered_records": 56,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, SSLError: 27, ConnectionError: 25, HTTPError: 21, ReadTimeout: 5",
+  "failure_types": "ConnectTimeout: 100, SSLError: 27, ConnectionError: 25, HTTPError: 21, ReadTimeout: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -90,10 +90,6 @@
     },
     {
       "source_id": "bihar-daroga",
-      "error_type": "ReadTimeout"
-    },
-    {
-      "source_id": "bihar-police",
       "error_type": "ReadTimeout"
     },
     {
