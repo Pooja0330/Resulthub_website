@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-20T19:09:20.698522+00:00",
-  "scan_started_at": "2026-12-20T19:03:50.950255+00:00",
+  "last_checked_at": "2026-12-20T19:16:39.634715+00:00",
+  "scan_started_at": "2026-12-20T19:10:46.754719+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 111,
+  "recovered_records": 116,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, SSLError: 27, ConnectionError: 26, HTTPError: 24, ReadTimeout: 4",
+  "failure_types": "ConnectTimeout: 100, ConnectionError: 26, SSLError: 26, HTTPError: 20, ReadTimeout: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -50,7 +50,7 @@
     },
     {
       "source_id": "ap-police",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ap-psc",
@@ -85,12 +85,20 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "atma",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "bel-careers",
       "error_type": "SSLError"
     },
     {
+      "source_id": "bharatresultfind-discovery",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "bihar-daroga",
-      "error_type": "SSLError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bihar-state-health-society-results-archive",
@@ -122,7 +130,7 @@
     },
     {
       "source_id": "bsf-recruitment",
-      "error_type": "HTTPError"
+      "error_type": "ValueError"
     },
     {
       "source_id": "bssc",
@@ -169,10 +177,6 @@
       "error_type": "ValueError"
     },
     {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "coast-guard-home",
       "error_type": "SSLError"
     },
@@ -209,6 +213,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "gate",
+      "error_type": "ReadTimeout"
+    },
+    {
       "source_id": "goa-psc",
       "error_type": "HTTPError"
     },
@@ -238,7 +246,7 @@
     },
     {
       "source_id": "hppsc",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "hpsc",
@@ -345,10 +353,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "kerala-university",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "kurukshetra-university",
       "error_type": "HTTPError"
     },
@@ -377,10 +381,6 @@
       "error_type": "ReadTimeout"
     },
     {
-      "source_id": "mat-aima",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "merchant-navy-imu",
       "error_type": "SSLError"
     },
@@ -402,10 +402,6 @@
     },
     {
       "source_id": "mppsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "mumbai-university",
       "error_type": "ConnectTimeout"
     },
     {
@@ -433,10 +429,6 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "nift-admissions",
-      "error_type": "ReadTimeout"
-    },
-    {
       "source_id": "nios",
       "error_type": "ConnectTimeout"
     },
@@ -450,7 +442,7 @@
     },
     {
       "source_id": "nvs",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "nvs-recruitment",
@@ -618,7 +610,7 @@
     },
     {
       "source_id": "rrc-ncr",
-      "error_type": "HTTPError"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "rrc-ner",
@@ -681,10 +673,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "tnea",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "tnmrbrecruit",
       "error_type": "ConnectTimeout"
     },
@@ -715,10 +703,6 @@
     {
       "source_id": "ts-eapcet",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "tspsc",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "uiic-recruitment",
