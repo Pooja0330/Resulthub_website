@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-20T02:06:39.010474+00:00",
-  "scan_started_at": "2026-12-20T02:03:09.932433+00:00",
+  "last_checked_at": "2026-12-20T02:10:58.639056+00:00",
+  "scan_started_at": "2026-12-20T02:08:09.001206+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
   "new_candidates": 0,
-  "recovered_records": 57,
+  "recovered_records": 93,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, ConnectionError: 28, SSLError: 27, HTTPError: 21, ValueError: 4",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 28, SSLError: 27, HTTPError: 22, ReadTimeout: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -95,6 +95,10 @@
     {
       "source_id": "bihar-daroga",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "bihar-police",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bihar-state-health-society-results-archive",
@@ -211,6 +215,10 @@
     {
       "source_id": "gail-careers",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "gate",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "goa-psc",
@@ -503,6 +511,10 @@
     {
       "source_id": "ranchi-university",
       "error_type": "TimeoutError"
+    },
+    {
+      "source_id": "rbi-opportunities",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "resultbharat-syllabus",
