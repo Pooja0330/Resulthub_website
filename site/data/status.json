@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-20T21:40:51.561609+00:00",
-  "scan_started_at": "2026-12-20T21:38:02.704936+00:00",
+  "last_checked_at": "2026-12-20T21:50:10.040806+00:00",
+  "scan_started_at": "2026-12-20T21:42:15.662369+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
   "new_candidates": 0,
-  "recovered_records": 89,
+  "recovered_records": 107,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, SSLError: 26, ConnectionError: 25, HTTPError: 21, ReadTimeout: 5",
+  "failure_types": "ConnectTimeout: 101, SSLError: 26, ConnectionError: 25, HTTPError: 21, TimeoutError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -341,6 +341,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "kerala-university",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "kurukshetra-university",
       "error_type": "HTTPError"
     },
@@ -373,8 +377,8 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "meghalaya-psc",
-      "error_type": "ReadTimeout"
+      "source_id": "meghalaya-board",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "merchant-navy-imu",
@@ -434,6 +438,10 @@
     },
     {
       "source_id": "nta-data-public-notices",
+      "error_type": "TimeoutError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
       "error_type": "TimeoutError"
     },
     {
