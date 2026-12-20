@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-20T07:01:38.464199+00:00",
-  "scan_started_at": "2026-12-20T06:53:41.102062+00:00",
+  "last_checked_at": "2026-12-20T07:06:02.040493+00:00",
+  "scan_started_at": "2026-12-20T07:02:59.626871+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 101,
+  "recovered_records": 59,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, ConnectionError: 29, SSLError: 26, HTTPError: 24, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 98, ConnectionError: 29, SSLError: 26, HTTPError: 24, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -434,10 +434,6 @@
     },
     {
       "source_id": "nta-data-public-notices",
-      "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
       "error_type": "TimeoutError"
     },
     {
