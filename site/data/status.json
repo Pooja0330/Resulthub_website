@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-20T17:16:01.606515+00:00",
-  "scan_started_at": "2026-12-20T17:12:14.080789+00:00",
+  "last_checked_at": "2026-12-20T17:20:20.031796+00:00",
+  "scan_started_at": "2026-12-20T17:17:20.887706+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 121,
+  "recovered_records": 88,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, ConnectionError: 27, SSLError: 27, HTTPError: 24, TimeoutError: 5",
+  "failure_types": "ConnectTimeout: 100, ConnectionError: 27, SSLError: 27, HTTPError: 24, TimeoutError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -379,10 +379,6 @@
     {
       "source_id": "mat-aima",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "meghalaya-board",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "meghalaya-psc",
