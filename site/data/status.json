@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-20T19:02:33.480327+00:00",
-  "scan_started_at": "2026-12-20T18:58:57.372758+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
+  "last_checked_at": "2026-12-20T19:06:24.196440+00:00",
+  "scan_started_at": "2026-12-20T18:50:47.742175+00:00",
+  "sources_enabled": 368,
+  "sources_succeeded": 213,
+  "sources_failed": 155,
   "new_candidates": 0,
-  "recovered_records": 85,
+  "recovered_records": 474,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, ConnectionError: 27, SSLError: 27, HTTPError: 24, ReadTimeout: 4",
+  "failure_types": "ConnectTimeout: 99, ConnectionError: 26, SSLError: 26, HTTPError: 21, ReadTimeout: 7",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -50,7 +50,7 @@
     },
     {
       "source_id": "ap-police",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ap-psc",
@@ -85,12 +85,20 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "atma",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "bel-careers",
       "error_type": "SSLError"
     },
     {
+      "source_id": "bharatresultfind-discovery",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "bihar-daroga",
-      "error_type": "SSLError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bihar-state-health-society-results-archive",
@@ -122,11 +130,15 @@
     },
     {
       "source_id": "bsf-recruitment",
-      "error_type": "HTTPError"
+      "error_type": "ValueError"
     },
     {
       "source_id": "bssc",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "btsc",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "cbse-previous-years-results",
@@ -169,10 +181,6 @@
       "error_type": "ValueError"
     },
     {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "coast-guard-home",
       "error_type": "SSLError"
     },
@@ -209,6 +217,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "gate",
+      "error_type": "ReadTimeout"
+    },
+    {
       "source_id": "goa-psc",
       "error_type": "HTTPError"
     },
@@ -238,7 +250,7 @@
     },
     {
       "source_id": "hppsc",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "hpsc",
@@ -337,16 +349,8 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "kashmir-university",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "kerala-board-official",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "kerala-university",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "kurukshetra-university",
@@ -377,8 +381,8 @@
       "error_type": "ReadTimeout"
     },
     {
-      "source_id": "mat-aima",
-      "error_type": "HTTPError"
+      "source_id": "meghalaya-psc",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "merchant-navy-imu",
@@ -405,16 +409,8 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "mumbai-university",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "nabard",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "nagaland-psc",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "naval-coastguard-jobs",
@@ -450,7 +446,7 @@
     },
     {
       "source_id": "nvs",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "nvs-recruitment",
@@ -462,10 +458,6 @@
     },
     {
       "source_id": "odisha-results",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "ongc-recruitment",
       "error_type": "ConnectionError"
     },
     {
@@ -511,6 +503,10 @@
     {
       "source_id": "ranchi-university",
       "error_type": "TimeoutError"
+    },
+    {
+      "source_id": "rbi-opportunities",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "resultbharat-syllabus",
@@ -622,7 +618,7 @@
     },
     {
       "source_id": "rrc-ncr",
-      "error_type": "HTTPError"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "rrc-ner",
@@ -685,10 +681,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "tnea",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "tnmrbrecruit",
       "error_type": "ConnectTimeout"
     },
@@ -719,10 +711,6 @@
     {
       "source_id": "ts-eapcet",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "tspsc",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "uiic-recruitment",
