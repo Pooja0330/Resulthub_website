@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-20T15:30:43.976696+00:00",
-  "scan_started_at": "2026-12-20T15:27:51.342151+00:00",
+  "last_checked_at": "2026-12-20T15:35:03.729340+00:00",
+  "scan_started_at": "2026-12-20T15:32:18.634240+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 41,
-  "sources_failed": 29,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
   "new_candidates": 0,
-  "recovered_records": 80,
+  "recovered_records": 91,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, ConnectionError: 27, SSLError: 27, HTTPError: 25, ReadTimeout: 7",
+  "failure_types": "ConnectTimeout: 100, ConnectionError: 27, SSLError: 27, HTTPError: 25, ReadTimeout: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -95,10 +95,6 @@
     {
       "source_id": "bihar-daroga",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "bihar-police",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bihar-state-health-society-results-archive",
@@ -233,6 +229,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "gseb",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "gujarat-gsssb",
       "error_type": "ConnectionError"
     },
@@ -303,10 +303,6 @@
     {
       "source_id": "indian-navy-jobs",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "indiapost-gds",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "irdai-careers",
