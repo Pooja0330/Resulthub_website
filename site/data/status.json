@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-20T10:20:32.400968+00:00",
-  "scan_started_at": "2026-12-20T10:15:11.967801+00:00",
+  "last_checked_at": "2026-12-20T10:24:43.084409+00:00",
+  "scan_started_at": "2026-12-20T10:21:50.224232+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
+  "sources_succeeded": 37,
+  "sources_failed": 33,
   "new_candidates": 0,
-  "recovered_records": 116,
-  "telegram_posts_sent": 0,
+  "recovered_records": 95,
+  "telegram_posts_sent": 3,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, SSLError: 26, ConnectionError: 25, HTTPError: 23, ReadTimeout: 2",
+  "failure_types": "ConnectTimeout: 96, SSLError: 26, ConnectionError: 25, HTTPError: 24, ReadTimeout: 2",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -169,20 +169,8 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "du-exam-branch",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "du-exam-results-archive",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "epfindia",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "esic-recruitment",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "gail-careers",
@@ -235,6 +223,10 @@
     {
       "source_id": "ibps-rrb",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-rrb-xv",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "indian-airforce-afcat",
