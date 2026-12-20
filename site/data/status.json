@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-20T17:27:59.825780+00:00",
-  "scan_started_at": "2026-12-20T17:21:42.216905+00:00",
+  "last_checked_at": "2026-12-20T17:35:48.303832+00:00",
+  "scan_started_at": "2026-12-20T17:29:16.249451+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 43,
   "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 113,
+  "recovered_records": 90,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, ConnectionError: 27, SSLError: 27, HTTPError: 24, TimeoutError: 6",
+  "failure_types": "ConnectTimeout: 99, ConnectionError: 27, SSLError: 27, HTTPError: 24, ReadTimeout: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -617,10 +617,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "rrc-eastern",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "rrc-ecr",
       "error_type": "ConnectTimeout"
     },
@@ -645,10 +641,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "rrc-ser",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "rrc-south-central",
       "error_type": "ConnectTimeout"
     },
@@ -658,10 +650,6 @@
     },
     {
       "source_id": "rrcb-central",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "sambalpur-university",
       "error_type": "ConnectTimeout"
     },
     {
