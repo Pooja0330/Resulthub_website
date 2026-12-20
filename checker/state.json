@@ -39720,51 +39720,50 @@
       "telegram_sent_at": "2026-12-20T10:24:42.940729+00:00"
     }
   },
-  "last_run": "2026-12-20T19:29:07.069425+00:00",
+  "last_run": "2026-12-20T19:34:33.697899+00:00",
   "source_health": {
     "jeemain": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "last_ok_at": "2026-12-20T19:29:07.069425+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "ugcnet": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "last_ok_at": "2026-12-20T19:29:07.069425+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "gate": {
-      "status": "failed",
+      "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "fail_streak": 1,
-      "last_ok_at": "2026-12-20T18:44:26.813310+00:00",
-      "error": "ReadTimeout: HTTPSConnectionPool(host='iitg.ac.in', port=443): Read timed out. (read timeout=12)"
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
+      "new_candidates": 0
     },
     "ibps": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "last_ok_at": "2026-12-20T19:29:07.069425+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "rbi-opportunities": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "last_ok_at": "2026-12-20T19:29:07.069425+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "rrb-bbs": {
       "status": "failed",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "fail_streak": 3328,
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "fail_streak": 3329,
       "last_ok_at": "",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='rrbbbs.gov.in', port=443): Max retries exceeded with url: /results.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='rrbbbs.gov.in', port=443) at 0x7fd584315af0>, 'Co"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='rrbbbs.gov.in', port=443): Max retries exceeded with url: /results.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='rrbbbs.gov.in', port=443) at 0x7fc998bcfd10>, 'Co"
     },
     "cisce": {
       "status": "failed",
@@ -39774,24 +39773,24 @@
     "neet": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "last_ok_at": "2026-12-20T19:29:07.069425+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "cuet": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "last_ok_at": "2026-12-20T19:29:07.069425+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "ssc": {
       "status": "failed",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "fail_streak": 808,
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "fail_streak": 809,
       "last_ok_at": "2026-12-17T12:21:55.967072+00:00",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='ssc.gov.in', port=443): Max retries exceeded with url: /?pfrom=news (Caused by ConnectTimeoutError(<HTTPSConnection(host='ssc.gov.in', port=443) at 0x7fd584316510>, 'Connecti"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='ssc.gov.in', port=443): Max retries exceeded with url: /?pfrom=news (Caused by ConnectTimeoutError(<HTTPSConnection(host='ssc.gov.in', port=443) at 0x7fc998bcce90>, 'Connecti"
     },
     "cbse": {
       "status": "ok",
@@ -39803,22 +39802,22 @@
     "nta": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "last_ok_at": "2026-12-20T19:29:07.069425+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "sbi-careers": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "last_ok_at": "2026-12-20T19:29:07.069425+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "mpbse": {
       "status": "failed",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "fail_streak": 1586,
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "fail_streak": 1587,
       "last_ok_at": "2026-12-13T13:04:43.059722+00:00",
       "error": "SSLError: HTTPSConnectionPool(host='mpbse.nic.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable"
     },
@@ -39847,8 +39846,8 @@
     "gseb": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "odisha-board": {
@@ -39861,24 +39860,24 @@
     "upsc": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "last_ok_at": "2026-12-20T19:29:07.069425+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "upsc-results": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "last_ok_at": "2026-12-20T19:29:07.069425+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "rrb-sec": {
       "status": "failed",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "fail_streak": 3331,
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "fail_streak": 3332,
       "last_ok_at": "",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='rrbsecunderabad.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rrbsecunderabad.gov.in', port=443) at 0x7fd58431621"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='rrbsecunderabad.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rrbsecunderabad.gov.in', port=443) at 0x7fc998a9125"
     },
     "nios": {
       "status": "failed",
@@ -39891,10 +39890,10 @@
     "cgbse": {
       "status": "failed",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "fail_streak": 1017,
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "fail_streak": 1018,
       "last_ok_at": "2026-12-16T08:10:06.941386+00:00",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='cgbse.nic.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='cgbse.nic.in', port=443) at 0x7fd5843154f0>, 'Connection to c"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='cgbse.nic.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='cgbse.nic.in', port=443) at 0x7fc998bcd820>, 'Connection to c"
     },
     "up-board": {
       "status": "failed",
@@ -39907,8 +39906,8 @@
     "haryana-board": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "punjab-board": {
@@ -39959,8 +39958,8 @@
     "bseb": {
       "status": "failed",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "fail_streak": 3346,
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "fail_streak": 3347,
       "last_ok_at": "",
       "error": "ReadTimeout: HTTPSConnectionPool(host='biharboardonline.bihar.gov.in', port=443): Read timed out. (read timeout=12)"
     },
@@ -39997,10 +39996,10 @@
     "upsssc": {
       "status": "failed",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "fail_streak": 3330,
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "fail_streak": 3331,
       "last_ok_at": "",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='upsssc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='upsssc.gov.in', port=443) at 0x7fd584856750>, 'Connection to"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='upsssc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='upsssc.gov.in', port=443) at 0x7fc998b87170>, 'Connection to"
     },
     "tspsc": {
       "status": "failed",
@@ -40013,18 +40012,18 @@
     "mppsc": {
       "status": "failed",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "fail_streak": 2001,
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "fail_streak": 2002,
       "last_ok_at": "2026-12-08T10:24:44.677336+00:00",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='mppsc.mp.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='mppsc.mp.gov.in', port=443) at 0x7fd584854e90>, 'Connectio"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='mppsc.mp.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='mppsc.mp.gov.in', port=443) at 0x7fc998b87bc0>, 'Connectio"
     },
     "cgpsc": {
       "status": "failed",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "fail_streak": 1017,
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "fail_streak": 1018,
       "last_ok_at": "2026-12-16T08:10:06.941386+00:00",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='psc.cg.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='psc.cg.gov.in', port=443) at 0x7fd584857380>, 'Connection to"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='psc.cg.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='psc.cg.gov.in', port=443) at 0x7fc998b868d0>, 'Connection to"
     },
     "rpsc": {
       "status": "failed",
@@ -40101,8 +40100,8 @@
     "uppsc": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "last_ok_at": "2026-12-20T19:29:07.069425+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "nta-ugcnet": {
@@ -40189,8 +40188,8 @@
     "rrb-allahabad": {
       "status": "failed",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "fail_streak": 3327,
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "fail_streak": 3328,
       "last_ok_at": "",
       "error": "SSLError: HTTPSConnectionPool(host='rrbald.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certi"
     },
@@ -40204,26 +40203,26 @@
     "rrb-bilaspur": {
       "status": "failed",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "fail_streak": 3328,
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "fail_streak": 3329,
       "last_ok_at": "",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='rrbbilaspur.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rrbbilaspur.gov.in', port=443) at 0x7fd588ab1b50>, 'Con"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='rrbbilaspur.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rrbbilaspur.gov.in', port=443) at 0x7fc998b84200>, 'Con"
     },
     "rrb-ahmedabad": {
       "status": "failed",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "fail_streak": 3327,
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "fail_streak": 3328,
       "last_ok_at": "",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='rrbahmedabad.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rrbahmedabad.gov.in', port=443) at 0x7fd55084ac60>, 'C"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='rrbahmedabad.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rrbahmedabad.gov.in', port=443) at 0x7fc96434eb70>, 'C"
     },
     "rrb-bangalore": {
       "status": "failed",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "fail_streak": 3328,
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "fail_streak": 3329,
       "last_ok_at": "",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='rrbbnc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rrbbnc.gov.in', port=443) at 0x7fd588ab1250>, 'Connection to"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='rrbbnc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rrbbnc.gov.in', port=443) at 0x7fc998b849b0>, 'Connection to"
     },
     "niacl": {
       "status": "ok",
@@ -40235,26 +40234,26 @@
     "rrb-ajmer": {
       "status": "failed",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "fail_streak": 3327,
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "fail_streak": 3328,
       "last_ok_at": "",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='rrbajmer.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rrbajmer.gov.in', port=443) at 0x7fd57454cf20>, 'Connectio"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='rrbajmer.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rrbajmer.gov.in', port=443) at 0x7fc998b84980>, 'Connectio"
     },
     "rrb-bhopal": {
       "status": "failed",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "fail_streak": 3328,
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "fail_streak": 3329,
       "last_ok_at": "",
       "error": "ConnectionError: HTTPSConnectionPool(host='rrbbhopal.gov.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='rrbbhopal.gov.in', port=443): Failed to resolve 'rrbbhopa"
     },
     "rrb-mumbai": {
       "status": "failed",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "fail_streak": 3331,
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "fail_streak": 3332,
       "last_ok_at": "",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='rrbmumbai.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rrbmumbai.gov.in', port=443) at 0x7fd550d0d040>, 'Connect"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='rrbmumbai.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rrbmumbai.gov.in', port=443) at 0x7fc9647028a0>, 'Connect"
     },
     "nvs": {
       "status": "failed",
@@ -40275,24 +40274,24 @@
     "rrb-chennai": {
       "status": "failed",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "fail_streak": 3332,
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "fail_streak": 3333,
       "last_ok_at": "",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='rrbchennai.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rrbchennai.gov.in', port=443) at 0x7fd5501c3bf0>, 'Conne"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='rrbchennai.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rrbchennai.gov.in', port=443) at 0x7fc9648ca030>, 'Conne"
     },
     "rrb-gorakhpur": {
       "status": "failed",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "fail_streak": 3332,
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "fail_streak": 3333,
       "last_ok_at": "",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='rrbgkp.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rrbgkp.gov.in', port=443) at 0x7fd588adc080>, 'Connection to"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='rrbgkp.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rrbgkp.gov.in', port=443) at 0x7fc998b6f950>, 'Connection to"
     },
     "rrb-ranchi": {
       "status": "failed",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "fail_streak": 3331,
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "fail_streak": 3332,
       "last_ok_at": "",
       "error": "SSLError: HTTPSConnectionPool(host='rrbranchi.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: ce"
     },
@@ -40313,10 +40312,10 @@
     "rrb-guwahati": {
       "status": "failed",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "fail_streak": 3332,
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "fail_streak": 3333,
       "last_ok_at": "",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='rrbguwahati.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rrbguwahati.gov.in', port=443) at 0x7fd57450f350>, 'Con"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='rrbguwahati.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rrbguwahati.gov.in', port=443) at 0x7fc9a8232870>, 'Con"
     },
     "rrb-jammu": {
       "status": "failed",
@@ -40337,10 +40336,10 @@
     "rrb-kolkata": {
       "status": "failed",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "fail_streak": 3332,
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "fail_streak": 3333,
       "last_ok_at": "",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='rrbkolkata.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rrbkolkata.gov.in', port=443) at 0x7fd540ed2060>, 'Conne"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='rrbkolkata.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rrbkolkata.gov.in', port=443) at 0x7fc95799bfb0>, 'Conne"
     },
     "rrb-malabar": {
       "status": "failed",
@@ -40368,10 +40367,10 @@
     "rrb-patna": {
       "status": "failed",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "fail_streak": 3331,
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "fail_streak": 3332,
       "last_ok_at": "",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='rrbpatna.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rrbpatna.gov.in', port=443) at 0x7fd56052fb30>, 'Connectio"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='rrbpatna.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rrbpatna.gov.in', port=443) at 0x7fc984cf8650>, 'Connectio"
     },
     "rrc-eastern": {
       "status": "ok",
@@ -40454,8 +40453,8 @@
     "bssc": {
       "status": "failed",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "fail_streak": 1017,
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "fail_streak": 1018,
       "last_ok_at": "2026-12-16T08:10:06.941386+00:00",
       "error": "SSLError: HTTPSConnectionPool(host='bssc.bihar.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: u"
     },
@@ -40478,8 +40477,8 @@
     "hssc": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "hpssc": {
@@ -40527,8 +40526,8 @@
     "btsc": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "last_ok_at": "2026-12-20T19:29:07.069425+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "uttarakhand-psc": {
@@ -40563,23 +40562,23 @@
     "mpesb": {
       "status": "failed",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "fail_streak": 3336,
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "fail_streak": 3337,
       "last_ok_at": "",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='esb.mp.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='esb.mp.gov.in', port=443) at 0x7fd550b2fd10>, 'Connection to"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='esb.mp.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='esb.mp.gov.in', port=443) at 0x7fc964415430>, 'Connection to"
     },
     "dsssb": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "bihar-police": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "last_ok_at": "2026-12-20T19:29:07.069425+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "bihar-daroga": {
@@ -40699,10 +40698,10 @@
     "vyapam-cg": {
       "status": "failed",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "fail_streak": 3329,
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "fail_streak": 3330,
       "last_ok_at": "",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='vyapam.cgstate.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='vyapam.cgstate.gov.in', port=443) at 0x7fd57411e990>"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='vyapam.cgstate.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='vyapam.cgstate.gov.in', port=443) at 0x7fc957f9c140>"
     },
     "cg-vyapam": {
       "status": "failed",
@@ -40861,15 +40860,15 @@
     "du": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "icai": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "odisha-results": {
@@ -40957,8 +40956,8 @@
     "fci-recruitment": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "aiims-exams": {
@@ -41231,8 +41230,8 @@
     "goa-board": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "maharashtra-board-official": {
@@ -41309,16 +41308,17 @@
     "ibps-recent-updates": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "ibps-po-mt": {
-      "status": "ok",
+      "status": "failed",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "fail_streak": 1,
       "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
-      "new_candidates": 0
+      "error": "SSLError: HTTPSConnectionPool(host='ibps.in', port=443): Max retries exceeded with url: /index.php/management-trainees-xvi/ (Caused by SSLError(SSLError(1, '[SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:"
     },
     "sbi-current-openings": {
       "status": "ok",
@@ -41337,8 +41337,8 @@
     "goa-government": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "chandigarh-administration": {
@@ -41352,8 +41352,8 @@
     "dnh-dd-administration": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "ladakh-administration": {
@@ -41550,8 +41550,8 @@
     "gauhati-university": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "dibrugarh-university": {
@@ -41666,22 +41666,22 @@
     "gujarat-university": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "hptu": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "goa-university": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "kurukshetra-university": {
@@ -41805,8 +41805,8 @@
     "goa-technical-education-old-results": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "cbse-previous-years-results": {
@@ -41859,8 +41859,8 @@
     "dsssb-old-results-archive": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "kashmir-university": {
@@ -41903,15 +41903,15 @@
     "nta-notice-board-archive": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "last_ok_at": "2026-12-20T19:29:07.069425+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "nta-exam-results": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T19:29:07.069425+00:00",
-      "last_ok_at": "2026-12-20T19:29:07.069425+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "upsc-final-results": {
@@ -42082,15 +42082,15 @@
     "ibps-spl-xvi": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "ibps-csa-xvi": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "csvtu-university": {
@@ -42131,8 +42131,8 @@
     "ibps-recruitment": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "ssc-notice-board": {
@@ -42146,8 +42146,8 @@
     "ibps-careers": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "resultbharat-admissions": {
@@ -42160,8 +42160,8 @@
     "ibps-rrb-xv": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "resultbharat-jobs": {
@@ -42212,8 +42212,8 @@
     "icai-examinations": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "nta-data-portal": {
@@ -42245,8 +42245,8 @@
     "icar-nta-exams": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "national-scholarship-portal": {
@@ -42463,8 +42463,8 @@
     "exim-careers": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "nhb": {
@@ -42499,15 +42499,15 @@
     "hpcl-jobs": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "hal-careers": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "bel-careers": {
@@ -42543,8 +42543,8 @@
     "ecil-jobs": {
       "status": "ok",
       "checker_version": "2026-11-30-source-recovery-v1",
-      "checked_at": "2026-12-20T18:50:47.742175+00:00",
-      "last_ok_at": "2026-12-20T18:50:47.742175+00:00",
+      "checked_at": "2026-12-20T19:34:33.697899+00:00",
+      "last_ok_at": "2026-12-20T19:34:33.697899+00:00",
       "new_candidates": 0
     },
     "mcc-counselling": {
@@ -51988,12 +51988,12 @@
         "region": "Assam",
         "state": "Assam",
         "exam_category": "University Results",
-        "detected_at": "2026-12-20T18:44:26.813310+00:00"
+        "detected_at": "2026-12-20T19:34:33.697899+00:00"
       },
       "detected_at": "2026-11-16T08:23:52.549835+00:00",
       "held_at": "2026-11-16T08:23:52.549835+00:00",
       "hold_reason": "Generic, irrelevant, speculative, or unclassifiable title.",
-      "refreshed_at": "2026-12-20T18:44:26.813310+00:00"
+      "refreshed_at": "2026-12-20T19:34:33.697899+00:00"
     },
     "e500d87cb0d03603da9568f1": {
       "item": {
@@ -52009,12 +52009,12 @@
         "region": "Assam",
         "state": "Assam",
         "exam_category": "University Results",
-        "detected_at": "2026-12-20T18:44:26.813310+00:00"
+        "detected_at": "2026-12-20T19:34:33.697899+00:00"
       },
       "detected_at": "2026-11-16T08:23:52.549835+00:00",
       "held_at": "2026-11-16T08:23:52.549835+00:00",
       "hold_reason": "Generic, irrelevant, speculative, or unclassifiable title.",
-      "refreshed_at": "2026-12-20T18:44:26.813310+00:00"
+      "refreshed_at": "2026-12-20T19:34:33.697899+00:00"
     },
     "be22888ccf168ecbec36524e": {
       "item": {
@@ -52030,12 +52030,12 @@
         "region": "Assam",
         "state": "Assam",
         "exam_category": "University Results",
-        "detected_at": "2026-12-20T18:44:26.813310+00:00"
+        "detected_at": "2026-12-20T19:34:33.697899+00:00"
       },
       "detected_at": "2026-11-16T08:23:52.549835+00:00",
       "held_at": "2026-11-16T08:23:52.549835+00:00",
       "hold_reason": "Generic, irrelevant, speculative, or unclassifiable title.",
-      "refreshed_at": "2026-12-20T18:44:26.813310+00:00"
+      "refreshed_at": "2026-12-20T19:34:33.697899+00:00"
     },
     "99ace7d40f06ebecae9a8463": {
       "item": {
@@ -52051,12 +52051,12 @@
         "region": "Assam",
         "state": "Assam",
         "exam_category": "University Results",
-        "detected_at": "2026-12-20T18:44:26.813310+00:00"
+        "detected_at": "2026-12-20T19:34:33.697899+00:00"
       },
       "detected_at": "2026-11-16T08:23:52.549835+00:00",
       "held_at": "2026-11-16T08:23:52.549835+00:00",
       "hold_reason": "Generic, irrelevant, speculative, or unclassifiable title.",
-      "refreshed_at": "2026-12-20T18:44:26.813310+00:00"
+      "refreshed_at": "2026-12-20T19:34:33.697899+00:00"
     },
     "63d2cef53e1637e966a0db50": {
       "item": {
@@ -52072,12 +52072,12 @@
         "region": "Assam",
         "state": "Assam",
         "exam_category": "University Results",
-        "detected_at": "2026-12-20T18:44:26.813310+00:00"
+        "detected_at": "2026-12-20T19:34:33.697899+00:00"
       },
       "detected_at": "2026-11-16T08:23:52.549835+00:00",
       "held_at": "2026-11-16T08:23:52.549835+00:00",
       "hold_reason": "Generic, irrelevant, speculative, or unclassifiable title.",
-      "refreshed_at": "2026-12-20T18:44:26.813310+00:00"
+      "refreshed_at": "2026-12-20T19:34:33.697899+00:00"
     },
     "c8f1be4a17d89b83c2c8a19e": {
       "item": {
@@ -52093,12 +52093,12 @@
         "region": "Assam",
         "state": "Assam",
         "exam_category": "University Results",
-        "detected_at": "2026-12-20T18:44:26.813310+00:00"
+        "detected_at": "2026-12-20T19:34:33.697899+00:00"
       },
       "detected_at": "2026-11-16T08:23:52.549835+00:00",
       "held_at": "2026-11-16T08:23:52.549835+00:00",
       "hold_reason": "Generic, irrelevant, speculative, or unclassifiable title.",
-      "refreshed_at": "2026-12-20T18:44:26.813310+00:00"
+      "refreshed_at": "2026-12-20T19:34:33.697899+00:00"
     },
     "68ba1a04115d596f286c1221": {
       "item": {
@@ -52114,12 +52114,12 @@
         "region": "Assam",
         "state": "Assam",
         "exam_category": "University Results",
-        "detected_at": "2026-12-20T18:44:26.813310+00:00"
+        "detected_at": "2026-12-20T19:34:33.697899+00:00"
       },
       "detected_at": "2026-11-16T08:23:52.549835+00:00",
       "held_at": "2026-11-16T08:23:52.549835+00:00",
       "hold_reason": "Generic, irrelevant, speculative, or unclassifiable title.",
-      "refreshed_at": "2026-12-20T18:44:26.813310+00:00"
+      "refreshed_at": "2026-12-20T19:34:33.697899+00:00"
     },
     "95b348cfc7cc387d6b085d4f": {
       "item": {
@@ -54671,12 +54671,12 @@
         "region": "Dadra and Nagar Haveli and Daman and Diu",
         "state": "Dadra and Nagar Haveli and Daman and Diu",
         "exam_category": "State PSC / Recruitment",
-        "detected_at": "2026-12-20T18:44:26.813310+00:00"
+        "detected_at": "2026-12-20T19:34:33.697899+00:00"
       },
       "detected_at": "2026-12-08T09:47:28.895345+00:00",
       "held_at": "2026-12-08T09:47:28.895345+00:00",
       "hold_reason": "Generic, irrelevant, speculative, or unclassifiable title.",
-      "refreshed_at": "2026-12-20T18:44:26.813310+00:00"
+      "refreshed_at": "2026-12-20T19:34:33.697899+00:00"
     },
     "cb537f41e52aae43fbcaf216": {
       "item": {
@@ -55007,12 +55007,12 @@
         "region": "Dadra and Nagar Haveli and Daman and Diu",
         "state": "Dadra and Nagar Haveli and Daman and Diu",
         "exam_category": "State PSC / Recruitment",
-        "detected_at": "2026-12-20T18:44:26.813310+00:00"
+        "detected_at": "2026-12-20T19:34:33.697899+00:00"
       },
       "detected_at": "2026-12-08T12:46:37.879905+00:00",
       "held_at": "2026-12-08T12:46:37.879905+00:00",
       "hold_reason": "Generic, irrelevant, speculative, or unclassifiable title.",
-      "refreshed_at": "2026-12-20T18:44:26.813310+00:00"
+      "refreshed_at": "2026-12-20T19:34:33.697899+00:00"
     },
     "7c20c6482037ff95a9dc5724": {
       "item": {
@@ -55394,5 +55394,5 @@
     }
   },
   "held_for_review_count": 639,
-  "last_run_recovered_records": 98
+  "last_run_recovered_records": 111
 }
