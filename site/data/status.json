@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-20T19:22:57.405862+00:00",
-  "scan_started_at": "2026-12-20T19:18:02.227658+00:00",
+  "last_checked_at": "2026-12-20T19:27:39.157980+00:00",
+  "scan_started_at": "2026-12-20T19:24:12.983760+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 93,
+  "recovered_records": 45,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, ConnectionError: 26, SSLError: 26, HTTPError: 20, ReadTimeout: 5",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 27, SSLError: 26, HTTPError: 21, ReadTimeout: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -677,6 +677,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "tnea",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "tnmrbrecruit",
       "error_type": "ConnectTimeout"
     },
@@ -707,6 +711,10 @@
     {
       "source_id": "ts-eapcet",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "tspsc",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "uiic-recruitment",
