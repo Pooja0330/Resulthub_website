@@ -1,24 +1,24 @@
 {
-  "last_checked_at": "2026-12-23T07:51:37.115022+00:00",
-  "scan_started_at": "2026-12-23T07:48:04.019367+00:00",
+  "last_checked_at": "2026-12-20T06:01:48.097759+00:00",
+  "scan_started_at": "2026-12-20T05:58:36.739914+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 122,
+  "recovered_records": 81,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
-  "alerts_held_for_review": 642,
+  "alerts_held_for_review": 639,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
     "Generic navigation or irrelevant title; held for review.": 112,
     "Existing backlog held for review after stricter filtering.": 241,
     "Generic, irrelevant, or unclassifiable title; held for review.": 31,
-    "Generic, irrelevant, speculative, or unclassifiable title.": 160,
+    "Generic, irrelevant, speculative, or unclassifiable title.": 157,
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 96, ConnectionError: 29, SSLError: 27, HTTPError: 25, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 99, ConnectionError: 29, SSLError: 26, HTTPError: 24, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -49,10 +49,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "ap-cets",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "ap-police",
       "error_type": "ConnectTimeout"
     },
@@ -81,6 +77,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "assam-direct",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "assam-rifles",
       "error_type": "ConnectTimeout"
     },
@@ -98,7 +98,7 @@
     },
     {
       "source_id": "bitsat",
-      "error_type": "SSLError"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bob-careers",
@@ -118,7 +118,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bsf-recruitment",
@@ -190,11 +190,11 @@
     },
     {
       "source_id": "du-exam-branch",
-      "error_type": "HTTPError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "du-exam-results-archive",
-      "error_type": "HTTPError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "epfindia",
@@ -246,7 +246,7 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ibps-calendar",
@@ -341,10 +341,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "kerala-university",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "kurukshetra-university",
       "error_type": "HTTPError"
     },
@@ -367,6 +363,18 @@
     {
       "source_id": "manipur-board",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "manipur-university",
+      "error_type": "ReadTimeout"
+    },
+    {
+      "source_id": "mat-aima",
+      "error_type": "HTTPError"
+    },
+    {
+      "source_id": "meghalaya-psc",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "merchant-navy-imu",
@@ -445,12 +453,12 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "osmania-university",
-      "error_type": "SSLError"
+      "source_id": "opsc",
+      "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "ossc",
-      "error_type": "ConnectTimeout"
+      "source_id": "osmania-university",
+      "error_type": "SSLError"
     },
     {
       "source_id": "osssc",
@@ -463,10 +471,6 @@
     {
       "source_id": "pgimer",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "pnb-recruitment",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "pondicherry-university-old-results",
@@ -490,7 +494,7 @@
     },
     {
       "source_id": "rajasthan-university",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ranchi-university",
@@ -598,6 +602,10 @@
     },
     {
       "source_id": "rrb-trivandrum",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rrc-eastern",
       "error_type": "ConnectTimeout"
     },
     {
