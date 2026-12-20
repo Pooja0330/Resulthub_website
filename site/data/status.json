@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-20T00:11:57.771953+00:00",
-  "scan_started_at": "2026-12-20T00:08:25.214590+00:00",
+  "last_checked_at": "2026-12-20T00:20:26.455238+00:00",
+  "scan_started_at": "2026-12-20T00:13:28.939342+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
-  "new_candidates": 0,
-  "recovered_records": 105,
-  "telegram_posts_sent": 0,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
+  "new_candidates": 1,
+  "recovered_records": 67,
+  "telegram_posts_sent": 1,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 102, ConnectionError: 27, SSLError: 27, HTTPError: 22, ValueError: 4",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 28, SSLError: 27, HTTPError: 22, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -95,10 +95,6 @@
     {
       "source_id": "bihar-daroga",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "bihar-police",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bihar-state-health-society-results-archive",
@@ -505,6 +501,14 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "rajeduboard",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "ranchi-university",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "rbi-opportunities",
       "error_type": "HTTPError"
     },
@@ -610,10 +614,6 @@
     },
     {
       "source_id": "rrb-trivandrum",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rrc-eastern",
       "error_type": "ConnectTimeout"
     },
     {
