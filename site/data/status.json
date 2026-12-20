@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-20T10:33:38.280625+00:00",
-  "scan_started_at": "2026-12-20T10:31:29.983447+00:00",
+  "last_checked_at": "2026-12-20T10:43:29.545281+00:00",
+  "scan_started_at": "2026-12-20T10:36:20.383066+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
   "new_candidates": 0,
-  "recovered_records": 81,
+  "recovered_records": 110,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 96, SSLError: 26, ConnectionError: 25, HTTPError: 24, ReadTimeout: 2",
+  "failure_types": "ConnectTimeout: 96, SSLError: 26, ConnectionError: 25, HTTPError: 24, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -409,6 +409,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -450,7 +454,7 @@
     },
     {
       "source_id": "pnb-recruitment",
-      "error_type": "ConnectionError"
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "punjab-psc",
@@ -607,6 +611,10 @@
     {
       "source_id": "rrcb-central",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "sbi-careers",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "secl-careers",
