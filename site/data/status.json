@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-20T15:35:03.729340+00:00",
-  "scan_started_at": "2026-12-20T15:32:18.634240+00:00",
+  "last_checked_at": "2026-12-20T15:43:40.855636+00:00",
+  "scan_started_at": "2026-12-20T15:36:31.679138+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 42,
-  "sources_failed": 28,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 91,
+  "recovered_records": 110,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, ConnectionError: 27, SSLError: 27, HTTPError: 25, ReadTimeout: 5",
+  "failure_types": "ConnectTimeout: 100, ConnectionError: 27, SSLError: 27, HTTPError: 24, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -131,10 +131,6 @@
     {
       "source_id": "bssc",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "btsc",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "cbse-previous-years-results",
@@ -305,10 +301,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "irdai-careers",
-      "error_type": "ReadTimeout"
-    },
-    {
       "source_id": "itbp-recruitment",
       "error_type": "ConnectTimeout"
     },
@@ -453,6 +445,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -511,10 +507,6 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rbi-opportunities",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "resultbharat-syllabus",
