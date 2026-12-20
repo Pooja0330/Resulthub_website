@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-20T10:49:05.300441+00:00",
-  "scan_started_at": "2026-12-20T10:45:11.960464+00:00",
+  "last_checked_at": "2026-12-20T10:53:19.874759+00:00",
+  "scan_started_at": "2026-12-20T10:50:26.451218+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 38,
+  "sources_failed": 32,
   "new_candidates": 0,
-  "recovered_records": 58,
+  "recovered_records": 76,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 96, SSLError: 26, HTTPError: 24, ConnectionError: 23, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 97, SSLError: 28, ConnectionError: 26, HTTPError: 24, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -163,6 +163,34 @@
     {
       "source_id": "cisce-results",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "cisf-recruitment",
+      "error_type": "ValueError"
+    },
+    {
+      "source_id": "coal-india-careers",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "coast-guard-home",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "coast-guard-recruitment",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "columbia-institute-pharmacy-raipur",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "drdo-careers",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "drdo-rac",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "epfindia",
