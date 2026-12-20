@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-20T02:17:15.999966+00:00",
-  "scan_started_at": "2026-12-20T02:12:42.997586+00:00",
+  "last_checked_at": "2026-12-20T02:22:14.002672+00:00",
+  "scan_started_at": "2026-12-20T02:18:44.541637+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 94,
+  "recovered_records": 78,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, ConnectionError: 28, SSLError: 28, HTTPError: 22, ValueError: 4",
+  "failure_types": "ConnectTimeout: 99, ConnectionError: 29, SSLError: 27, HTTPError: 25, ReadTimeout: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -47,10 +47,6 @@
     {
       "source_id": "andhra-university",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "ap-cets",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-police",
@@ -102,7 +98,7 @@
     },
     {
       "source_id": "bitsat",
-      "error_type": "SSLError"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bob-careers",
@@ -126,7 +122,7 @@
     },
     {
       "source_id": "bsf-recruitment",
-      "error_type": "ValueError"
+      "error_type": "HTTPError"
     },
     {
       "source_id": "bssc",
@@ -246,7 +242,7 @@
     },
     {
       "source_id": "hppsc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "hpsc",
@@ -254,7 +250,7 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ibps-calendar",
@@ -357,6 +353,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "kerala-university",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "kurukshetra-university",
       "error_type": "HTTPError"
     },
@@ -389,8 +389,12 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "meghalaya-psc",
+      "source_id": "meghalaya-board",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "meghalaya-psc",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "merchant-navy-imu",
@@ -513,10 +517,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "ranchi-university",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "resultbharat-syllabus",
       "error_type": "HTTPError"
     },
@@ -626,7 +626,7 @@
     },
     {
       "source_id": "rrc-ncr",
-      "error_type": "ConnectionError"
+      "error_type": "HTTPError"
     },
     {
       "source_id": "rrc-ner",
@@ -687,6 +687,10 @@
     {
       "source_id": "territorial-army",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "tnea",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "tnmrbrecruit",
