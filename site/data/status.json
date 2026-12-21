@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-21T00:09:53.730630+00:00",
-  "scan_started_at": "2026-12-21T00:03:50.234468+00:00",
+  "last_checked_at": "2026-12-21T00:15:49.399382+00:00",
+  "scan_started_at": "2026-12-21T00:11:28.540898+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 105,
+  "recovered_records": 69,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, ConnectionError: 28, SSLError: 27, HTTPError: 23, ReadTimeout: 3",
+  "failure_types": "ConnectTimeout: 99, ConnectionError: 29, SSLError: 27, HTTPError: 24, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -437,10 +437,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -681,6 +677,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "tnea",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "tnmrbrecruit",
       "error_type": "ConnectTimeout"
     },
@@ -711,6 +711,10 @@
     {
       "source_id": "ts-eapcet",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "tspsc",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "uiic-recruitment",
