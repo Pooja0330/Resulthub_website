@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-21T12:18:33.492997+00:00",
-  "scan_started_at": "2026-12-21T12:14:45.839787+00:00",
+  "last_checked_at": "2026-12-21T12:23:38.900308+00:00",
+  "scan_started_at": "2026-12-21T12:19:56.655470+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
-  "new_candidates": 0,
-  "recovered_records": 57,
-  "telegram_posts_sent": 0,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
+  "new_candidates": 1,
+  "recovered_records": 134,
+  "telegram_posts_sent": 1,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, ConnectionError: 32, SSLError: 28, HTTPError: 23, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 102, ConnectionError: 32, SSLError: 28, HTTPError: 23, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -194,6 +194,10 @@
     },
     {
       "source_id": "columbia-ciet-raipur",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "columbia-institute-pharmacy-raipur",
       "error_type": "ConnectTimeout"
     },
     {
