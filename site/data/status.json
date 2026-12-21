@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-21T22:45:53.465433+00:00",
-  "scan_started_at": "2026-12-21T22:41:28.594069+00:00",
+  "last_checked_at": "2026-12-21T22:51:06.124441+00:00",
+  "scan_started_at": "2026-12-21T22:47:18.145973+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 49,
+  "recovered_records": 131,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, ConnectionError: 31, SSLError: 27, HTTPError: 25, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 97, ConnectionError: 31, SSLError: 27, HTTPError: 25, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -213,20 +213,12 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "gate",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "goa-psc",
       "error_type": "HTTPError"
     },
     {
       "source_id": "gpsc",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gseb",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "gujarat-gsssb",
