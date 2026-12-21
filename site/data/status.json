@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-21T01:40:34.140998+00:00",
-  "scan_started_at": "2026-12-21T01:37:12.612802+00:00",
+  "last_checked_at": "2026-12-21T01:46:32.496788+00:00",
+  "scan_started_at": "2026-12-21T01:42:09.707866+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
   "new_candidates": 0,
-  "recovered_records": 81,
+  "recovered_records": 97,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, SSLError: 28, ConnectionError: 26, HTTPError: 24, ReadTimeout: 4",
+  "failure_types": "ConnectTimeout: 100, SSLError: 28, ConnectionError: 27, HTTPError: 24, ReadTimeout: 6",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -127,6 +127,10 @@
     {
       "source_id": "bssc",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "btsc",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "cbse-previous-years-results",
@@ -383,6 +387,10 @@
     {
       "source_id": "mat-aima",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "meghalaya-psc",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "merchant-navy-imu",
@@ -651,6 +659,10 @@
     {
       "source_id": "rrcb-central",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "sbi-careers",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "secl-careers",
