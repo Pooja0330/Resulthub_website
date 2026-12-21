@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-21T07:42:08.751668+00:00",
-  "scan_started_at": "2026-12-21T07:37:41.982286+00:00",
+  "last_checked_at": "2026-12-21T07:46:58.033779+00:00",
+  "scan_started_at": "2026-12-21T07:43:25.379365+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
-  "new_candidates": 1,
-  "recovered_records": 107,
-  "telegram_posts_sent": 1,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
+  "new_candidates": 0,
+  "recovered_records": 70,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, ConnectionError: 28, SSLError: 27, HTTPError: 23, ValueError: 4",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 30, SSLError: 27, HTTPError: 23, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -429,6 +429,10 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "nift-admissions",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "nios",
       "error_type": "ConnectTimeout"
     },
@@ -647,6 +651,10 @@
     {
       "source_id": "rrcb-central",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "sbi-careers",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "secl-careers",
