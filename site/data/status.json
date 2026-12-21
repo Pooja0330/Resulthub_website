@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-21T08:54:08.359011+00:00",
-  "scan_started_at": "2026-12-21T08:50:26.592335+00:00",
+  "last_checked_at": "2026-12-21T09:03:30.915850+00:00",
+  "scan_started_at": "2026-12-21T08:55:25.268763+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 41,
+  "sources_failed": 29,
   "new_candidates": 0,
-  "recovered_records": 88,
+  "recovered_records": 71,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, ConnectionError: 30, SSLError: 27, HTTPError: 23, ValueError: 3",
+  "failure_types": "ConnectTimeout: 100, ConnectionError: 32, SSLError: 27, HTTPError: 23, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -433,6 +433,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -494,11 +498,11 @@
     },
     {
       "source_id": "rajasthan-university",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ranchi-university",
-      "error_type": "ReadTimeout"
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "resultbharat-syllabus",
@@ -639,6 +643,10 @@
     {
       "source_id": "rrcb-central",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "sbi-careers",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "sbi-recruitment-results",
