@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-21T08:29:28.390804+00:00",
-  "scan_started_at": "2026-12-21T08:24:49.109023+00:00",
+  "last_checked_at": "2026-12-21T08:33:36.023282+00:00",
+  "scan_started_at": "2026-12-21T08:30:57.601214+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 97,
+  "recovered_records": 53,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -83,6 +83,10 @@
     {
       "source_id": "assam-rifles",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "atma",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bel-careers",
@@ -635,10 +639,6 @@
     {
       "source_id": "rrcb-central",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "sbi-careers",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "sbi-recruitment-results",
