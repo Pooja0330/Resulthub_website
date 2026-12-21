@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-21T14:07:05.192078+00:00",
-  "scan_started_at": "2026-12-21T14:02:49.164844+00:00",
+  "last_checked_at": "2026-12-21T14:12:14.805698+00:00",
+  "scan_started_at": "2026-12-21T14:08:29.954793+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 123,
+  "recovered_records": 80,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, ConnectionError: 31, SSLError: 27, HTTPError: 24, ReadTimeout: 3",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 31, SSLError: 27, HTTPError: 24, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -423,10 +423,6 @@
     {
       "source_id": "nabard",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "nagaland-psc",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "naval-coastguard-jobs",
