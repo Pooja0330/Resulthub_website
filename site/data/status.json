@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-21T02:12:46.439335+00:00",
-  "scan_started_at": "2026-12-21T02:06:43.634978+00:00",
+  "last_checked_at": "2026-12-21T02:17:42.060787+00:00",
+  "scan_started_at": "2026-12-21T02:14:08.310357+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
   "new_candidates": 0,
-  "recovered_records": 97,
+  "recovered_records": 60,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, ConnectionError: 28, SSLError: 27, HTTPError: 22, ReadTimeout: 5",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 28, SSLError: 27, HTTPError: 23, ReadTimeout: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -98,10 +98,6 @@
     },
     {
       "source_id": "bihar-daroga",
-      "error_type": "ReadTimeout"
-    },
-    {
-      "source_id": "bihar-police",
       "error_type": "ReadTimeout"
     },
     {
@@ -449,10 +445,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -657,8 +649,8 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "sbi-recruitment-results",
-      "error_type": "ConnectionError"
+      "source_id": "sebi-careers",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "secl-careers",
@@ -677,10 +669,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "ssc-northern-region-whats-new",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "ssc-notice-board",
       "error_type": "ConnectTimeout"
     },
@@ -695,6 +683,10 @@
     {
       "source_id": "territorial-army",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "tnea",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "tnmrbrecruit",
@@ -727,6 +719,10 @@
     {
       "source_id": "ts-eapcet",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "tspsc",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "uiic-recruitment",
