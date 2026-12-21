@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-21T07:12:39.171746+00:00",
-  "scan_started_at": "2026-12-21T07:09:22.021765+00:00",
+  "last_checked_at": "2026-12-21T07:21:16.635309+00:00",
+  "scan_started_at": "2026-12-21T07:14:08.836424+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 71,
+  "recovered_records": 75,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -441,6 +441,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -506,6 +510,10 @@
     },
     {
       "source_id": "rajasthan-university",
+      "error_type": "ReadTimeout"
+    },
+    {
+      "source_id": "ranchi-university",
       "error_type": "ReadTimeout"
     },
     {
