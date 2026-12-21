@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-21T08:16:44.707597+00:00",
-  "scan_started_at": "2026-12-21T08:12:35.085701+00:00",
+  "last_checked_at": "2026-12-21T08:23:15.550882+00:00",
+  "scan_started_at": "2026-12-21T08:18:20.763163+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 100,
+  "recovered_records": 75,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, ConnectionError: 29, SSLError: 27, HTTPError: 23, ValueError: 4",
+  "failure_types": "ConnectTimeout: 100, ConnectionError: 29, SSLError: 27, HTTPError: 23, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -90,7 +90,7 @@
     },
     {
       "source_id": "bihar-daroga",
-      "error_type": "ReadTimeout"
+      "error_type": "SSLError"
     },
     {
       "source_id": "bihar-state-health-society-results-archive",
@@ -122,7 +122,7 @@
     },
     {
       "source_id": "bsf-recruitment",
-      "error_type": "ValueError"
+      "error_type": "HTTPError"
     },
     {
       "source_id": "bssc",
@@ -225,10 +225,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "gujarat-university",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "haryana-psc",
       "error_type": "ConnectTimeout"
     },
@@ -242,7 +238,7 @@
     },
     {
       "source_id": "hppsc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "hpsc",
@@ -373,10 +369,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "manipur-university",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "mat-aima",
       "error_type": "HTTPError"
     },
@@ -427,10 +419,6 @@
     {
       "source_id": "neet-pg-nbems",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "nift-admissions",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "nios",
@@ -485,14 +473,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "pnb-recruitment",
-      "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "pondicherry-university-old-results",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "punjab-psc",
       "error_type": "ConnectTimeout"
     },
@@ -507,10 +487,6 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rajasthan-university",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "ranchi-university",
@@ -626,7 +602,7 @@
     },
     {
       "source_id": "rrc-ncr",
-      "error_type": "ConnectionError"
+      "error_type": "HTTPError"
     },
     {
       "source_id": "rrc-ner",
@@ -655,6 +631,10 @@
     {
       "source_id": "rrcb-central",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "sbi-recruitment-results",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "secl-careers",
