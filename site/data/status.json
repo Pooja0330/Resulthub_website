@@ -1,9 +1,9 @@
 {
-  "last_checked_at": "2026-12-21T18:22:46.738648+00:00",
-  "scan_started_at": "2026-12-21T18:19:12.143767+00:00",
+  "last_checked_at": "2026-12-21T18:27:23.446860+00:00",
+  "scan_started_at": "2026-12-21T18:24:48.272008+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
   "new_candidates": 0,
   "recovered_records": 86,
   "telegram_posts_sent": 0,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, ConnectionError: 32, SSLError: 27, HTTPError: 24, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 97, ConnectionError: 33, SSLError: 27, HTTPError: 25, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -42,7 +42,7 @@
     },
     {
       "source_id": "andhra-board",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "andhra-university",
@@ -509,12 +509,12 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "rajasthan-university",
-      "error_type": "ReadTimeout"
-    },
-    {
       "source_id": "ranchi-university",
       "error_type": "TimeoutError"
+    },
+    {
+      "source_id": "rbi-opportunities",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "resultbharat-syllabus",
@@ -679,10 +679,6 @@
     {
       "source_id": "tamilnadu-board-official",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "telangana-board",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "telangana-results",
