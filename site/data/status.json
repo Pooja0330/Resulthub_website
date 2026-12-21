@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-21T16:18:50.558372+00:00",
-  "scan_started_at": "2026-12-21T16:15:31.665555+00:00",
+  "last_checked_at": "2026-12-21T16:23:33.730972+00:00",
+  "scan_started_at": "2026-12-21T16:20:16.409555+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 69,
+  "recovered_records": 135,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 102, ConnectionError: 32, SSLError: 27, HTTPError: 25, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 99, ConnectionError: 32, SSLError: 27, HTTPError: 25, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -217,16 +217,8 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "exim-careers",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "gail-careers",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gate",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "goa-psc",
@@ -235,10 +227,6 @@
     {
       "source_id": "gpsc",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gseb",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "gujarat-gsssb",
