@@ -1,24 +1,24 @@
 {
-  "last_checked_at": "2026-12-21T09:46:20.954755+00:00",
-  "scan_started_at": "2026-12-21T09:43:45.635921+00:00",
+  "last_checked_at": "2026-12-21T09:51:03.918614+00:00",
+  "scan_started_at": "2026-12-21T09:47:41.487093+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 42,
-  "sources_failed": 28,
-  "new_candidates": 0,
-  "recovered_records": 92,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
+  "new_candidates": 2,
+  "recovered_records": 122,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
-  "alerts_held_for_review": 639,
+  "alerts_held_for_review": 641,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
     "Generic navigation or irrelevant title; held for review.": 112,
     "Existing backlog held for review after stricter filtering.": 241,
     "Generic, irrelevant, or unclassifiable title; held for review.": 31,
-    "Generic, irrelevant, speculative, or unclassifiable title.": 157,
+    "Generic, irrelevant, speculative, or unclassifiable title.": 159,
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, ConnectionError: 30, SSLError: 27, HTTPError: 24, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 100, ConnectionError: 30, SSLError: 27, HTTPError: 23, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -503,10 +503,6 @@
     {
       "source_id": "ranchi-university",
       "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "rbi-opportunities",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "resultbharat-syllabus",
