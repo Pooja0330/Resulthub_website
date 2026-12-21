@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-21T00:19:44.826505+00:00",
-  "scan_started_at": "2026-12-21T00:17:12.394686+00:00",
+  "last_checked_at": "2026-12-21T00:25:02.929546+00:00",
+  "scan_started_at": "2026-12-21T00:21:25.158107+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 41,
-  "sources_failed": 29,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 78,
+  "recovered_records": 117,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, ConnectionError: 30, SSLError: 27, HTTPError: 24, ReadTimeout: 4",
+  "failure_types": "ConnectTimeout: 99, ConnectionError: 30, SSLError: 28, HTTPError: 24, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -103,10 +103,6 @@
     {
       "source_id": "bihar-daroga",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "bihar-police",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bihar-state-health-society-results-archive",
@@ -239,6 +235,10 @@
     {
       "source_id": "gujarat-ojas",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "gujarat-university",
+      "error_type": "SSLError"
     },
     {
       "source_id": "haryana-psc",
