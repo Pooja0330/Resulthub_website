@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-21T08:11:12.507275+00:00",
-  "scan_started_at": "2026-12-21T08:07:08.113068+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "last_checked_at": "2026-12-21T08:16:28.399884+00:00",
+  "scan_started_at": "2026-12-21T07:55:01.741480+00:00",
+  "sources_enabled": 368,
+  "sources_succeeded": 209,
+  "sources_failed": 159,
   "new_candidates": 0,
-  "recovered_records": 91,
+  "recovered_records": 440,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, ConnectionError: 29, SSLError: 27, HTTPError: 23, ValueError: 4",
+  "failure_types": "ConnectTimeout: 102, ConnectionError: 29, SSLError: 27, HTTPError: 24, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -90,7 +90,7 @@
     },
     {
       "source_id": "bihar-daroga",
-      "error_type": "ReadTimeout"
+      "error_type": "SSLError"
     },
     {
       "source_id": "bihar-state-health-society-results-archive",
@@ -122,7 +122,7 @@
     },
     {
       "source_id": "bsf-recruitment",
-      "error_type": "ValueError"
+      "error_type": "HTTPError"
     },
     {
       "source_id": "bssc",
@@ -181,6 +181,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "columbia-ciet-raipur",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "drdo-careers",
       "error_type": "ConnectionError"
     },
@@ -225,10 +229,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "gujarat-university",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "haryana-psc",
       "error_type": "ConnectTimeout"
     },
@@ -242,7 +242,7 @@
     },
     {
       "source_id": "hppsc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "hpsc",
@@ -259,6 +259,10 @@
     {
       "source_id": "ibps-rrb",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-rrb-xv",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "indian-airforce-afcat",
@@ -373,12 +377,12 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "manipur-university",
+      "source_id": "mat-aima",
       "error_type": "HTTPError"
     },
     {
-      "source_id": "mat-aima",
-      "error_type": "HTTPError"
+      "source_id": "meghalaya-board",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "merchant-navy-imu",
@@ -429,16 +433,16 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "nift-admissions",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "nios",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
@@ -485,14 +489,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "pnb-recruitment",
-      "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "pondicherry-university-old-results",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "punjab-psc",
       "error_type": "ConnectTimeout"
     },
@@ -507,10 +503,6 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rajasthan-university",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "ranchi-university",
@@ -626,7 +618,7 @@
     },
     {
       "source_id": "rrc-ncr",
-      "error_type": "ConnectionError"
+      "error_type": "HTTPError"
     },
     {
       "source_id": "rrc-ner",
@@ -655,6 +647,10 @@
     {
       "source_id": "rrcb-central",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "sbi-recruitment-results",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "secl-careers",
