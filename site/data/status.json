@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-21T18:18:29.668264+00:00",
-  "scan_started_at": "2026-12-21T17:54:15.727529+00:00",
-  "sources_enabled": 368,
-  "sources_succeeded": 209,
-  "sources_failed": 159,
+  "last_checked_at": "2026-12-21T18:22:46.738648+00:00",
+  "scan_started_at": "2026-12-21T18:19:12.143767+00:00",
+  "sources_enabled": 70,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 449,
+  "recovered_records": 86,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 97, ConnectionError: 31, SSLError: 28, HTTPError: 25, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 99, ConnectionError: 32, SSLError: 27, HTTPError: 24, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -42,7 +42,7 @@
     },
     {
       "source_id": "andhra-board",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "andhra-university",
@@ -89,8 +89,16 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "atma",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "bel-careers",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "bharatresultfind-discovery",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bihar-daroga",
@@ -255,14 +263,6 @@
     {
       "source_id": "ibps-calendar",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-recent-updates",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-recruitment",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "ibps-rrb",
@@ -445,10 +445,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -511,6 +507,10 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rajasthan-university",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "ranchi-university",
@@ -679,6 +679,10 @@
     {
       "source_id": "tamilnadu-board-official",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "telangana-board",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "telangana-results",
