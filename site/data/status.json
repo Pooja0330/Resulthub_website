@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-22T08:26:41.162508+00:00",
-  "scan_started_at": "2026-12-22T08:23:43.795650+00:00",
+  "last_checked_at": "2026-12-22T08:30:46.813165+00:00",
+  "scan_started_at": "2026-12-22T08:27:52.658000+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 89,
+  "recovered_records": 114,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, ConnectionError: 29, SSLError: 28, HTTPError: 24, ReadTimeout: 3",
+  "failure_types": "ConnectTimeout: 100, SSLError: 29, ConnectionError: 28, HTTPError: 23, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -229,10 +229,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "gujarat-university",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "haryana-psc",
       "error_type": "ConnectTimeout"
     },
@@ -261,16 +257,12 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-careers",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "ibps-rrb",
       "error_type": "SSLError"
     },
     {
-      "source_id": "iiser-admissions",
-      "error_type": "ConnectTimeout"
+      "source_id": "ibps-spl-xvi",
+      "error_type": "SSLError"
     },
     {
       "source_id": "indian-airforce-afcat",
