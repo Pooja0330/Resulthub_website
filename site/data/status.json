@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-22T21:44:01.090760+00:00",
-  "scan_started_at": "2026-12-22T21:39:11.321738+00:00",
+  "last_checked_at": "2026-12-22T21:51:46.807617+00:00",
+  "scan_started_at": "2026-12-22T21:45:36.616317+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
   "new_candidates": 0,
-  "recovered_records": 80,
+  "recovered_records": 91,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 642,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 93, ConnectionError: 32, SSLError: 28, HTTPError: 23, TimeoutError: 9",
+  "failure_types": "ConnectTimeout: 93, ConnectionError: 34, SSLError: 27, HTTPError: 23, TimeoutError: 10",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -101,6 +101,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "bihar-police",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "bihar-state-health-society-results-archive",
       "error_type": "SSLError"
     },
@@ -134,7 +138,11 @@
     },
     {
       "source_id": "bssc",
-      "error_type": "SSLError"
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "btsc",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "cbse-previous-years-results",
@@ -441,6 +449,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -503,10 +515,6 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rajasthan-university",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "ranchi-university",
