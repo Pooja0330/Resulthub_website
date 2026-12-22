@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-22T06:20:37.270984+00:00",
-  "scan_started_at": "2026-12-22T06:16:44.257396+00:00",
+  "last_checked_at": "2026-12-22T06:26:32.292601+00:00",
+  "scan_started_at": "2026-12-22T06:22:05.526009+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 76,
+  "recovered_records": 49,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 97, ConnectionError: 33, SSLError: 27, HTTPError: 25, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 97, ConnectionError: 32, SSLError: 27, HTTPError: 25, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -87,10 +87,6 @@
     {
       "source_id": "assam-rifles",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "atma",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "bel-careers",
