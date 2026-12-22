@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-22T04:56:22.022361+00:00",
-  "scan_started_at": "2026-12-22T04:51:39.097776+00:00",
+  "last_checked_at": "2026-12-22T05:02:30.155164+00:00",
+  "scan_started_at": "2026-12-22T04:58:08.368595+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 44,
   "sources_failed": 26,
-  "new_candidates": 1,
-  "recovered_records": 96,
-  "telegram_posts_sent": 1,
+  "new_candidates": 0,
+  "recovered_records": 87,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 97, ConnectionError: 33, SSLError: 28, HTTPError: 25, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 97, ConnectionError: 33, SSLError: 28, HTTPError: 24, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -302,7 +302,7 @@
     },
     {
       "source_id": "irdai-careers",
-      "error_type": "HTTPError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "itbp-recruitment",
