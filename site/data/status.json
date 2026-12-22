@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-22T15:00:12.660024+00:00",
-  "scan_started_at": "2026-12-22T14:56:20.368353+00:00",
+  "last_checked_at": "2026-12-22T15:06:57.151643+00:00",
+  "scan_started_at": "2026-12-22T15:02:11.233727+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 44,
   "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 82,
+  "recovered_records": 74,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 642,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 97, ConnectionError: 28, SSLError: 28, HTTPError: 23, ReadTimeout: 4",
+  "failure_types": "ConnectTimeout: 97, ConnectionError: 29, SSLError: 29, HTTPError: 23, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -118,7 +118,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bsf-recruitment",
@@ -257,6 +257,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "ibps-spl-xvi",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "indian-airforce-afcat",
       "error_type": "ConnectionError"
     },
@@ -287,10 +291,6 @@
     {
       "source_id": "indian-navy-jobs",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "indiapost-recruitment",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "itbp-recruitment",
