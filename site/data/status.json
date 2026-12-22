@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-22T18:19:59.056647+00:00",
-  "scan_started_at": "2026-12-22T18:12:16.655697+00:00",
+  "last_checked_at": "2026-12-22T18:28:57.638653+00:00",
+  "scan_started_at": "2026-12-22T18:21:43.698918+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 43,
   "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 88,
+  "recovered_records": 77,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 642,
@@ -457,6 +457,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "panjab-university",
+      "error_type": "ReadTimeout"
+    },
+    {
       "source_id": "patna-university",
       "error_type": "SSLError"
     },
@@ -483,10 +487,6 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rajasthan-university",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "ranchi-university",
