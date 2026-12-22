@@ -1,6 +1,6 @@
 {
-  "last_checked_at": "2026-12-22T03:59:49.061372+00:00",
-  "scan_started_at": "2026-12-22T03:55:38.836444+00:00",
+  "last_checked_at": "2026-12-22T04:05:59.435814+00:00",
+  "scan_started_at": "2026-12-22T04:01:01.372328+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 96, ConnectionError: 33, SSLError: 29, HTTPError: 24, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 96, ConnectionError: 33, SSLError: 29, HTTPError: 24, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -483,10 +483,6 @@
     {
       "source_id": "pgimer",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "pnb-recruitment",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "pondicherry-university-old-results",
