@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-22T18:28:57.638653+00:00",
-  "scan_started_at": "2026-12-22T18:21:43.698918+00:00",
+  "last_checked_at": "2026-12-22T18:33:17.038497+00:00",
+  "scan_started_at": "2026-12-22T18:30:35.034528+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 43,
   "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 77,
+  "recovered_records": 73,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 642,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 94, ConnectionError: 29, SSLError: 27, HTTPError: 25, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 94, ConnectionError: 31, SSLError: 27, HTTPError: 25, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -81,8 +81,16 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "atma",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "bel-careers",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "bharatresultfind-discovery",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bihar-daroga",
@@ -419,10 +427,6 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
