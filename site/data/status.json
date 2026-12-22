@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-22T13:39:26.535890+00:00",
-  "scan_started_at": "2026-12-22T13:35:40.040900+00:00",
+  "last_checked_at": "2026-12-22T13:43:41.620010+00:00",
+  "scan_started_at": "2026-12-22T13:40:58.791307+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 44,
   "sources_failed": 26,
-  "new_candidates": 3,
-  "recovered_records": 77,
-  "telegram_posts_sent": 2,
-  "alerts_pending": 1,
+  "new_candidates": 0,
+  "recovered_records": 41,
+  "telegram_posts_sent": 1,
+  "alerts_pending": 0,
   "alerts_held_for_review": 642,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -79,6 +79,10 @@
     {
       "source_id": "assam-rifles",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "atma",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bel-careers",
@@ -719,10 +723,6 @@
     {
       "source_id": "up-board",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "upsc-online-ora",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "upsssc",
