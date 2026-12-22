@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-22T01:55:07.329046+00:00",
-  "scan_started_at": "2026-12-22T01:50:41.034703+00:00",
+  "last_checked_at": "2026-12-22T02:01:55.863208+00:00",
+  "scan_started_at": "2026-12-22T01:56:31.742243+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 82,
+  "recovered_records": 98,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 96, ConnectionError: 32, SSLError: 28, HTTPError: 24, TimeoutError: 7",
+  "failure_types": "ConnectTimeout: 96, ConnectionError: 33, SSLError: 28, HTTPError: 24, TimeoutError: 7",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -431,6 +431,10 @@
     {
       "source_id": "nios",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "nta",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "nta-data-portal",
