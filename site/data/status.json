@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-22T03:54:19.496119+00:00",
-  "scan_started_at": "2026-12-22T03:50:48.142623+00:00",
+  "last_checked_at": "2026-12-22T03:59:49.061372+00:00",
+  "scan_started_at": "2026-12-22T03:55:38.836444+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 91,
+  "recovered_records": 81,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 96, ConnectionError: 33, SSLError: 29, HTTPError: 25, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 96, ConnectionError: 33, SSLError: 29, HTTPError: 24, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -515,10 +515,6 @@
     {
       "source_id": "ranchi-university",
       "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "rbi-opportunities",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "resultbharat-syllabus",
