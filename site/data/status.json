@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-22T11:36:20.189056+00:00",
-  "scan_started_at": "2026-12-22T11:31:14.070040+00:00",
+  "last_checked_at": "2026-12-22T11:43:09.466257+00:00",
+  "scan_started_at": "2026-12-22T11:38:09.348665+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
-  "new_candidates": 1,
-  "recovered_records": 71,
-  "telegram_posts_sent": 1,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
+  "new_candidates": 0,
+  "recovered_records": 48,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 642,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 97, ConnectionError: 28, SSLError: 28, HTTPError: 23, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 97, ConnectionError: 30, SSLError: 28, HTTPError: 23, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -47,6 +47,10 @@
     {
       "source_id": "andhra-university",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ap-cets",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-police",
@@ -711,6 +715,10 @@
     {
       "source_id": "up-board",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "upsc-online-ora",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "upsssc",
