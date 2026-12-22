@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-22T22:17:06.031502+00:00",
-  "scan_started_at": "2026-12-22T22:12:27.579397+00:00",
+  "last_checked_at": "2026-12-22T22:26:35.779885+00:00",
+  "scan_started_at": "2026-12-22T22:18:34.275858+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 72,
+  "recovered_records": 90,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 642,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 93, ConnectionError: 30, SSLError: 27, HTTPError: 22, TimeoutError: 9",
+  "failure_types": "ConnectTimeout: 93, ConnectionError: 30, SSLError: 27, HTTPError: 22, TimeoutError: 8",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -449,14 +449,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "ojee",
-      "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "ongc-recruitment",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "osmania-university",
       "error_type": "SSLError"
     },
@@ -471,6 +463,10 @@
     {
       "source_id": "pgimer",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "pnb-recruitment",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "pondicherry-university-old-results",
@@ -491,6 +487,10 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rajasthan-university",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "ranchi-university",
