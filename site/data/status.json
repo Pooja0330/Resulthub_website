@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-22T09:21:44.284918+00:00",
-  "scan_started_at": "2026-12-22T09:19:01.744194+00:00",
+  "last_checked_at": "2026-12-22T09:26:55.941476+00:00",
+  "scan_started_at": "2026-12-22T09:23:07.215205+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 75,
+  "recovered_records": 49,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 639,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, ConnectionError: 28, SSLError: 27, HTTPError: 24, ValueError: 3",
+  "failure_types": "ConnectTimeout: 98, ConnectionError: 28, SSLError: 27, HTTPError: 24, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -78,14 +78,6 @@
     },
     {
       "source_id": "assam-rifles",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "barc-careers",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "barc-recruitment",
       "error_type": "ConnectTimeout"
     },
     {
