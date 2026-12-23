@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-23T21:54:27.337219+00:00",
-  "scan_started_at": "2026-12-23T21:49:39.421035+00:00",
+  "last_checked_at": "2026-12-23T22:00:36.253334+00:00",
+  "scan_started_at": "2026-12-23T21:56:17.271748+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 112,
+  "recovered_records": 76,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 644,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 97, ConnectionError: 27, SSLError: 26, HTTPError: 24, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 98, ConnectionError: 27, SSLError: 26, HTTPError: 24, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -334,6 +334,10 @@
     },
     {
       "source_id": "kerala-board-official",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "kerala-devaswom",
       "error_type": "ConnectTimeout"
     },
     {
