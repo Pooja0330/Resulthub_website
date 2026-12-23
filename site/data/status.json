@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-23T10:45:00.581822+00:00",
-  "scan_started_at": "2026-12-23T10:38:46.442338+00:00",
+  "last_checked_at": "2026-12-23T10:49:47.103494+00:00",
+  "scan_started_at": "2026-12-23T10:46:46.239535+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 36,
+  "sources_failed": 34,
   "new_candidates": 0,
-  "recovered_records": 75,
-  "telegram_posts_sent": 0,
+  "recovered_records": 94,
+  "telegram_posts_sent": 3,
   "alerts_pending": 0,
   "alerts_held_for_review": 644,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, SSLError: 27, ConnectionError: 26, HTTPError: 21, ValueError: 4",
+  "failure_types": "ConnectTimeout: 98, SSLError: 26, ConnectionError: 25, HTTPError: 21, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -165,22 +165,6 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "cisf-recruitment",
-      "error_type": "ValueError"
-    },
-    {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "coast-guard-home",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "coast-guard-recruitment",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "drdo-careers",
       "error_type": "ConnectionError"
     },
@@ -201,12 +185,12 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "fci-recruitment",
-      "error_type": "ReadTimeout"
-    },
-    {
       "source_id": "gail-careers",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "gate",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "goa-psc",
@@ -215,6 +199,10 @@
     {
       "source_id": "gpsc",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "gseb",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "gujarat-gsssb",
@@ -233,23 +221,15 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "hpbose-results",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "hppsc",
       "error_type": "SSLError"
     },
     {
-      "source_id": "hpsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "hpssc",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "ibps-calendar",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-po-mt",
       "error_type": "SSLError"
     },
     {
@@ -423,10 +403,6 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
