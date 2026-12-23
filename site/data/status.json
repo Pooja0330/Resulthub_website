@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-23T09:23:22.349527+00:00",
-  "scan_started_at": "2026-12-23T09:09:10.969265+00:00",
+  "last_checked_at": "2026-12-23T09:28:57.797013+00:00",
+  "scan_started_at": "2026-12-23T09:25:03.990986+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 39,
   "sources_failed": 31,
   "new_candidates": 0,
-  "recovered_records": 69,
+  "recovered_records": 73,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 644,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, SSLError: 28, ConnectionError: 25, HTTPError: 22, ValueError: 4",
+  "failure_types": "ConnectTimeout: 98, SSLError: 28, ConnectionError: 27, HTTPError: 22, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -179,6 +179,14 @@
     {
       "source_id": "coast-guard-recruitment",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "drdo-careers",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "drdo-rac",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "du-exam-results-archive",
@@ -415,10 +423,6 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
