@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-23T09:42:37.287614+00:00",
-  "scan_started_at": "2026-12-23T09:39:42.848595+00:00",
+  "last_checked_at": "2026-12-23T09:51:52.781711+00:00",
+  "scan_started_at": "2026-12-23T09:44:27.019461+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 43,
   "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 51,
+  "recovered_records": 76,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 644,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, SSLError: 28, ConnectionError: 27, HTTPError: 22, ValueError: 4",
+  "failure_types": "ConnectTimeout: 99, ConnectionError: 27, SSLError: 27, HTTPError: 22, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -429,6 +429,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -455,10 +459,6 @@
     {
       "source_id": "ossc",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "osssc",
-      "error_type": "SSLError"
     },
     {
       "source_id": "patna-university",
