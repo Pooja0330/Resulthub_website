@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-23T13:08:10.651677+00:00",
-  "scan_started_at": "2026-12-23T13:03:25.525310+00:00",
+  "last_checked_at": "2026-12-23T13:18:54.099681+00:00",
+  "scan_started_at": "2026-12-23T13:09:53.879285+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
-  "new_candidates": 0,
-  "recovered_records": 73,
-  "telegram_posts_sent": 0,
+  "sources_succeeded": 40,
+  "sources_failed": 30,
+  "new_candidates": 2,
+  "recovered_records": 87,
+  "telegram_posts_sent": 2,
   "alerts_pending": 0,
   "alerts_held_for_review": 644,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, SSLError: 28, ConnectionError: 26, HTTPError: 22, ValueError: 4",
+  "failure_types": "ConnectTimeout: 98, SSLError: 29, ConnectionError: 26, HTTPError: 23, TimeoutError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -118,7 +118,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bsf-recruitment",
@@ -429,6 +429,14 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "nta-data-public-notices",
+      "error_type": "TimeoutError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -457,12 +465,20 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "osssc",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "patna-university",
       "error_type": "SSLError"
     },
     {
       "source_id": "pgimer",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "pondicherry-university-old-results",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "punjab-psc",
@@ -485,8 +501,8 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "rajeduboard",
-      "error_type": "ConnectionError"
+      "source_id": "ranchi-university",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "resultbharat-syllabus",
