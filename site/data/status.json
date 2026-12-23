@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-23T05:14:10.403956+00:00",
-  "scan_started_at": "2026-12-23T05:09:46.250984+00:00",
+  "last_checked_at": "2026-12-23T05:22:21.569465+00:00",
+  "scan_started_at": "2026-12-23T05:15:51.448983+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 44,
   "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 88,
+  "recovered_records": 80,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 642,
@@ -433,6 +433,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -495,10 +499,6 @@
     {
       "source_id": "rajasthan-university",
       "error_type": "ReadTimeout"
-    },
-    {
-      "source_id": "ranchi-university",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "resultbharat-syllabus",
