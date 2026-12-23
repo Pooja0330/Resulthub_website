@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-23T10:04:09.874736+00:00",
-  "scan_started_at": "2026-12-23T09:59:15.181455+00:00",
+  "last_checked_at": "2026-12-23T10:10:03.939020+00:00",
+  "scan_started_at": "2026-12-23T10:05:41.497098+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 40,
-  "sources_failed": 30,
+  "sources_succeeded": 41,
+  "sources_failed": 29,
   "new_candidates": 0,
-  "recovered_records": 116,
+  "recovered_records": 119,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 644,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, ConnectionError: 27, SSLError: 27, HTTPError: 22, ValueError: 4",
+  "failure_types": "ConnectTimeout: 99, ConnectionError: 28, SSLError: 27, HTTPError: 21, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -127,6 +127,10 @@
     {
       "source_id": "bssc",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "btsc",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "cbse-previous-years-results",
@@ -251,10 +255,6 @@
     {
       "source_id": "ibps-calendar",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-careers",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "ibps-rrb",
