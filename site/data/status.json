@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-23T00:15:15.829321+00:00",
-  "scan_started_at": "2026-12-23T00:12:23.272472+00:00",
+  "last_checked_at": "2026-12-23T00:20:09.421847+00:00",
+  "scan_started_at": "2026-12-23T00:16:40.690722+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 73,
+  "recovered_records": 122,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 642,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 93, ConnectionError: 28, SSLError: 26, HTTPError: 22, TimeoutError: 7",
+  "failure_types": "ConnectTimeout: 93, ConnectionError: 28, SSLError: 26, HTTPError: 23, TimeoutError: 7",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -186,7 +186,7 @@
     },
     {
       "source_id": "du-exam-branch",
-      "error_type": "ReadTimeout"
+      "error_type": "HTTPError"
     },
     {
       "source_id": "du-exam-results-archive",
