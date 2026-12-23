@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-23T12:19:21.579703+00:00",
-  "scan_started_at": "2026-12-23T12:16:45.072375+00:00",
+  "last_checked_at": "2026-12-23T12:24:18.923908+00:00",
+  "scan_started_at": "2026-12-23T12:21:19.849752+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 40,
   "sources_failed": 30,
-  "new_candidates": 0,
-  "recovered_records": 71,
-  "telegram_posts_sent": 0,
+  "new_candidates": 2,
+  "recovered_records": 104,
+  "telegram_posts_sent": 2,
   "alerts_pending": 0,
   "alerts_held_for_review": 644,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 97, ConnectionError: 27, SSLError: 27, HTTPError: 23, ValueError: 4",
+  "failure_types": "ConnectTimeout: 98, SSLError: 27, ConnectionError: 25, HTTPError: 22, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -122,7 +122,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bsf-recruitment",
@@ -242,7 +242,7 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ibps-calendar",
@@ -479,10 +479,6 @@
     {
       "source_id": "rajasthan-university",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rbi-opportunities",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "resultbharat-syllabus",
