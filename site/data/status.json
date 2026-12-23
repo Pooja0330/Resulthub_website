@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-23T01:13:33.446038+00:00",
-  "scan_started_at": "2026-12-23T01:10:04.150551+00:00",
+  "last_checked_at": "2026-12-23T01:21:33.930113+00:00",
+  "scan_started_at": "2026-12-23T01:15:06.610782+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
   "new_candidates": 0,
-  "recovered_records": 70,
+  "recovered_records": 97,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 642,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 93, ConnectionError: 29, SSLError: 27, HTTPError: 24, TimeoutError: 7",
+  "failure_types": "ConnectTimeout: 93, ConnectionError: 29, SSLError: 26, HTTPError: 24, TimeoutError: 8",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -425,6 +425,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -453,16 +457,16 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "osssc",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "patna-university",
       "error_type": "SSLError"
     },
     {
       "source_id": "pgimer",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "pnb-recruitment",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "pondicherry-university-old-results",
@@ -485,8 +489,8 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "rajeduboard",
-      "error_type": "ConnectionError"
+      "source_id": "rajasthan-university",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "ranchi-university",
