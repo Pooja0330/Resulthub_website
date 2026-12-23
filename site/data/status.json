@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-23T09:28:57.797013+00:00",
-  "scan_started_at": "2026-12-23T09:25:03.990986+00:00",
+  "last_checked_at": "2026-12-23T09:33:42.570689+00:00",
+  "scan_started_at": "2026-12-23T09:30:48.695791+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 39,
-  "sources_failed": 31,
+  "sources_succeeded": 38,
+  "sources_failed": 32,
   "new_candidates": 0,
-  "recovered_records": 73,
+  "recovered_records": 109,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 644,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, SSLError: 28, ConnectionError: 27, HTTPError: 22, ValueError: 4",
+  "failure_types": "ConnectTimeout: 99, SSLError: 28, ConnectionError: 27, HTTPError: 22, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -195,6 +195,10 @@
     {
       "source_id": "epfindia",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "esic-recruitment",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "fci-recruitment",
