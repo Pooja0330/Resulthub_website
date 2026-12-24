@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-24T18:46:06.942463+00:00",
-  "scan_started_at": "2026-12-24T18:37:42.793725+00:00",
+  "last_checked_at": "2026-12-24T18:52:45.858443+00:00",
+  "scan_started_at": "2026-12-24T18:47:44.347765+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 42,
-  "sources_failed": 28,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 62,
+  "recovered_records": 29,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, ConnectionError: 26, SSLError: 25, HTTPError: 24, TimeoutError: 6",
+  "failure_types": "ConnectTimeout: 98, ConnectionError: 25, HTTPError: 24, SSLError: 24, TimeoutError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -79,10 +79,6 @@
     {
       "source_id": "assam-rifles",
       "error_type": "ValueError"
-    },
-    {
-      "source_id": "atma",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "bel-careers",
@@ -239,10 +235,6 @@
     {
       "source_id": "hpssc",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "ibps",
-      "error_type": "SSLError"
     },
     {
       "source_id": "ibps-calendar",
@@ -426,10 +418,6 @@
     },
     {
       "source_id": "nta-data-public-notices",
-      "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
       "error_type": "TimeoutError"
     },
     {
