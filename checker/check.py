@@ -4,6 +4,7 @@
 
 import os
 import re
+import sys
 import json
 import time
 import unicodedata
@@ -21,6 +22,10 @@ import certifi
 from xml.sax.saxutils import escape as xml_escape
 import feedparser
 from bs4 import BeautifulSoup
+
+# Rules for what does not belong on an exam site (checker/quality.py).
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from quality import is_non_exam_notice  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 TOKEN = os.getenv("TG_TOKEN", "").strip()
@@ -481,7 +486,7 @@ def deduplicate_published_results(results):
     unique = []
     seen_urls = set()
     for item in results:
-        if not isinstance(item, dict):
+        if not isinstance(item, dict) or is_non_exam_notice(item.get("title")):
             continue
         normalized_url = normalize_notice_url(item.get("url") or item.get("official_url") or "")
         if not normalized_url or normalized_url in seen_urls:
@@ -647,6 +652,8 @@ def is_speculative_status_title(title):
 def is_navigation_noise_title(title):
     """Reject scraped site menus and concatenated link clusters, not real notices."""
     raw = " ".join(str(title or "").split())
+    if is_non_exam_notice(raw):
+        return True
     low = raw.lower()
     # GSEB and similar portals sometimes expose many unrelated navigation links
     # as one oversized anchor. It is not a single exam notice.

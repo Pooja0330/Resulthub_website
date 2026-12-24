@@ -16,7 +16,7 @@ function feedItemKey(item){
 // in live-alerts.js is the only source of floating notifications.
 function showLiveFeedToast(_item, _kind, _count=1){}
 let page = 1;
-const PAGE_SIZE = 30;
+const PAGE_SIZE = 10;
 
 let selectedState = "";
 let selectedRegion = "";
