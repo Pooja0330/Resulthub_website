@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-24T06:44:44.067838+00:00",
-  "scan_started_at": "2026-12-24T06:36:03.214680+00:00",
+  "last_checked_at": "2026-12-24T06:49:09.143101+00:00",
+  "scan_started_at": "2026-12-24T06:46:21.790784+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 41,
-  "sources_failed": 29,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 87,
+  "recovered_records": 40,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 644,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, ConnectionError: 28, SSLError: 27, HTTPError: 22, TimeoutError: 5",
+  "failure_types": "ConnectTimeout: 99, ConnectionError: 27, SSLError: 27, HTTPError: 23, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -85,6 +85,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "barc-careers",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "bel-careers",
       "error_type": "SSLError"
     },
@@ -118,7 +122,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bsf-recruitment",
@@ -430,10 +434,6 @@
     },
     {
       "source_id": "nta-data-public-notices",
-      "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
       "error_type": "TimeoutError"
     },
     {
