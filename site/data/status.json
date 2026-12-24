@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-24T10:40:58.190842+00:00",
-  "scan_started_at": "2026-12-24T10:37:51.030116+00:00",
+  "last_checked_at": "2026-12-24T10:46:48.051795+00:00",
+  "scan_started_at": "2026-12-24T10:42:38.639681+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 39,
-  "sources_failed": 31,
-  "new_candidates": 1,
-  "recovered_records": 112,
-  "telegram_posts_sent": 5,
+  "sources_succeeded": 38,
+  "sources_failed": 32,
+  "new_candidates": 0,
+  "recovered_records": 76,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 644,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 91, SSLError: 23, HTTPError: 22, ConnectionError: 21, TimeoutError: 12",
+  "failure_types": "ConnectTimeout: 93, ConnectionError: 25, SSLError: 23, HTTPError: 22, TimeoutError: 12",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -205,6 +205,18 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "gpsc",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "gujarat-gsssb",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "gujarat-ojas",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "haryana-psc",
       "error_type": "ConnectTimeout"
     },
@@ -213,8 +225,20 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "hpbose-results",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "hppsc",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "hpsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "hpssc",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ibps-calendar",
