@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-24T15:36:32.895734+00:00",
-  "scan_started_at": "2026-12-24T15:32:23.555554+00:00",
+  "last_checked_at": "2026-12-24T15:43:09.547976+00:00",
+  "scan_started_at": "2026-12-24T15:38:04.694115+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
-  "new_candidates": 0,
-  "recovered_records": 54,
-  "telegram_posts_sent": 0,
+  "new_candidates": 1,
+  "recovered_records": 67,
+  "telegram_posts_sent": 1,
   "alerts_pending": 0,
   "alerts_held_for_review": 652,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 97, ConnectionError: 27, SSLError: 27, HTTPError: 22, TimeoutError: 9",
+  "failure_types": "ConnectTimeout: 97, ConnectionError: 26, SSLError: 26, HTTPError: 22, TimeoutError: 8",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -114,7 +114,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bsf-recruitment",
@@ -413,20 +413,12 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "nid-dat",
-      "error_type": "ReadTimeout"
-    },
-    {
       "source_id": "nios",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nta-data-public-notices",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
@@ -455,10 +447,6 @@
     {
       "source_id": "ossc",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "osssc",
-      "error_type": "SSLError"
     },
     {
       "source_id": "patna-university",
