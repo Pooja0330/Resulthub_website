@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-24T04:13:07.731544+00:00",
-  "scan_started_at": "2026-12-24T04:08:32.464081+00:00",
+  "last_checked_at": "2026-12-24T04:22:08.420960+00:00",
+  "scan_started_at": "2026-12-24T04:14:40.881567+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
   "new_candidates": 0,
-  "recovered_records": 71,
+  "recovered_records": 88,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 644,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, SSLError: 28, ConnectionError: 27, HTTPError: 22, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 97, SSLError: 28, ConnectionError: 27, HTTPError: 22, TimeoutError: 6",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -341,6 +341,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "kerala-university",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "kurukshetra-university",
       "error_type": "HTTPError"
     },
@@ -365,8 +369,8 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "meghalaya-psc",
-      "error_type": "ConnectTimeout"
+      "source_id": "manipur-university",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "merchant-navy-imu",
@@ -423,6 +427,10 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
