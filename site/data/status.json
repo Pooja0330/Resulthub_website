@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-24T08:49:51.275516+00:00",
-  "scan_started_at": "2026-12-24T08:46:22.324704+00:00",
+  "last_checked_at": "2026-12-24T08:59:28.303686+00:00",
+  "scan_started_at": "2026-12-24T08:51:21.621319+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
-  "new_candidates": 0,
-  "recovered_records": 85,
-  "telegram_posts_sent": 0,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
+  "new_candidates": 2,
+  "recovered_records": 84,
+  "telegram_posts_sent": 2,
   "alerts_pending": 0,
   "alerts_held_for_review": 644,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 93, ConnectionError: 26, SSLError: 22, HTTPError: 20, TimeoutError: 13",
+  "failure_types": "ConnectTimeout: 93, ConnectionError: 26, SSLError: 22, HTTPError: 20, TimeoutError: 16",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -421,6 +421,14 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "nta-data-public-notices",
+      "error_type": "TimeoutError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -475,6 +483,10 @@
     {
       "source_id": "rajasthan-university",
       "error_type": "ReadTimeout"
+    },
+    {
+      "source_id": "ranchi-university",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "resultbharat-syllabus",
