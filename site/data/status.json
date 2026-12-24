@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-24T15:43:09.547976+00:00",
-  "scan_started_at": "2026-12-24T15:38:04.694115+00:00",
+  "last_checked_at": "2026-12-24T15:49:26.321808+00:00",
+  "scan_started_at": "2026-12-24T15:44:56.861639+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
-  "new_candidates": 1,
-  "recovered_records": 67,
-  "telegram_posts_sent": 1,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
+  "new_candidates": 0,
+  "recovered_records": 69,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 652,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 97, ConnectionError: 26, SSLError: 26, HTTPError: 22, TimeoutError: 8",
+  "failure_types": "ConnectTimeout: 97, ConnectionError: 28, SSLError: 26, HTTPError: 22, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -114,7 +114,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bsf-recruitment",
@@ -481,6 +481,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "rajeduboard",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "ranchi-university",
       "error_type": "TimeoutError"
     },
@@ -609,16 +613,8 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "rrc-nwr",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "rrc-secr",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rrc-ser",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "rrc-south-central",
@@ -629,20 +625,8 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "rrc-western",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "rrcb-central",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "sbi-current-openings",
-      "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "sbi-recruitment-results",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "secl-careers",
