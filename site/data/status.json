@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-24T19:32:59.784887+00:00",
-  "scan_started_at": "2026-12-24T19:28:59.377779+00:00",
+  "last_checked_at": "2026-12-24T19:42:41.729572+00:00",
+  "scan_started_at": "2026-12-24T19:34:48.435648+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 41,
+  "sources_failed": 29,
   "new_candidates": 0,
-  "recovered_records": 70,
+  "recovered_records": 52,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, ConnectionError: 29, SSLError: 24, HTTPError: 23, ValueError: 5",
+  "failure_types": "ConnectTimeout: 100, ConnectionError: 28, SSLError: 24, HTTPError: 23, TimeoutError: 6",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -126,7 +126,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bsf-recruitment",
@@ -429,11 +429,19 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "nta",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
     },
     {
       "source_id": "nta-data-public-notices",
+      "error_type": "TimeoutError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
       "error_type": "TimeoutError"
     },
     {
@@ -455,6 +463,10 @@
     {
       "source_id": "odisha-results",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "ongc-recruitment",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "osmania-university",
