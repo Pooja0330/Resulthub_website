@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-24T13:46:29.696737+00:00",
-  "scan_started_at": "2026-12-24T13:41:03.062950+00:00",
+  "last_checked_at": "2026-12-24T13:52:55.386751+00:00",
+  "scan_started_at": "2026-12-24T13:48:13.538287+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 63,
+  "recovered_records": 47,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 651,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 94, SSLError: 25, HTTPError: 22, ConnectionError: 21, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 94, SSLError: 25, HTTPError: 22, ConnectionError: 19, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -47,10 +47,6 @@
     {
       "source_id": "andhra-university",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "ap-cets",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-police",
@@ -118,7 +114,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bsf-recruitment",
