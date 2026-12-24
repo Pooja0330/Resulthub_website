@@ -1,0 +1,37 @@
+name: Send Telegram post
+
+# Sends each NEW file in telegram-posts/ to the channel once.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "telegram-posts/*.txt"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: telegram-post
+  cancel-in-progress: false
+
+jobs:
+  send:
+    # Re-running an old run must not post the same message twice.
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: blob:none
+      - name: Send new posts
+        env:
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHANNEL: ${{ secrets.TG_CHANNEL }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+        run: |
+          mapfile -t files < <(git diff --name-only --diff-filter=A "$BEFORE" "$AFTER" -- 'telegram-posts/*.txt' | sort)
+          if [ "${#files[@]}" -eq 0 ]; then echo "No new posts"; exit 0; fi
+          python3 scripts/send_telegram_posts.py "${files[@]}"
