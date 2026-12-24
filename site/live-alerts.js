@@ -163,6 +163,8 @@
     }).join("") : '<p class="grh-alert-empty">No updates have been indexed yet. Keep this page open; the panel checks the published feed periodically.</p>';
   }
   function toast(item) {
+    // Never cover the page on phones or while the privacy choice is open; the bell shows the count.
+    if (matchMedia("(max-width:680px)").matches || document.body.classList.contains("grh-consent-open")) return;
     const url="https://goresulthub.com/updates/"+encodeURIComponent(item.id||"")+".html";
     const node=document.createElement("article");
     node.className="grh-toast "+itemKindClass(item);
@@ -172,6 +174,7 @@
     node.querySelector("button").addEventListener("click",()=>node.remove());
     // Keep one shared popup only; replace the previous alert instead of stacking duplicates.
     stack.replaceChildren(node);
+    window.setTimeout(()=>node.remove(),12000);
   }
   async function poll() {
     if (busy) return;
@@ -213,17 +216,13 @@
           const detected=Date.parse(alertTimestamp(item));
           return Number.isFinite(detected) && detected<=now && now-detected<=24*60*60*1000 && !seen.has(identity(item));
         });
-        const firstRecent=recent[0];
-        if(firstRecent){
-          toast(firstRecent);
-          seen.add(identity(firstRecent));
-        }
+        // No popup on arrival: recent items are counted on the bell instead.
         const recentKeys=new Set(recent.map(identity));
         data.forEach(item=>{if(!recentKeys.has(identity(item)))seen.add(identity(item));});
         writeSeen(seen);
-        unread=Math.max(0,recent.length-(firstRecent?1:0));
+        unread=recent.length;
         updateBadge();
-        if(recent.length) status.textContent=recent.length+" recent update"+(recent.length===1?"":"s")+" detected · surfacing one at a time";
+        if(recent.length) status.textContent=recent.length+" recent update"+(recent.length===1?"":"s")+" in the last 24 hours";
         initialized=true;
       } else {
         const fresh=[];

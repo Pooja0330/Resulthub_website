@@ -46,11 +46,17 @@ MENU_LABELS = [re.compile(p, re.I) for p in (
     r"\bstaff & activities\b", r"\bcurriculum framework\b", r"\brecruitment results\b", r"\bbreadcrumb\b",
     r"\bwhy (?:join )?s(?:bi|ebi)\b", r"\bjoin sbi\b", r"\bcareer (?:growth|opportunities)\b", r"\bnss cell\b",
     r"\bstudy material\b", r"\bsports department\b", r"\bcandidate corner\b", r"\brecruitment calendar\b",
-    r"\btransparency (?:&|and) objectivity\b")]
+    r"\btransparency (?:&|and) objectivity\b", r"\balumni\b", r"\biqac\b", r"\bforeign relations\b", r"\bacademic info\b")]
 
 # Portals such as goa.gov.in: "18 DEC 2026 Power cut 18 DEC 2026 Scholarship ...".
 CAPS_DATE = r"\d{1,2} (?:JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC) 20\d\d"
 JOINED_RE = re.compile(rf"^\s*{CAPS_DATE}\b.+\b{CAPS_DATE}\s+[A-Z]")
+
+# One research scholar's own PhD result or viva. Not useful to other students, and it names a person.
+PHD_RE = re.compile(r"\bph\.?\s?d\b", re.I)
+PHD_PERSONAL_RE = re.compile(r"\bviva\b|\bresult notifications?\b|\bnotification (?:of|for the) results?\b|"
+                             r"\bph\.?\s?d\.? results? of\b|\bcourse ?work\b", re.I)
+PHD_KEEP_RE = re.compile(r"\badmissions?\b|\bentrance\b|\binterview\b|\bexamination\b(?! notification)|\bcbt\b", re.I)
 
 GENERIC_WORDS = set(
     "a and any for in is new of on or our out the to with 1 2 click here view more details download link links pdf "
@@ -71,6 +77,11 @@ def is_non_exam_notice(title):
     if BUSINESS_RE.search(title) or JOINED_RE.search(title) or is_menu_text(title):
         return True
     return bool(EVENT_RE.search(title)) and not EXAM_WORDS_RE.search(title)
+
+
+def is_personal_phd_result(title):
+    text = str(title or "")
+    return bool(PHD_RE.search(text) and PHD_PERSONAL_RE.search(text) and not PHD_KEEP_RE.search(text))
 
 
 def is_vague_title(title):
