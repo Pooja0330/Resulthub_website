@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-24T14:24:21.950001+00:00",
-  "scan_started_at": "2026-12-24T14:16:39.923970+00:00",
+  "last_checked_at": "2026-12-24T14:31:01.674914+00:00",
+  "scan_started_at": "2026-12-24T14:25:59.757299+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 36,
-  "sources_failed": 34,
+  "sources_succeeded": 41,
+  "sources_failed": 29,
   "new_candidates": 0,
-  "recovered_records": 45,
+  "recovered_records": 60,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 652,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, SSLError: 24, ConnectionError: 23, HTTPError: 23, TimeoutError: 11",
+  "failure_types": "ConnectTimeout: 98, SSLError: 26, ConnectionError: 24, HTTPError: 23, TimeoutError: 10",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -159,6 +159,22 @@
     {
       "source_id": "cisce-results",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "cisf-recruitment",
+      "error_type": "ValueError"
+    },
+    {
+      "source_id": "coal-india-careers",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "coast-guard-home",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "coast-guard-recruitment",
+      "error_type": "SSLError"
     },
     {
       "source_id": "du-exam-results-archive",
@@ -398,10 +414,6 @@
     },
     {
       "source_id": "nta-data-public-notices",
-      "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
       "error_type": "TimeoutError"
     },
     {
