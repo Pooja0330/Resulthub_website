@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-24T14:31:01.674914+00:00",
-  "scan_started_at": "2026-12-24T14:25:59.757299+00:00",
+  "last_checked_at": "2026-12-24T14:34:41.169570+00:00",
+  "scan_started_at": "2026-12-24T14:32:15.413895+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 41,
-  "sources_failed": 29,
+  "sources_succeeded": 39,
+  "sources_failed": 31,
   "new_candidates": 0,
-  "recovered_records": 60,
+  "recovered_records": 81,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 652,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, SSLError: 26, ConnectionError: 24, HTTPError: 23, TimeoutError: 10",
+  "failure_types": "ConnectTimeout: 98, SSLError: 26, ConnectionError: 25, HTTPError: 23, TimeoutError: 10",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -114,7 +114,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bsf-recruitment",
@@ -175,6 +175,14 @@
     {
       "source_id": "coast-guard-recruitment",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "drdo-careers",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "drdo-rac",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "du-exam-results-archive",
