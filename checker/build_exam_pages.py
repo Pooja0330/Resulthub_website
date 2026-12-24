@@ -8,8 +8,12 @@ Run after checker/build_seo_pages.py:
 import html
 import json
 import re
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from quality import is_non_exam_notice, is_vague_title  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "site"
@@ -390,7 +394,8 @@ def load_items():
         data = json.loads((SITE / "data" / "results.json").read_text(encoding="utf-8"))
     except (OSError, ValueError):
         return []
-    return [i for i in data if isinstance(i, dict) and not i.get("archive")]
+    return [i for i in data if isinstance(i, dict) and not i.get("archive")
+            and not is_non_exam_notice(i.get("title")) and not is_vague_title(i.get("title"))]
 
 
 def matching(items, match, exclude, source=""):

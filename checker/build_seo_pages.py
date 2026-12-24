@@ -7,9 +7,13 @@ external links; no third-party article text is copied.
 import html
 import json
 import re
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from quality import is_non_exam_notice, is_vague_title  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "site"
@@ -30,11 +34,34 @@ HUBS = [
      f"Answer Key {YEAR}: Latest Provisional & Final Keys | GoResultHub",
      f"Latest answer keys {YEAR} and response sheets from SSC, UPSC, NTA, railways and state boards, with objection dates and official links.",
      "Provisional and final answer keys with links to the issuing authority."),
-    ("latest-jobs.html", {"notification", "exam_schedule"}, "Latest Government Job Notifications & Exam Schedules",
-     f"Latest Govt Jobs {YEAR}: Notifications & Exam Dates | GoResultHub",
-     f"Latest government job notifications {YEAR} from central and state recruitment boards: vacancies, last dates and exam schedules, with official links.",
-     "Recruitment notifications and exam schedules published by official authorities."),
+    ("latest-jobs.html", {"notification"}, "Latest Government Job Notifications",
+     f"Latest Govt Jobs {YEAR}: Recruitment Notifications | GoResultHub",
+     f"Latest government job notifications {YEAR} from central and state recruitment boards: vacancies, corrections and last dates, with official links.",
+     "Recruitment notifications published by official authorities."),
+    ("latest-admissions.html", HUB_CATEGORIES, "Latest Admissions & Counselling",
+     f"Admissions {YEAR}: Counselling, Entrance & Merit Lists | GoResultHub",
+     f"Admission notices {YEAR} from universities and entrance exams: counselling rounds, merit lists and last dates, with official links.",
+     "Admission, counselling and entrance notices from universities and exam bodies."),
+    ("latest-exam-dates.html", {"exam_schedule"}, "Latest Exam Dates & Schedules",
+     f"Exam Dates {YEAR}: Latest Schedules & Date Sheets | GoResultHub",
+     f"Latest exam dates {YEAR}: schedules, date sheets, postponements and interview dates from official exam bodies.",
+     "Exam dates, date sheets, changes and interview schedules from official sites."),
 ]
+ADMISSION_RE = re.compile(r"admission|counsel+ing|ph\.?d|entrance", re.I)
+
+
+def in_hub(hub, item):
+    """Which list page an item belongs to. Admission notices stay out of the jobs page."""
+    if str(item.get("category") or "") not in hub[1]:
+        return False
+    admission = bool(ADMISSION_RE.search(str(item.get("title") or "")))
+    if hub[0] == "latest-admissions.html":
+        return admission
+    if hub[0] == "latest-jobs.html":
+        return not admission
+    return True
+
+
 # Pages that most students search for, linked from every hub so Google finds them quickly.
 POPULAR = [
     ("upsc-cse-2026.html", "UPSC result"), ("ssc-cgl-2026.html", "SSC CGL result"), ("exam-ssc-chsl.html", "SSC CHSL result"),
@@ -111,6 +138,8 @@ def is_live_item(item):
     if item.get("archive") or item.get("reported_only") or ident.startswith("pib-"):
         return False
     if str(item.get("category") or "") not in HUB_CATEGORIES:
+        return False
+    if is_non_exam_notice(title) or is_vague_title(title):
         return False
     nav_hits = len(NAV_RE.findall(title))
     return 8 <= len(title) <= 200 and not NOISE_RE.search(title) and nav_hits < 3
@@ -313,6 +342,8 @@ HUB_INTRO = {
     "admit-cards.html": "An admit card (hall ticket) is your entry pass for the exam. Download it only from the official link, check your name, photograph, date, time and centre, and carry a printed copy with a valid photo ID. If any detail is wrong, contact the authority helpdesk early. If the site is slow, see our guide on <a href=\"result-website-not-opening.html\">what to do when a website is not opening</a>.",
     "answer-keys.html": "Answer keys let you estimate your score after an exam. A provisional key can change after candidates raise objections, while a final key is used for the result. Compare your responses with the key, apply the official marking scheme, and note the objection deadline and fee if you plan to challenge an answer.",
     "latest-jobs.html": "Recruitment notifications explain who can apply, the vacancies, the age limit, the fee and the last date. Read the full official notice before you apply, keep your documents ready, and apply only on the official website named in the notice. Never pay an agent to submit an application. For selection stages, see our <a href=\"ibps-po-clerk-selection-process.html\">IBPS selection process guide</a>.",
+    "latest-admissions.html": "Admission notices cover application windows, merit lists, counselling rounds and document checks. Before each round, confirm three things in the official notice: the last date, the fee, and the documents you must bring or upload. Missing the reporting date usually means losing the seat, even if your name is on the list.",
+    "latest-exam-dates.html": "Exam dates can change after they are announced, so check the official notice again a few days before you travel. A schedule normally gives the date and shift, while your centre and reporting time come later on the city slip or <a href=\"admit-cards.html\">admit card</a>.",
 }
 
 
@@ -375,7 +406,7 @@ def inject_homepage(items):
     rows = "".join(
         f'<li><a href="updates/{esc(str(it["id"]))}.html">{esc(short(it.get("title") or it.get("exam"), 140))}</a> '
         f'<small>{esc(short(it.get("source_name") or it.get("authority") or "Official source", 50))}</small></li>'
-        for it in items[:30])
+        for it in items[:HOME_LATEST])
     block = (f'{START}<div class="seo-static-latest"><ul style="list-style:none;padding:0;margin:0;line-height:1.9">{rows}</ul>'
              f'{hub_nav()}</div>{END}')
     if START in text and END in text:
@@ -396,6 +427,7 @@ GRID_START, GRID_END = "<!--HOME-GRID-START-->", "<!--HOME-GRID-END-->"
 _CLEAN_PATTERNS = [
     r"\bcl\w{1,3}k\s+here\s+(?:to|for)\s+(?:view/?\s*)?(?:down\w*|view|check|see|apply)?\s*(?:the\s+)?",
     r"\bcl\w{1,3}k\s+here\b", r"format:\s*pdf.*$", r"\bpdf\s*\(\s*[\d.]+\s*[km]b\s*\)", r"\(\s*[\d.]+\s*[km]b\s*\)",
+    r"\s*-?\s*\bpdf size\b.*$", r"\bnew\s+picture_.*$", r"\bnew\s+\d.*$", r"\bview\s*$", r"^\s*\d{1,2}\s+[a-z]{3}\s+(?=[a-z])",
     r"open in your browser.*$", r"\bread\s+more\b", r"\bview\s+details?\b", r"\bnew!?$", r"\bnew!",
     r"^\s*(?:\d{1,2}[./-]\d{1,2}[./-]\d{2,4}|\d{1,2}\s+\d{1,2}\s+\w{3}\s+\d{4}|\d{1,2}\s+\w{3,9},?\s+\d{4})\s*[-:|–]?\s*",
     r"^\s*\d{1,3}\s+(?=[A-Za-z])", r"^\s*\d{1,3}[.)]\s*",
@@ -431,8 +463,8 @@ GRID_BOXES = [
     ("Admit Cards", "admit-cards.html", lambda i: i.get("category") == "admit_card"),
     ("Latest Jobs", "latest-jobs.html", lambda i: i.get("category") == "notification" and not re.search(r"admission|ph\.?d|semester|scholarship", str(i.get("title") or ""), re.I)),
     ("Answer Keys", "answer-keys.html", lambda i: i.get("category") == "answer_key"),
-    ("Admissions", "latest-jobs.html", lambda i: bool(re.search(r"admission|counsel+ing|ph\.?d|entrance", str(i.get("title") or ""), re.I))),
-    ("Exam Dates & Schedules", "latest-jobs.html", lambda i: i.get("category") == "exam_schedule"),
+    ("Admissions", "latest-admissions.html", lambda i: bool(ADMISSION_RE.search(str(i.get("title") or "")))),
+    ("Exam Dates & Schedules", "latest-exam-dates.html", lambda i: i.get("category") == "exam_schedule"),
 ]
 
 GRID_CSS = ("<style>.rh-grid{max-width:1180px;margin:22px auto 8px;padding:0 16px;display:grid;"
@@ -453,6 +485,11 @@ GRID_CSS = ("<style>.rh-grid{max-width:1180px;margin:22px auto 8px;padding:0 16p
             ".rh-search-wrap{padding:0 16px}.rh-search input{flex:1;min-width:0;border:0;outline:0;padding:13px 14px;"
             "font:inherit;font-size:1rem;border-radius:10px}.rh-search button{border:0;border-radius:10px;background:#174f9c;"
             "color:#fff;font-weight:800;padding:0 22px;cursor:pointer;font-size:.95rem}"
+            ".rh-guides{max-width:1180px;margin:26px auto 8px;padding:0 16px}.rh-guides h2{margin:0;color:#17345b}"
+            ".rh-guides p{margin:4px 0 12px;color:#5b6d84}"
+            ".rh-guide-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}"
+            ".rh-guide-list a{display:block;background:#fff;border:1px solid #d6e2f2;border-radius:12px;padding:13px 15px;text-decoration:none;color:#123c75}"
+            ".rh-guide-list a:hover{border-color:#174f9c}.rh-guide-list span{display:block;margin-top:3px;color:#5b6d84;font-size:.86rem;line-height:1.45}"
             "@media(max-width:580px){.rh-search button{padding:0 14px}}</style>")
 GRID_SEARCH = ('<div class="rh-search-wrap"><form class="rh-search" id="rhSearch" action="./#updates" method="get" role="search">'
                '<label class="sr" for="rhSearchInput">Search exams, results and jobs</label>'
@@ -472,13 +509,43 @@ def grid_rank(item):
             sort_key(item))
 
 
+# Guides and full exam pages shown first on the homepage, above the notice boxes.
+HOME_GUIDES = [
+    ("ibps-po-2026.html", "IBPS PO 2026", "Every stage with dates, and what to do before the interview"),
+    ("ssc-cgl-2026.html", "SSC CGL 2026", "Timeline, result steps and latest SSC notices"),
+    ("upsc-cse-2026.html", "UPSC Civil Services 2026", "Prelims to final list, with official links"),
+    ("sbi-po-2026.html", "SBI PO 2026", "Dates, stages and how to check your result"),
+    ("rrb-ntpc-2026.html", "RRB NTPC 2026", "Exam stages, score cards and zone websites"),
+    ("jee-main-2027.html", "JEE Main 2027", "Session dates, city slip, admit card and result"),
+    ("neet-ug-2027.html", "NEET UG 2027", "Dates, admit card, answer key and score card"),
+    ("ca-exam-january-2027.html", "CA January 2027", "Foundation, Inter and Final exam updates"),
+    ("how-to-check-upsc-result.html", "How to check a UPSC result", "Find your roll number in the PDF, step by step"),
+    ("ibps-po-clerk-selection-process.html", "IBPS selection process", "How PO and Clerk selection works"),
+    ("result-website-not-opening.html", "Result website not opening?", "Safe things to try on result day"),
+    ("ielts-score-guide.html", "IELTS scores explained", "What your band score means"),
+]
+HOME_ROWS = 6   # notices per box on the homepage
+HOME_LATEST = 10  # rows in the plain list lower down
+
+
+def render_guides():
+    cards = "".join(f'<a href="{u}"><strong>{esc(t)}</strong><span>{esc(d)}</span></a>'
+                    for u, t, d in HOME_GUIDES if (SITE / u).exists())
+    if not cards:
+        return ""
+    return ('<section class="rh-guides" aria-labelledby="rhGuidesTitle"><h2 id="rhGuidesTitle">Student guides and exam pages</h2>'
+            '<p>Dates, stages and result steps for the exams students ask about most. '
+            '<a href="guides.html">See all guides</a></p>'
+            f'<div class="rh-guide-list">{cards}</div></section>')
+
+
 def render_grid(live):
     now = datetime.now(timezone.utc)
     recent = [i for i in live if age_days(i) <= 21]
     pool = sorted(recent or live, key=grid_rank, reverse=True)
-    boxes = []
+    boxes, used = [], set()  # used: a notice appears in one box only
     for title, more, test in GRID_BOXES:
-        rows, seen = [], set()
+        rows, seen, per_source = [], set(), {}
         for it in pool:
             if title != "Admissions" and LOW_VALUE_RE.search(str(it.get("title") or "")):
                 continue
@@ -486,9 +553,14 @@ def render_grid(live):
                 continue
             name = clean_title(it.get("title") or it.get("exam"))
             key = name.lower()[:70]
-            if len(name) < 18 or key in seen:
+            if len(name) < 18 or key in seen or key in used:
                 continue
+            source_key = str(it.get("source_name") or it.get("authority") or "")
+            if per_source.get(source_key, 0) >= 2:  # keep a mix of authorities
+                continue
+            per_source[source_key] = per_source.get(source_key, 0) + 1
             seen.add(key)
+            used.add(key)
             when = str(it.get("detected_at") or "")
             fresh = False
             try:
@@ -499,14 +571,14 @@ def render_grid(live):
             rows.append(f'<li><a href="updates/{esc(str(it["id"]))}.html">{esc(short(name, 120))}</a>'
                         + ('<span class="rh-new">NEW</span>' if fresh else "")
                         + f'<small>{esc(src)}</small></li>')
-            if len(rows) >= 20:
+            if len(rows) >= HOME_ROWS:
                 break
         if rows:
             boxes.append(f'<section class="rh-box"><h2>{esc(title)}</h2><ul>{"".join(rows)}</ul>'
                          f'<a class="rh-more" href="{more}">View more {esc(title.lower())} →</a></section>')
     links = ('<p><a href="all-exams.html">All exams</a> · <a href="states-exam-results.html">Results by state</a> · '
              '<a href="https://t.me/+syZNzwGOHGc0YTBl" target="_blank" rel="noopener noreferrer">Join Telegram for instant alerts</a></p>')
-    return (f'{GRID_START}{GRID_CSS}{GRID_SEARCH}{TG_BANNER}<div class="rh-grid-head"><h2>Latest updates at a glance</h2>{links}</div>'
+    return (f'{GRID_START}{GRID_CSS}{GRID_SEARCH}{render_guides()}{TG_BANNER}<div class="rh-grid-head"><h2>Latest updates at a glance</h2>{links}</div>'
             f'<div class="rh-grid">{"".join(boxes)}</div>{GRID_END}')
 
 
@@ -617,7 +689,7 @@ def build():
     for item in feeds:
         if isinstance(item, dict):
             ident = str(item.get("id") or "").strip()
-            if ident and ident not in unique:
+            if ident and ident not in unique and not is_non_exam_notice(item.get("title")):
                 unique[ident] = item
     urls = {BASE + path: "" for path in BASE_SITEMAP}
     live = dedupe_by_title(sorted((i for i in unique.values() if is_live_item(i)), key=sort_key, reverse=True))
@@ -626,7 +698,7 @@ def build():
         by_cat.setdefault(str(it.get("category") or ""), []).append(it)
     today_iso = datetime.now(timezone.utc).date().isoformat()
     for hub in HUBS:
-        items = [i for i in live if str(i.get("category") or "") in hub[1]][:100]
+        items = [i for i in live if in_hub(hub, i)][:100]
         (SITE / hub[0]).write_text(render_hub(hub, items), encoding="utf-8")
         urls[f"{BASE}/{hub[0]}"] = today_iso
     inject_homepage(live)
