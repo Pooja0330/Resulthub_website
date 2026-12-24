@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-24T20:32:57.072370+00:00",
-  "scan_started_at": "2026-12-24T20:29:53.063198+00:00",
+  "last_checked_at": "2026-12-24T20:40:04.022195+00:00",
+  "scan_started_at": "2026-12-24T20:34:44.222139+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 85,
+  "recovered_records": 105,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, ConnectionError: 25, SSLError: 24, HTTPError: 23, ValueError: 5",
+  "failure_types": "ConnectTimeout: 98, ConnectionError: 25, HTTPError: 24, SSLError: 24, ValueError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -281,6 +281,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "indiapost-gds",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "itbp-recruitment",
       "error_type": "ConnectTimeout"
     },
@@ -307,6 +311,10 @@
     {
       "source_id": "jkssb",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "jnu",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "karnataka-board",
