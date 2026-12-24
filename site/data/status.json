@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-24T14:07:37.279534+00:00",
-  "scan_started_at": "2026-12-24T14:04:18.752110+00:00",
+  "last_checked_at": "2026-12-24T14:15:12.518871+00:00",
+  "scan_started_at": "2026-12-24T14:09:18.258382+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 44,
   "sources_failed": 26,
-  "new_candidates": 4,
-  "recovered_records": 65,
-  "telegram_posts_sent": 4,
+  "new_candidates": 0,
+  "recovered_records": 88,
+  "telegram_posts_sent": 5,
   "alerts_pending": 0,
   "alerts_held_for_review": 652,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, ConnectionError: 26, SSLError: 26, HTTPError: 24, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 98, SSLError: 24, ConnectionError: 23, HTTPError: 23, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -159,30 +159,6 @@
     {
       "source_id": "cisce-results",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "cisf-recruitment",
-      "error_type": "ValueError"
-    },
-    {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "coast-guard-home",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "coast-guard-recruitment",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "drdo-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "drdo-rac",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "du-exam-results-archive",
@@ -365,6 +341,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "manipur-university",
+      "error_type": "ReadTimeout"
+    },
+    {
       "source_id": "mizoram-psc",
       "error_type": "HTTPError"
     },
@@ -483,10 +463,6 @@
     {
       "source_id": "ranchi-university",
       "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "rbi-opportunities",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "resultbharat-syllabus",
