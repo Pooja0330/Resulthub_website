@@ -1,24 +1,24 @@
 {
-  "last_checked_at": "2026-12-24T12:31:48.387143+00:00",
-  "scan_started_at": "2026-12-24T12:26:32.264870+00:00",
+  "last_checked_at": "2026-12-24T12:36:10.732220+00:00",
+  "scan_started_at": "2026-12-24T12:33:19.684096+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 89,
-  "telegram_posts_sent": 0,
+  "recovered_records": 28,
+  "telegram_posts_sent": 2,
   "alerts_pending": 0,
-  "alerts_held_for_review": 644,
+  "alerts_held_for_review": 651,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
     "Generic navigation or irrelevant title; held for review.": 112,
     "Existing backlog held for review after stricter filtering.": 241,
     "Generic, irrelevant, or unclassifiable title; held for review.": 31,
-    "Generic, irrelevant, speculative, or unclassifiable title.": 162,
+    "Generic, irrelevant, speculative, or unclassifiable title.": 169,
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 93, ConnectionError: 26, SSLError: 24, HTTPError: 21, TimeoutError: 12",
+  "failure_types": "ConnectTimeout: 97, ConnectionError: 28, SSLError: 26, HTTPError: 21, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -49,10 +49,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "ap-cets",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "ap-police",
       "error_type": "ConnectTimeout"
     },
@@ -78,7 +74,7 @@
     },
     {
       "source_id": "asrb",
-      "error_type": "TimeoutError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "assam-rifles",
@@ -86,7 +82,7 @@
     },
     {
       "source_id": "bel-careers",
-      "error_type": "TimeoutError"
+      "error_type": "SSLError"
     },
     {
       "source_id": "bihar-daroga",
@@ -122,7 +118,7 @@
     },
     {
       "source_id": "bsf-recruitment",
-      "error_type": "HTTPError"
+      "error_type": "ValueError"
     },
     {
       "source_id": "bssc",
@@ -294,7 +290,7 @@
     },
     {
       "source_id": "jipmer",
-      "error_type": "TimeoutError"
+      "error_type": "SSLError"
     },
     {
       "source_id": "jkbose",
@@ -363,10 +359,6 @@
     {
       "source_id": "manipur-board",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "merchant-navy-imu",
-      "error_type": "SSLError"
     },
     {
       "source_id": "mizoram-psc",
@@ -449,16 +441,12 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "osssc",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "patna-university",
       "error_type": "SSLError"
     },
     {
       "source_id": "pgimer",
-      "error_type": "TimeoutError"
+      "error_type": "SSLError"
     },
     {
       "source_id": "punjab-psc",
@@ -478,7 +466,11 @@
     },
     {
       "source_id": "rajasthan-university",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rajeduboard",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "resultbharat-syllabus",
@@ -486,7 +478,7 @@
     },
     {
       "source_id": "rites-careers",
-      "error_type": "TimeoutError"
+      "error_type": "SSLError"
     },
     {
       "source_id": "rpsc",
@@ -590,7 +582,7 @@
     },
     {
       "source_id": "rrc-ncr",
-      "error_type": "HTTPError"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "rrc-ner",
@@ -650,11 +642,11 @@
     },
     {
       "source_id": "territorial-army",
-      "error_type": "TimeoutError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "tnea",
-      "error_type": "TimeoutError"
+      "error_type": "HTTPError"
     },
     {
       "source_id": "tnmrbrecruit",
@@ -686,7 +678,7 @@
     },
     {
       "source_id": "ts-eapcet",
-      "error_type": "TimeoutError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "tspsc",
@@ -694,7 +686,7 @@
     },
     {
       "source_id": "uiic-recruitment",
-      "error_type": "TimeoutError"
+      "error_type": "HTTPError"
     },
     {
       "source_id": "up-board",
