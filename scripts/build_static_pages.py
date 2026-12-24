@@ -65,6 +65,8 @@ def trust_pages():
         "About GoResultHub",
         f"""<p class="lead">GoResultHub is an independent website built to help students find exam results, admit cards, answer keys and job notices quickly, and to explain what to do with them.</p>
 <p>Result days are stressful. Official websites slow down or crash under heavy traffic, notices are buried inside long PDFs, and fake "result" websites appear within minutes. We started GoResultHub to give students one clean place to see what has been announced, open the <strong>official</strong> link, and understand the next step.</p>
+<h2>Who runs GoResultHub</h2>
+<p>GoResultHub is run by <strong>Pooja Mahant</strong> from India. The notice lists are collected automatically from official websites. The guides are prepared separately from official notices and other published sources, with AI tools used to help write and check them.</p>
 <h2>What we do</h2>
 <ul>
 <li><strong>Monitor official websites.</strong> Our system checks the websites of examination bodies, commissions, boards and universities throughout the day and lists new notices as they appear.</li>
@@ -443,7 +445,7 @@ def build_guides():
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in g["faqs"]]}
         art_ld = {"@context": "https://schema.org", "@type": "Article", "headline": g["h1"], "description": g["desc"],
                   "mainEntityOfPage": f'{BASE}/{g["slug"]}.html', "inLanguage": "en-IN",
-                  "author": {"@type": "Organization", "name": "GoResultHub Editorial Team", "url": BASE + "/"},
+                  "author": {"@type": "Person", "name": "Pooja Mahant", "url": BASE + "/about.html"},
                   "publisher": {"@type": "Organization", "name": "GoResultHub", "url": BASE + "/"},
                   "datePublished": g.get("date", "2026-12-03"), "dateModified": g.get("date", "2026-12-03")}
         crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -451,7 +453,7 @@ def build_guides():
             {"@type": "ListItem", "position": 2, "name": "Guides", "item": BASE + "/guides.html"},
             {"@type": "ListItem", "position": 3, "name": g["h1"], "item": f'{BASE}/{g["slug"]}.html'}]}
         name, link = g["official"]
-        inner = (f'<p class="byline">By GoResultHub Editorial Team &middot; Reviewed {REVIEWED} &middot; {g["minutes"]} min read</p>'
+        inner = (f'<p class="byline">By <a href="about.html">Pooja Mahant</a>, GoResultHub &middot; Updated {REVIEWED} &middot; {g["minutes"]} min read</p>'
                  + key_facts(g["facts"])
                  + g["body"]
                  + faq(g["faqs"])
@@ -467,7 +469,7 @@ def build_guides():
         f'<span>{g["minutes"]} min read &rarr;</span></a>' for g in GUIDES_DEFS)
     body = ('<main class="prose-wrap wide"><article class="prose"><p class="eyebrow dark">STUDENT GUIDES</p>'
             '<h1>Exam result and score guides</h1>'
-            '<p class="lead">Plain-language, step-by-step guides written by our editorial team. Each one links to the official source so you can verify every detail.</p>'
+            '<p class="lead">Plain-language, step-by-step guides for students. Each one links to the official source so you can verify every detail.</p>'
             f'<div class="guide-grid">{cards}</div>'
             '<h2>Full exam pages</h2><p>Dates, admit card, exam day and result steps for one exam.</p>'
             '<ul class="related"><li><a href="ca-exam-january-2027.html">CA January 2027</a></li><li><a href="jee-main-2027.html">JEE Main 2027</a></li>'

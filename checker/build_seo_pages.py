@@ -512,17 +512,17 @@ def grid_rank(item):
 
 # Guides and full exam pages shown first on the homepage, above the notice boxes.
 HOME_GUIDES = [
+    ("cat-2026.html", "CAT 2026 result", "Result is out: scorecard, percentile and next steps"),
     ("ca-exam-january-2027.html", "CA January 2027", "Admit card is out: paper dates, timings and passing marks"),
+    ("rrb-ntpc-2026.html", "RRB NTPC 2026", "CBT 1 dates, admit card timing and the Graduate final result"),
     ("jee-main-2027.html", "JEE Main 2027", "City slip on 30 December, exam-day timings and percentile explained"),
+    ("gate-2027.html", "GATE 2027", "Paper-wise schedule is out, with a study plan"),
     ("cbse-board-exam-2027.html", "CBSE board exams 2027", "Class 10 and 12 dates, with free days before each paper"),
-    ("ibps-po-2026.html", "IBPS PO 2026", "Every stage with dates, and what to do before the interview"),
-    ("ssc-cgl-2026.html", "SSC CGL 2026", "Timeline, result steps and latest SSC notices"),
-    ("upsc-cse-2026.html", "UPSC Civil Services 2026", "Prelims to final list, with official links"),
-    ("sbi-po-2026.html", "SBI PO 2026", "Dates, stages and how to check your result"),
-    ("rrb-ntpc-2026.html", "RRB NTPC 2026", "Exam stages, score cards and zone websites"),
-    ("neet-ug-2027.html", "NEET UG 2027", "Dates, admit card, answer key and score card"),
-    ("how-to-check-upsc-result.html", "How to check a UPSC result", "Find your roll number in the PDF, step by step"),
-    ("ibps-po-clerk-selection-process.html", "IBPS selection process", "How PO and Clerk selection works"),
+    ("ssc-cgl-2026.html", "SSC CGL 2026", "Tier 1 result status and what comes next"),
+    ("ibps-po-2026.html", "IBPS PO 2026", "Interviews over: when to expect the final result"),
+    ("sbi-po-2026.html", "SBI PO 2026", "Interview stage and final merit rules"),
+    ("upsc-cse-2026.html", "UPSC Civil Services 2026", "Interview dates and the road to the final list"),
+    ("neet-ug-2027.html", "NEET UG 2027", "What is announced so far, and what is not"),
     ("result-website-not-opening.html", "Result website not opening?", "Safe things to try on result day"),
 ]
 HOME_ROWS = 6   # notices per box on the homepage
