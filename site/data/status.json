@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-24T14:15:12.518871+00:00",
-  "scan_started_at": "2026-12-24T14:09:18.258382+00:00",
+  "last_checked_at": "2026-12-24T14:24:21.950001+00:00",
+  "scan_started_at": "2026-12-24T14:16:39.923970+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 36,
+  "sources_failed": 34,
   "new_candidates": 0,
-  "recovered_records": 88,
-  "telegram_posts_sent": 5,
+  "recovered_records": 45,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 652,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, SSLError: 24, ConnectionError: 23, HTTPError: 23, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 98, SSLError: 24, ConnectionError: 23, HTTPError: 23, TimeoutError: 11",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -401,6 +401,10 @@
       "error_type": "TimeoutError"
     },
     {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -439,6 +443,10 @@
     {
       "source_id": "pondicherry-university-old-results",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "powergrid-jobs",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "punjab-psc",
@@ -589,8 +597,16 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "rrc-nwr",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "rrc-secr",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rrc-ser",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "rrc-south-central",
@@ -601,8 +617,20 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "rrc-western",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "rrcb-central",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "sbi-current-openings",
+      "error_type": "TimeoutError"
+    },
+    {
+      "source_id": "sbi-recruitment-results",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "secl-careers",
