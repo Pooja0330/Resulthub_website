@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from quality import is_non_exam_notice, is_vague_title
+from quality import is_non_exam_notice, is_personal_phd_result, is_vague_title
 
 
 class QualityTests(unittest.TestCase):
@@ -30,6 +30,14 @@ class QualityTests(unittest.TestCase):
         ):
             self.assertFalse(is_non_exam_notice(title), title)
             self.assertFalse(is_vague_title(title), title)
+
+    def test_personal_phd_results(self):
+        for title in ("Ph.D Notification for the result of Gayatri Swain", "PhD Result Notification-75 2026",
+                      "Notice for Ph.D. Result Notification of Biswajit Dey"):
+            self.assertTrue(is_personal_phd_result(title), title)
+        for title in ("Dept of Law: Pre-PhD Admission Result 2026-27", "Interview schedule for Ph.D. Admission 2026-27",
+                      "ICAR 2026 Score card - PhD", "Ph.D. Programs - 2026-27 : CBT Test Results"):
+            self.assertFalse(is_personal_phd_result(title), title)
 
     def test_vague_titles(self):
         self.assertTrue(is_vague_title("Exam Schedule"))

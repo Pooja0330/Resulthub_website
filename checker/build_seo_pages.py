@@ -13,7 +13,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from quality import is_non_exam_notice, is_vague_title  # noqa: E402
+from quality import is_non_exam_notice, is_personal_phd_result, is_vague_title  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "site"
@@ -139,7 +139,7 @@ def is_live_item(item):
         return False
     if str(item.get("category") or "") not in HUB_CATEGORIES:
         return False
-    if is_non_exam_notice(title) or is_vague_title(title):
+    if is_non_exam_notice(title) or is_vague_title(title) or is_personal_phd_result(title):
         return False
     nav_hits = len(NAV_RE.findall(title))
     return 8 <= len(title) <= 200 and not NOISE_RE.search(title) and nav_hits < 3
@@ -364,7 +364,7 @@ def render_hub(hub, items):
     for it in items:
         when = date_value(it.get("detected_at") or it.get("published"))
         auth = it.get("source_name") or it.get("authority") or "Official source"
-        rows.append(f'<li><a href="updates/{esc(str(it["id"]))}.html">{esc(short(it.get("title") or it.get("exam"), 150))}</a>'
+        rows.append(f'<li><a href="updates/{esc(str(it["id"]))}.html">{esc(short(clean_title(it.get("title") or it.get("exam")) or it.get("title"), 150))}</a>'
                     f'<small>{esc(short(auth, 60))}' + (f" · {esc(when)}" if when else "") + "</small></li>")
     item_list = safe_json({
         "@context": "https://schema.org", "@type": "ItemList", "name": h1, "url": canonical,
@@ -427,6 +427,7 @@ GRID_START, GRID_END = "<!--HOME-GRID-START-->", "<!--HOME-GRID-END-->"
 _CLEAN_PATTERNS = [
     r"\bcl\w{1,3}k\s+here\s+(?:to|for)\s+(?:view/?\s*)?(?:down\w*|view|check|see|apply)?\s*(?:the\s+)?",
     r"\bcl\w{1,3}k\s+here\b", r"format:\s*pdf.*$", r"\bpdf\s*\(\s*[\d.]+\s*[km]b\s*\)", r"\(\s*[\d.]+\s*[km]b\s*\)",
+    r"\barrow_right_alt\b", r"^\s*20\d\d\s+\d{1,2}\s+(?:st|nd|rd|th)\s+[a-z]{3}\b", r"\bposted on [a-z]{3} \d{1,2}, 20\d\d$",
     r"\s*-?\s*\bpdf size\b.*$", r"\bnew\s+picture_.*$", r"\bnew\s+\d.*$", r"\bview\s*$", r"^\s*\d{1,2}\s+[a-z]{3}\s+(?=[a-z])",
     r"open in your browser.*$", r"\bread\s+more\b", r"\bview\s+details?\b", r"\bnew!?$", r"\bnew!",
     r"^\s*(?:\d{1,2}[./-]\d{1,2}[./-]\d{2,4}|\d{1,2}\s+\d{1,2}\s+\w{3}\s+\d{4}|\d{1,2}\s+\w{3,9},?\s+\d{4})\s*[-:|–]?\s*",

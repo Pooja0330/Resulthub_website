@@ -13,7 +13,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from quality import is_non_exam_notice, is_vague_title  # noqa: E402
+from quality import is_non_exam_notice, is_personal_phd_result, is_vague_title  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "site"
@@ -199,7 +199,7 @@ EXAMS = [
      ["A computer-based test.", "Rank card.", "Web counselling."]),
     # ---------- School boards ----------
     ("cbse-board", "CBSE Class 10 and 12", "School boards", "Central Board of Secondary Education", "https://www.cbse.gov.in/",
-     r"\bCBSE\b", r"CTET|Scholarship|SCHOLARSHIP",
+     r"\bCBSE\b", r"CTET|Scholarship|SCHOLARSHIP|Sub Cadre",
      "CBSE conducts the Class 10 and Class 12 board exams for its affiliated schools across India and abroad.",
      ["Board exams, usually in February and March.", "Results, usually around May, on the CBSE results website, DigiLocker and UMANG.",
       "Re-evaluation and supplementary (compartment) exams after the results."]),
@@ -338,35 +338,6 @@ FOOTER = ('<footer><div><a class="brand footbrand" href="./"><span class="logo">
           '<a href="disclaimer.html">Disclaimer</a><a href="contact.html">Contact</a></div>'
           '<p class="copyright">&copy; 2026 GoResultHub. All rights reserved.</p></footer>')
 
-LIVE_JS = r'''<script>
-(async()=>{
- const list=document.getElementById("examLive");if(!list)return;
- const match=new RegExp(list.dataset.match,"i"),exclude=list.dataset.exclude?new RegExp(list.dataset.exclude,"i"):null,src=list.dataset.source?new RegExp(list.dataset.source,"i"):null;
- try{
-  const res=await fetch("data/results.json?t="+Date.now(),{cache:"no-store"});
-  if(!res.ok)return;
-  const data=await res.json();
-  const norm=t=>(t||"").toLowerCase().replace(/[^a-z]+/g," ").trim().slice(0,60);
-  const items=(Array.isArray(data)?data:[]).filter(i=>{const t=i.title||"";return !i.archive&&(match.test(t)||(src&&src.test(i.source_name||"")))&&!(exclude&&exclude.test(t));})
-   .sort((a,b)=>String(b.detected_at||"").localeCompare(String(a.detected_at||"")));
-  const seen=new Set(),rows=[];
-  for(const i of items){
-   const k=norm(i.title);if(!k||seen.has(k))continue;seen.add(k);
-   let url="";try{const u=new URL(i.url||i.official_url||"");if(u.protocol==="https:")url=u.href;}catch(e){}
-   const d=i.detected_at?new Date(i.detected_at).toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}):"";
-   const row=document.createElement("article");row.className="priority-exam-row";
-   const tag=document.createElement("span");tag.className="priority-exam-tag";tag.textContent=(i.category||"update").replace(/_/g," ");
-   const copy=document.createElement("div");copy.className="priority-exam-copy";
-   const a=document.createElement("a");a.className="priority-exam-title-link";a.href=i.id?"updates/"+encodeURIComponent(i.id)+".html":(url||"#");a.textContent=(i.title||"").slice(0,160);
-   const sm=document.createElement("small");sm.textContent=(i.source_name||i.authority||"Official source")+" · "+d;
-   copy.append(a,sm);row.append(tag,copy);
-   if(url){const v=document.createElement("a");v.className="priority-exam-view-link";v.href=url;v.target="_blank";v.rel="noopener noreferrer";v.textContent="Official link ↗";row.append(v);}
-   rows.push(row);if(rows.length>=12)break;
-  }
-  if(rows.length)list.replaceChildren(...rows);
- }catch(e){}
-})();
-</script>'''
 
 CATEGORY_LABEL = {"result": "Result", "admit_card": "Admit card", "answer_key": "Answer key",
                   "notification": "Notification", "merit_list": "Merit list", "cutoff": "Cut-off",
@@ -395,7 +366,8 @@ def load_items():
     except (OSError, ValueError):
         return []
     return [i for i in data if isinstance(i, dict) and not i.get("archive")
-            and not is_non_exam_notice(i.get("title")) and not is_vague_title(i.get("title"))]
+            and not is_non_exam_notice(i.get("title")) and not is_vague_title(i.get("title"))
+            and not is_personal_phd_result(i.get("title"))]
 
 
 def matching(items, match, exclude, source=""):
@@ -535,7 +507,6 @@ def render_exam(e, items, related):
 <div class="official-box"><strong>Independent website.</strong> GoResultHub is not connected with {esc(body)}. If anything here differs from an official notice, the official notice is correct. Spotted a mistake? <a href="contact.html">Tell us</a>.</div>
 </article></main>
 {FOOTER}
-{LIVE_JS}
 <script src="cookie-consent.js" defer></script><script src="monetization.js" defer></script></body></html>
 '''
 

@@ -1,43 +1,39 @@
-/* GoResultHub: English is the required display language.
- * Google Translate is constrained to English; original official links remain unchanged.
+/* GoResultHub: optional translation of notice titles into English.
+ * Nothing loads from Google until the visitor presses the footer button, so the
+ * Google bar no longer opens on every visit. Official links are never changed.
  */
 (() => {
   "use strict";
   document.documentElement.lang = "en";
-  document.documentElement.setAttribute("translate", "yes");
-
-  // Ask Google's website translation widget to use automatic source detection
-  // and English as the only target language.
+  const expire = "=; path=/; max-age=0; SameSite=Lax";
+  // Clear the cookie that older versions of this file set for every visitor.
   try {
-    const cookie = "googtrans=/auto/en; path=/; max-age=31536000; SameSite=Lax";
-    document.cookie = cookie;
-    if (location.hostname) document.cookie = "googtrans=/auto/en; domain=" + location.hostname + "; path=/; max-age=31536000; SameSite=Lax";
+    document.cookie = "googtrans" + expire;
+    document.cookie = "googtrans=; domain=" + location.hostname + "; path=/; max-age=0; SameSite=Lax";
   } catch (_) {}
 
-  const box = document.createElement("div");
-  box.id = "grh-language-control";
-  box.setAttribute("aria-label", "Website language");
-  box.innerHTML = '<span class="grh-language-label">Page language: English</span><div id="google_translate_element"></div>';
-  document.body.appendChild(box);
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "grh-translate";
+  button.textContent = "Translate to English";
+  (document.querySelector("footer .footlinks") || document.body).appendChild(button);
 
-  window.googleTranslateElementInit = function () {
-    if (!window.google || !google.translate || !google.translate.TranslateElement) return;
-    new google.translate.TranslateElement({
-      pageLanguage: "auto",
-      includedLanguages: "en",
-      autoDisplay: true,
-      layout: google.translate.TranslateElement.InlineLayout.SIMPLE
-    }, "google_translate_element");
-  };
-
-  const script = document.createElement("script");
-  script.src = "https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";
-  script.async = true;
-  script.onerror = () => {
-    const note = document.createElement("span");
-    note.className = "grh-language-fallback";
-    note.textContent = "English is the website's default language.";
-    box.appendChild(note);
-  };
-  document.head.appendChild(script);
+  button.addEventListener("click", () => {
+    button.disabled = true;
+    button.textContent = "Translating\u2026";
+    try { document.cookie = "googtrans=/auto/en; path=/; SameSite=Lax"; } catch (_) {}
+    const holder = document.createElement("div");
+    holder.id = "google_translate_element";
+    holder.hidden = true;
+    document.body.appendChild(holder);
+    window.googleTranslateElementInit = () => {
+      new google.translate.TranslateElement({ pageLanguage: "auto", includedLanguages: "en" }, "google_translate_element");
+      button.textContent = "Translation on";
+    };
+    const script = document.createElement("script");
+    script.src = "https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";
+    script.async = true;
+    script.onerror = () => { button.textContent = "Translation unavailable"; button.disabled = false; };
+    document.head.appendChild(script);
+  });
 })();

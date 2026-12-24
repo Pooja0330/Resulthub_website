@@ -16,7 +16,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from quality import is_non_exam_notice, is_vague_title  # noqa: E402
+from quality import is_non_exam_notice, is_personal_phd_result, is_vague_title  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "site"
@@ -63,35 +63,6 @@ FOOTER = ('<footer><div><a class="brand footbrand" href="./"><span class="logo">
           'Privacy</a><a href="terms.html">Terms</a><a href="disclaimer.html">Disclaimer</a><a href="contact.html">'
           'Contact</a></div><p class="copyright">&copy; 2026 GoResultHub. All rights reserved.</p></footer>')
 
-LIVE_JS = r'''<script>
-(async()=>{
- const list=document.getElementById("stateLive");if(!list)return;
- const state=list.dataset.state;
- try{
-  const res=await fetch("data/results.json?t="+Date.now(),{cache:"no-store"});
-  if(!res.ok)return;
-  const data=await res.json();
-  const norm=t=>(t||"").toLowerCase().replace(/[^a-z]+/g," ").trim().slice(0,60);
-  const items=(Array.isArray(data)?data:[]).filter(i=>!i.archive&&i.state===state)
-   .sort((a,b)=>String(b.detected_at||"").localeCompare(String(a.detected_at||"")));
-  const seen=new Set(),rows=[];
-  for(const i of items){
-   const k=norm(i.title);if(!k||seen.has(k))continue;seen.add(k);
-   let url="";try{const u=new URL(i.url||i.official_url||"");if(u.protocol==="https:")url=u.href;}catch(e){}
-   const d=i.detected_at?new Date(i.detected_at).toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}):"";
-   const row=document.createElement("article");row.className="priority-exam-row";
-   const tag=document.createElement("span");tag.className="priority-exam-tag";tag.textContent=(i.category||"update").replace(/_/g," ");
-   const copy=document.createElement("div");copy.className="priority-exam-copy";
-   const a=document.createElement("a");a.className="priority-exam-title-link";a.href=i.id?"updates/"+encodeURIComponent(i.id)+".html":(url||"#");a.textContent=(i.title||"").slice(0,160);
-   const sm=document.createElement("small");sm.textContent=(i.source_name||i.authority||"Official source")+" · "+d;
-   copy.append(a,sm);row.append(tag,copy);
-   if(url){const v=document.createElement("a");v.className="priority-exam-view-link";v.href=url;v.target="_blank";v.rel="noopener noreferrer";v.textContent="Official link ↗";row.append(v);}
-   rows.push(row);if(rows.length>=15)break;
-  }
-  if(rows.length)list.replaceChildren(...rows);
- }catch(e){}
-})();
-</script>'''
 
 
 def esc(v):
@@ -125,7 +96,8 @@ def load_items():
     except (OSError, ValueError):
         return []
     return [i for i in data if isinstance(i, dict) and not i.get("archive")
-            and not is_non_exam_notice(i.get("title")) and not is_vague_title(i.get("title"))]
+            and not is_non_exam_notice(i.get("title")) and not is_vague_title(i.get("title"))
+            and not is_personal_phd_result(i.get("title"))]
 
 
 def safe_url(u):
@@ -139,6 +111,31 @@ def short_date(stamp):
         return f"{d.day} {d.strftime('%b %Y')}"
     except ValueError:
         return ""
+
+
+MIN_NOTICES = 6   # a state with fewer recent notices is listed on the hub page instead
+
+
+def state_notices(state, items):
+    """This state's notices, newest first, one per title."""
+    mine = sorted((i for i in items if i.get("state") == state),
+                  key=lambda i: str(i.get("detected_at") or ""), reverse=True)
+    seen, latest = set(), []
+    for i in mine:
+        k = re.sub(r"[^a-z]+", " ", str(i.get("title") or "").lower()).strip()[:60]
+        if k and k not in seen:
+            seen.add(k)
+            latest.append(i)
+    return latest
+
+
+def state_portals(state, portals):
+    out, urls = [], set()
+    for name, url in portals.get(state, []):
+        if url not in urls and safe_url(url):
+            urls.add(url)
+            out.append((name, url))
+    return out
 
 
 def portal_kind(name):
@@ -158,23 +155,11 @@ def portal_kind(name):
     return "Official state portal"
 
 
-def render_state(state, portals, items, all_states):
-    mine = sorted((i for i in items if i.get("state") == state),
-                  key=lambda i: str(i.get("detected_at") or ""), reverse=True)
-    seen, latest = set(), []
-    for i in mine:
-        k = re.sub(r"[^a-z]+", " ", str(i.get("title") or "").lower()).strip()[:60]
-        if not k or k in seen:
-            continue
-        seen.add(k)
-        latest.append(i)
+def render_state(state, portals, items):
+    latest = state_notices(state, items)
     cats = Counter(str(i.get("category") or "") for i in latest)
     bodies = Counter(str(i.get("source_name") or i.get("authority") or "") for i in latest if (i.get("source_name") or i.get("authority")))
-    uniq_portals, purls = [], set()
-    for name, url in portals.get(state, []):
-        if url not in purls and safe_url(url):
-            purls.add(url)
-            uniq_portals.append((name, url))
+    uniq_portals = state_portals(state, portals)
 
     rows = []
     for i in latest[:15]:
@@ -201,7 +186,6 @@ def render_state(state, portals, items, all_states):
     intro_stats = (f"GoResultHub is currently tracking <strong>{len(latest)}</strong> recent notices from {esc(state)}"
                    + (f", mostly from {bodies_txt}" if bodies_txt else "") + ".") if latest else \
                   f"Our monitoring system checks official {esc(state)} sources regularly and lists new notices here as soon as they appear."
-    others = "".join(f'<li><a href="{page_name(s)}">{esc(s)}</a></li>' for s in all_states if s != state)
     national = "".join(f'<li><a href="{u}">{esc(t)}</a></li>' for u, t in NATIONAL_PAGES)
     title = f"{state} Exam Results {TODAY.year}, Admit Card &amp; Govt Jobs | GoResultHub"
     if len(html.unescape(title)) > 65:
@@ -265,28 +249,43 @@ def render_state(state, portals, items, all_states):
 <li><strong>Save a copy</strong> as PDF or screenshot. Links often close after a few weeks.</li>
 </ol>
 <p>If the site is slow on result day, wait a few minutes and try again. See our guide: <a href="result-website-not-opening.html">result website not opening?</a></p>
-<h2>Stay safe from fake result and job sites</h2>
-<ul>
-<li>Official {esc(state)} websites usually end in <strong>.gov.in</strong> or <strong>.nic.in</strong>, or a university's own domain.</li>
-<li>No genuine recruitment asks for money to "confirm selection" or to show a result.</li>
-<li>Never share OTPs or passwords with anyone who calls or messages about a result.</li>
-</ul>
 <h2>Popular national exams</h2>
 <ul class="state-grid">{national}</ul>
 <h2 id="faq">Frequently asked questions</h2>
 <div class="faq">{faq_html}</div>
-<h2 id="states">Exam results in other states and UTs</h2>
-<ul class="state-grid">{others}</ul>
+<p id="states">Looking for another state? <a href="states-exam-results.html">Browse all states and UTs</a>.</p>
 <div class="official-box"><strong>Independent website.</strong> GoResultHub is not connected with the Government of {esc(state)} or any exam body. If anything here differs from an official notice, the official notice is correct. Spotted a mistake? <a href="contact.html">Tell us</a>.</div>
 </article></main>
 {FOOTER}
-{LIVE_JS}
 <script src="cookie-consent.js" defer></script><script src="monetization.js" defer></script></body></html>
 '''
 
 
-def render_hub(states, items):
-    counts = Counter(i.get("state") for i in items)
+def render_redirect(state):
+    """Old address of a state that is now listed on the hub page."""
+    target = f"states-exam-results.html#{slug(state)}"
+    return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{esc(state)} exam results | GoResultHub</title>'
+            f'<meta name="robots" content="noindex,follow"><link rel="canonical" href="{BASE}/states-exam-results.html">'
+            f'<meta http-equiv="refresh" content="0;url={target}"></head><body><p><a href="{target}">{esc(state)} exam results</a></p></body></html>')
+
+
+def render_small_state(state, portals, notices):
+    rows = "".join(f'<li><a href="updates/{esc(i["id"])}.html">{esc(str(i.get("title") or "")[:140])}</a> '
+                   f'<small class="muted">{esc(short_date(i.get("detected_at")))}</small></li>' for i in notices[:5] if i.get("id"))
+    links = "".join(f'<li><a href="{esc(u)}" target="_blank" rel="noopener noreferrer"><strong>{esc(n)}</strong> ↗</a></li>'
+                    for n, u in state_portals(state, portals))
+    return (f'<h3 id="{slug(state)}">{esc(state)}</h3>' + (f"<p>Recent notices</p><ul>{rows}</ul>" if rows else "")
+            + (f"<p>Official websites</p><ul>{links}</ul>" if links else ""))
+
+
+def render_hub(states, items, portals):
+    notices = {s: state_notices(s, items) for s in states}
+    small = [s for s in states if len(notices[s]) < MIN_NOTICES]
+    states = [s for s in states if s not in small]
+    counts = {s: len(notices[s]) for s in states}
+    small_html = ("<h2>States and UTs with few recent notices</h2><p>These have only a few new notices right now, "
+                  "so their notices and official websites are listed here.</p>"
+                  + "".join(render_small_state(s, portals, notices[s]) for s in small)) if small else ""
     cards = "".join(f'<li><a href="{page_name(s)}">{esc(s)} <small class="muted">· {counts.get(s, 0)} notices</small></a></li>' for s in states)
     national = "".join(f'<li><a href="{u}">{esc(t)}</a></li>' for u, t in NATIONAL_PAGES)
     url = f"{BASE}/states-exam-results.html"
@@ -303,6 +302,7 @@ def render_hub(states, items):
 <nav class="crumbs"><a href="./">Home</a> / Results by state</nav>
 <h2>All states and union territories</h2>
 <ul class="state-grid">{cards}</ul>
+{small_html}
 <h2>Popular national exams</h2>
 <ul class="state-grid">{national}</ul>
 <div class="official-box"><strong>Independent website.</strong> GoResultHub lists notices with links to official sources. Always confirm on the official website.</div>
@@ -329,9 +329,12 @@ def main():
     items = load_items()
     written = []
     for s in states:
-        (SITE / page_name(s)).write_text(render_state(s, portals, items, states), encoding="utf-8")
+        if len(state_notices(s, items)) < MIN_NOTICES:
+            (SITE / page_name(s)).write_text(render_redirect(s), encoding="utf-8")
+            continue
+        (SITE / page_name(s)).write_text(render_state(s, portals, items), encoding="utf-8")
         written.append(page_name(s))
-    (SITE / "states-exam-results.html").write_text(render_hub(states, items), encoding="utf-8")
+    (SITE / "states-exam-results.html").write_text(render_hub(states, items, portals), encoding="utf-8")
     written.append("states-exam-results.html")
     add_to_sitemap(written)
     print(f"State pages generated: {len(written)}")
