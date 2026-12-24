@@ -79,7 +79,7 @@ BASE_SITEMAP = [
     "/gmat-score-guide.html", "/result-website-not-opening.html", "/ibps-po-2026.html",
     "/ssc-cgl-2026.html", "/upsc-cse-2026.html", "/sbi-po-2026.html", "/rrb-ntpc-2026.html",
     "/jee-main-2027.html", "/neet-ug-2027.html", "/cuet-ug-2027.html", "/gate-2027.html",
-    "/cat-2026.html", "/ca-exam-january-2027.html",
+    "/cat-2026.html", "/ca-exam-january-2027.html", "/cbse-board-exam-2027.html",
 ]
 
 def esc(value):
@@ -512,18 +512,18 @@ def grid_rank(item):
 
 # Guides and full exam pages shown first on the homepage, above the notice boxes.
 HOME_GUIDES = [
+    ("ca-exam-january-2027.html", "CA January 2027", "Admit card is out: paper dates, timings and passing marks"),
+    ("jee-main-2027.html", "JEE Main 2027", "City slip on 30 December, exam-day timings and percentile explained"),
+    ("cbse-board-exam-2027.html", "CBSE board exams 2027", "Class 10 and 12 dates, with free days before each paper"),
     ("ibps-po-2026.html", "IBPS PO 2026", "Every stage with dates, and what to do before the interview"),
     ("ssc-cgl-2026.html", "SSC CGL 2026", "Timeline, result steps and latest SSC notices"),
     ("upsc-cse-2026.html", "UPSC Civil Services 2026", "Prelims to final list, with official links"),
     ("sbi-po-2026.html", "SBI PO 2026", "Dates, stages and how to check your result"),
     ("rrb-ntpc-2026.html", "RRB NTPC 2026", "Exam stages, score cards and zone websites"),
-    ("jee-main-2027.html", "JEE Main 2027", "Session dates, city slip, admit card and result"),
     ("neet-ug-2027.html", "NEET UG 2027", "Dates, admit card, answer key and score card"),
-    ("ca-exam-january-2027.html", "CA January 2027", "Foundation, Inter and Final exam updates"),
     ("how-to-check-upsc-result.html", "How to check a UPSC result", "Find your roll number in the PDF, step by step"),
     ("ibps-po-clerk-selection-process.html", "IBPS selection process", "How PO and Clerk selection works"),
     ("result-website-not-opening.html", "Result website not opening?", "Safe things to try on result day"),
-    ("ielts-score-guide.html", "IELTS scores explained", "What your band score means"),
 ]
 HOME_ROWS = 6   # notices per box on the homepage
 HOME_LATEST = 10  # rows in the plain list lower down

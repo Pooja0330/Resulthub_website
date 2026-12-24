@@ -503,6 +503,7 @@ def render_exam(e, items, related):
 <div class="faq">{faq_html}</div>
 <h2>Related exams</h2>
 <ul class="state-grid">{rel}</ul>
+{'<p><strong>New:</strong> <a href="cbse-board-exam-2027.html">CBSE 2027 dates for Class 10 and 12, with free days before each paper</a></p>' if slug == "cbse-board" else ""}
 <p>Looking for state exams? <a href="states-exam-results.html">Browse results by state</a> &middot; <a href="all-exams.html">See all exams</a></p>
 <div class="official-box"><strong>Independent website.</strong> GoResultHub is not connected with {esc(body)}. If anything here differs from an official notice, the official notice is correct. Spotted a mistake? <a href="contact.html">Tell us</a>.</div>
 </article></main>
