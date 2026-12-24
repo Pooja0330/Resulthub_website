@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-24T12:48:54.823232+00:00",
-  "scan_started_at": "2026-12-24T12:43:30.118087+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 37,
-  "sources_failed": 33,
-  "new_candidates": 1,
-  "recovered_records": 81,
-  "telegram_posts_sent": 1,
+  "last_checked_at": "2026-12-24T12:52:54.371845+00:00",
+  "scan_started_at": "2026-12-24T12:33:54.160150+00:00",
+  "sources_enabled": 368,
+  "sources_succeeded": 206,
+  "sources_failed": 162,
+  "new_candidates": 2,
+  "recovered_records": 339,
+  "telegram_posts_sent": 4,
   "alerts_pending": 0,
   "alerts_held_for_review": 651,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 97, ConnectionError: 28, SSLError: 26, HTTPError: 21, ValueError: 4",
+  "failure_types": "ConnectTimeout: 97, ConnectionError: 27, SSLError: 26, HTTPError: 21, TimeoutError: 17",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -79,6 +79,14 @@
     {
       "source_id": "assam-rifles",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "atma",
+      "error_type": "TimeoutError"
+    },
+    {
+      "source_id": "bceceb",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "bel-careers",
@@ -145,6 +153,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "cgdte-admissions",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "cgpsc",
       "error_type": "ConnectTimeout"
     },
@@ -183,6 +195,10 @@
     {
       "source_id": "drdo-rac",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "du",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "du-exam-results-archive",
@@ -279,6 +295,10 @@
     {
       "source_id": "indian-navy-jobs",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "indianbank-careers",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "itbp-recruitment",
@@ -413,6 +433,14 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "nta-data-public-notices",
+      "error_type": "TimeoutError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -433,6 +461,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "ongc-recruitment",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "osmania-university",
       "error_type": "SSLError"
     },
@@ -447,6 +479,10 @@
     {
       "source_id": "pgimer",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "powergrid-jobs",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "punjab-psc",
@@ -469,8 +505,8 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "rajeduboard",
-      "error_type": "ConnectionError"
+      "source_id": "ranchi-university",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "resultbharat-syllabus",
@@ -577,6 +613,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "rrc-ecor",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "rrc-ecr",
       "error_type": "ConnectTimeout"
     },
@@ -597,12 +637,24 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "rrc-nwr",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "rrc-secr",
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "rrc-ser",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "rrc-south-central",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rrc-swr",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "rrc-wcr",
@@ -611,6 +663,10 @@
     {
       "source_id": "rrcb-central",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "sbi-current-openings",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "secl-careers",
