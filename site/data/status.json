@@ -1,9 +1,9 @@
 {
-  "last_checked_at": "2026-12-24T21:23:00.966736+00:00",
-  "scan_started_at": "2026-12-24T21:18:09.988617+00:00",
+  "last_checked_at": "2026-12-24T21:30:12.002809+00:00",
+  "scan_started_at": "2026-12-24T21:24:25.442746+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
   "recovered_records": 65,
   "telegram_posts_sent": 0,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, ConnectionError: 27, SSLError: 24, HTTPError: 23, ValueError: 5",
+  "failure_types": "ConnectTimeout: 96, ConnectionError: 28, HTTPError: 24, SSLError: 24, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -42,7 +42,7 @@
     },
     {
       "source_id": "andhra-board",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "andhra-university",
@@ -50,7 +50,7 @@
     },
     {
       "source_id": "ap-police",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-psc",
@@ -78,7 +78,7 @@
     },
     {
       "source_id": "assam-rifles",
-      "error_type": "ValueError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "bel-careers",
@@ -94,7 +94,7 @@
     },
     {
       "source_id": "bitsat",
-      "error_type": "ValueError"
+      "error_type": "SSLError"
     },
     {
       "source_id": "bob-careers",
@@ -230,7 +230,7 @@
     },
     {
       "source_id": "hppsc",
-      "error_type": "SSLError"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "hpsc",
@@ -473,14 +473,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "rajasthan-university",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rajeduboard",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "ranchi-university",
       "error_type": "TimeoutError"
     },
@@ -594,7 +586,7 @@
     },
     {
       "source_id": "rrc-ncr",
-      "error_type": "ConnectionError"
+      "error_type": "HTTPError"
     },
     {
       "source_id": "rrc-ner",
