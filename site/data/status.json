@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-24T14:45:48.449359+00:00",
-  "scan_started_at": "2026-12-24T14:41:50.232341+00:00",
+  "last_checked_at": "2026-12-24T14:49:51.661598+00:00",
+  "scan_started_at": "2026-12-24T14:47:08.813236+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
   "new_candidates": 0,
-  "recovered_records": 82,
-  "telegram_posts_sent": 5,
+  "recovered_records": 64,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 652,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 97, ConnectionError: 27, SSLError: 26, HTTPError: 22, TimeoutError: 10",
+  "failure_types": "ConnectTimeout: 98, ConnectionError: 27, SSLError: 26, HTTPError: 22, TimeoutError: 10",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -369,6 +369,10 @@
       "error_type": "ReadTimeout"
     },
     {
+      "source_id": "meghalaya-board",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "mizoram-psc",
       "error_type": "HTTPError"
     },
@@ -411,6 +415,10 @@
     {
       "source_id": "neet-pg-nbems",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "nid-dat",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "nios",
