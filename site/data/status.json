@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-24T21:53:25.872300+00:00",
-  "scan_started_at": "2026-12-24T21:48:17.771574+00:00",
+  "last_checked_at": "2026-12-24T21:59:20.850899+00:00",
+  "scan_started_at": "2026-12-24T21:55:00.226778+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 83,
+  "recovered_records": 79,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 96, ConnectionError: 28, HTTPError: 24, SSLError: 24, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 96, ConnectionError: 29, HTTPError: 24, SSLError: 24, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -471,6 +471,10 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rajeduboard",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ranchi-university",
