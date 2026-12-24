@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-24T17:25:23.640585+00:00",
-  "scan_started_at": "2026-12-24T17:16:25.453457+00:00",
+  "last_checked_at": "2026-12-24T17:30:35.936597+00:00",
+  "scan_started_at": "2026-12-24T17:26:47.877906+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 40,
-  "sources_failed": 30,
+  "sources_succeeded": 37,
+  "sources_failed": 33,
   "new_candidates": 0,
-  "recovered_records": 51,
+  "recovered_records": 38,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 94, SSLError: 25, ConnectionError: 24, HTTPError: 21, TimeoutError: 8",
+  "failure_types": "ConnectTimeout: 94, SSLError: 25, ConnectionError: 24, HTTPError: 21, TimeoutError: 6",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -50,7 +50,7 @@
     },
     {
       "source_id": "ap-police",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-psc",
@@ -62,7 +62,7 @@
     },
     {
       "source_id": "appsc",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "apsc",
@@ -389,19 +389,11 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "nta",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
     },
     {
       "source_id": "nta-data-public-notices",
-      "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
       "error_type": "TimeoutError"
     },
     {
