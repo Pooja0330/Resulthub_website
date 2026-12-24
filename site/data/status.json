@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-24T11:36:04.922658+00:00",
-  "scan_started_at": "2026-12-24T11:33:47.388120+00:00",
+  "last_checked_at": "2026-12-24T11:41:38.641273+00:00",
+  "scan_started_at": "2026-12-24T11:37:59.454284+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
-  "new_candidates": 0,
-  "recovered_records": 49,
-  "telegram_posts_sent": 0,
+  "sources_succeeded": 39,
+  "sources_failed": 31,
+  "new_candidates": 1,
+  "recovered_records": 79,
+  "telegram_posts_sent": 5,
   "alerts_pending": 0,
   "alerts_held_for_review": 644,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 93, ConnectionError: 25, SSLError: 23, HTTPError: 21, TimeoutError: 14",
+  "failure_types": "ConnectTimeout: 90, SSLError: 23, ConnectionError: 22, HTTPError: 20, TimeoutError: 14",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -169,6 +169,10 @@
       "error_type": "ValueError"
     },
     {
+      "source_id": "coal-india-careers",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "coast-guard-home",
       "error_type": "SSLError"
     },
@@ -193,27 +197,7 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "esic-recruitment",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "gail-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "goa-psc",
-      "error_type": "HTTPError"
-    },
-    {
-      "source_id": "gpsc",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gujarat-gsssb",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gujarat-ojas",
       "error_type": "ConnectionError"
     },
     {
@@ -225,20 +209,8 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "hpbose-results",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "hppsc",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "hpsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "hpssc",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "ibps-calendar",
