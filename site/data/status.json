@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-24T09:59:34.707151+00:00",
-  "scan_started_at": "2026-12-24T09:57:23.345242+00:00",
+  "last_checked_at": "2026-12-24T10:05:46.997244+00:00",
+  "scan_started_at": "2026-12-24T10:01:50.312562+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 41,
-  "sources_failed": 29,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 70,
-  "telegram_posts_sent": 3,
+  "recovered_records": 76,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 644,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 94, ConnectionError: 25, SSLError: 25, HTTPError: 23, TimeoutError: 12",
+  "failure_types": "ConnectTimeout: 94, ConnectionError: 25, SSLError: 25, HTTPError: 22, TimeoutError: 12",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -439,10 +439,6 @@
     {
       "source_id": "nvs-recruitment",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "odisha-board",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "odisha-board-official",
