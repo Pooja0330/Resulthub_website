@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-24T11:11:49.719673+00:00",
-  "scan_started_at": "2026-12-24T11:08:16.223843+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
-  "new_candidates": 0,
-  "recovered_records": 41,
+  "last_checked_at": "2026-12-24T11:05:43.828183+00:00",
+  "scan_started_at": "2026-12-24T11:04:07.876118+00:00",
+  "sources_enabled": 36,
+  "sources_succeeded": 30,
+  "sources_failed": 6,
+  "new_candidates": 7,
+  "recovered_records": 103,
   "telegram_posts_sent": 0,
-  "alerts_pending": 0,
+  "alerts_pending": 4,
   "alerts_held_for_review": 644,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 90, SSLError: 23, HTTPError: 20, ConnectionError: 19, TimeoutError: 14",
+  "failure_types": "ConnectTimeout: 90, HTTPError: 21, SSLError: 21, ConnectionError: 19, TimeoutError: 13",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -193,12 +193,8 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-csa-xvi",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-po-mt",
-      "error_type": "SSLError"
+      "source_id": "ibps-careers",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "ibps-rrb",
@@ -381,7 +377,7 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "nta-data-public-notices",
+      "source_id": "nta-notice-board-archive",
       "error_type": "TimeoutError"
     },
     {
@@ -439,10 +435,6 @@
     {
       "source_id": "rajasthan-university",
       "error_type": "ReadTimeout"
-    },
-    {
-      "source_id": "ranchi-university",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "resultbharat-syllabus",
