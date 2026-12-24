@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-24T07:08:02.558967+00:00",
-  "scan_started_at": "2026-12-24T07:03:31.389539+00:00",
+  "last_checked_at": "2026-12-24T07:13:21.577221+00:00",
+  "scan_started_at": "2026-12-24T07:09:27.171312+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 99,
+  "recovered_records": 81,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 644,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, ConnectionError: 28, SSLError: 27, HTTPError: 23, ValueError: 4",
+  "failure_types": "ConnectTimeout: 99, ConnectionError: 28, SSLError: 27, HTTPError: 23, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -373,10 +373,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "meghalaya-board",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "merchant-navy-imu",
       "error_type": "SSLError"
     },
@@ -431,10 +427,6 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nta-data-public-notices",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
