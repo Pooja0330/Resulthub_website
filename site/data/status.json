@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-24T08:59:17.274614+00:00",
-  "scan_started_at": "2026-12-24T08:56:12.443870+00:00",
-  "sources_enabled": 36,
-  "sources_succeeded": 27,
-  "sources_failed": 9,
-  "new_candidates": 14,
-  "recovered_records": 82,
-  "telegram_posts_sent": 0,
-  "alerts_pending": 7,
+  "last_checked_at": "2026-12-24T09:14:45.111011+00:00",
+  "scan_started_at": "2026-12-24T09:11:21.294805+00:00",
+  "sources_enabled": 70,
+  "sources_succeeded": 39,
+  "sources_failed": 31,
+  "new_candidates": 0,
+  "recovered_records": 81,
+  "telegram_posts_sent": 7,
+  "alerts_pending": 0,
   "alerts_held_for_review": 644,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 90, SSLError: 23, HTTPError: 22, ConnectionError: 19, TimeoutError: 11",
+  "failure_types": "ConnectTimeout: 90, SSLError: 25, ConnectionError: 22, HTTPError: 22, TimeoutError: 11",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -163,6 +163,30 @@
     {
       "source_id": "cisce-results",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "cisf-recruitment",
+      "error_type": "ValueError"
+    },
+    {
+      "source_id": "coal-india-careers",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "coast-guard-home",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "coast-guard-recruitment",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "drdo-careers",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "drdo-rac",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "du-exam-results-archive",
