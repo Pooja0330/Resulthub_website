@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-24T16:18:53.056785+00:00",
-  "scan_started_at": "2026-12-24T16:13:59.553683+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
-  "new_candidates": 0,
-  "recovered_records": 67,
+  "last_checked_at": "2026-12-24T16:09:42.682125+00:00",
+  "scan_started_at": "2026-12-24T16:07:29.142374+00:00",
+  "sources_enabled": 36,
+  "sources_succeeded": 31,
+  "sources_failed": 5,
+  "new_candidates": 7,
+  "recovered_records": 93,
   "telegram_posts_sent": 0,
-  "alerts_pending": 0,
+  "alerts_pending": 11,
   "alerts_held_for_review": 659,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 90, ConnectionError: 22, HTTPError: 21, SSLError: 21, ValueError: 5",
+  "failure_types": "ConnectTimeout: 87, ConnectionError: 21, HTTPError: 21, SSLError: 19, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -111,30 +111,6 @@
     {
       "source_id": "cisce-results",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "cisf-recruitment",
-      "error_type": "ValueError"
-    },
-    {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "coast-guard-home",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "coast-guard-recruitment",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "columbia-ciet-raipur",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "columbia-institute-pharmacy-raipur",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "du-exam-results-archive",
@@ -253,6 +229,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "kerala-devaswom",
+      "error_type": "ReadTimeout"
+    },
+    {
       "source_id": "kerala-university",
       "error_type": "TimeoutError"
     },
@@ -283,10 +263,6 @@
     {
       "source_id": "manipur-university",
       "error_type": "ReadTimeout"
-    },
-    {
-      "source_id": "meghalaya-board",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "mizoram-psc",
