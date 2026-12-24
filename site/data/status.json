@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-24T16:09:42.682125+00:00",
-  "scan_started_at": "2026-12-24T16:07:29.142374+00:00",
-  "sources_enabled": 36,
-  "sources_succeeded": 31,
-  "sources_failed": 5,
-  "new_candidates": 7,
-  "recovered_records": 93,
-  "telegram_posts_sent": 0,
-  "alerts_pending": 11,
+  "last_checked_at": "2026-12-24T16:24:31.858891+00:00",
+  "scan_started_at": "2026-12-24T16:20:25.003695+00:00",
+  "sources_enabled": 70,
+  "sources_succeeded": 38,
+  "sources_failed": 32,
+  "new_candidates": 0,
+  "recovered_records": 29,
+  "telegram_posts_sent": 10,
+  "alerts_pending": 1,
   "alerts_held_for_review": 659,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 87, ConnectionError: 21, HTTPError: 21, SSLError: 19, ValueError: 4",
+  "failure_types": "ConnectTimeout: 91, ConnectionError: 21, HTTPError: 21, SSLError: 20, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -33,8 +33,24 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "amu",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "andaman-administration",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "andhra-board",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "andhra-university",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ap-police",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ap-psc",
@@ -43,6 +59,10 @@
     {
       "source_id": "ap-results",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "appsc",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "asrb",
