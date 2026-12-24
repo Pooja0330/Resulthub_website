@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-24T12:12:05.379338+00:00",
-  "scan_started_at": "2026-12-24T12:09:08.632856+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
-  "new_candidates": 0,
-  "recovered_records": 37,
+  "last_checked_at": "2026-12-24T12:05:50.705755+00:00",
+  "scan_started_at": "2026-12-24T12:04:14.562688+00:00",
+  "sources_enabled": 36,
+  "sources_succeeded": 29,
+  "sources_failed": 7,
+  "new_candidates": 7,
+  "recovered_records": 101,
   "telegram_posts_sent": 0,
-  "alerts_pending": 0,
+  "alerts_pending": 4,
   "alerts_held_for_review": 644,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 90, SSLError: 24, HTTPError: 21, ConnectionError: 18, TimeoutError: 12",
+  "failure_types": "ConnectTimeout: 90, SSLError: 23, HTTPError: 20, ConnectionError: 19, TimeoutError: 14",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -118,7 +118,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bsf-recruitment",
@@ -193,20 +193,16 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-po-mt",
+      "source_id": "ibps-csa-xvi",
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-recent-updates",
+      "source_id": "ibps-po-mt",
       "error_type": "SSLError"
     },
     {
       "source_id": "ibps-rrb",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-rrb-xv",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "indian-airforce-afcat",
@@ -293,10 +289,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "kerala-devaswom",
-      "error_type": "ReadTimeout"
-    },
-    {
       "source_id": "kerala-university",
       "error_type": "TimeoutError"
     },
@@ -381,6 +373,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "nta-data-public-notices",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -409,10 +405,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "osssc",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "patna-university",
       "error_type": "SSLError"
     },
@@ -439,6 +431,10 @@
     {
       "source_id": "rajasthan-university",
       "error_type": "ReadTimeout"
+    },
+    {
+      "source_id": "ranchi-university",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "resultbharat-syllabus",
