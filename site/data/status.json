@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-24T01:45:03.883864+00:00",
-  "scan_started_at": "2026-12-24T01:42:03.274435+00:00",
+  "last_checked_at": "2026-12-24T01:50:03.536103+00:00",
+  "scan_started_at": "2026-12-24T01:46:23.582026+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 49,
+  "recovered_records": 68,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 644,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, ConnectionError: 27, SSLError: 27, HTTPError: 24, ValueError: 3",
+  "failure_types": "ConnectTimeout: 96, ConnectionError: 27, SSLError: 27, HTTPError: 22, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -122,7 +122,7 @@
     },
     {
       "source_id": "bsf-recruitment",
-      "error_type": "HTTPError"
+      "error_type": "ValueError"
     },
     {
       "source_id": "bssc",
@@ -169,20 +169,12 @@
       "error_type": "ValueError"
     },
     {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "coast-guard-home",
       "error_type": "SSLError"
     },
     {
       "source_id": "coast-guard-recruitment",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "columbia-ciet-raipur",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "drdo-careers",
@@ -238,7 +230,7 @@
     },
     {
       "source_id": "hppsc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "hpsc",
@@ -246,7 +238,7 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ibps-calendar",
@@ -341,10 +333,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "kerala-university",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "kurukshetra-university",
       "error_type": "HTTPError"
     },
@@ -390,10 +378,6 @@
     },
     {
       "source_id": "mppsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "mumbai-university",
       "error_type": "ConnectTimeout"
     },
     {
@@ -483,10 +467,6 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rajasthan-university",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "resultbharat-syllabus",
@@ -598,7 +578,7 @@
     },
     {
       "source_id": "rrc-ncr",
-      "error_type": "HTTPError"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "rrc-ner",
