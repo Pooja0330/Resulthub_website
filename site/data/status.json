@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-24T09:51:29.670384+00:00",
-  "scan_started_at": "2026-12-24T09:48:17.780153+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 41,
-  "sources_failed": 29,
-  "new_candidates": 0,
-  "recovered_records": 79,
+  "last_checked_at": "2026-12-24T09:45:17.427046+00:00",
+  "scan_started_at": "2026-12-24T09:43:23.075128+00:00",
+  "sources_enabled": 36,
+  "sources_succeeded": 27,
+  "sources_failed": 9,
+  "new_candidates": 7,
+  "recovered_records": 101,
   "telegram_posts_sent": 0,
-  "alerts_pending": 0,
+  "alerts_pending": 3,
   "alerts_held_for_review": 644,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 94, ConnectionError: 26, HTTPError: 23, SSLError: 23, TimeoutError: 12",
+  "failure_types": "ConnectTimeout: 90, SSLError: 23, HTTPError: 21, ConnectionError: 19, TimeoutError: 13",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -83,10 +83,6 @@
     {
       "source_id": "assam-rifles",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "atma",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "bel-careers",
@@ -169,30 +165,6 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "cisf-recruitment",
-      "error_type": "ValueError"
-    },
-    {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "coast-guard-home",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "coast-guard-recruitment",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "drdo-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "drdo-rac",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "du-exam-results-archive",
       "error_type": "HTTPError"
     },
@@ -201,28 +173,12 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "esic-recruitment",
-      "error_type": "ConnectTimeout"
+      "source_id": "fci-recruitment",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "gail-careers",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "goa-psc",
-      "error_type": "HTTPError"
-    },
-    {
-      "source_id": "gpsc",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gujarat-gsssb",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gujarat-ojas",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "haryana-psc",
@@ -233,23 +189,23 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "hpbose-results",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "hppsc",
       "error_type": "SSLError"
     },
     {
-      "source_id": "hpsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "hpssc",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "ibps-calendar",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-careers",
+      "error_type": "HTTPError"
+    },
+    {
+      "source_id": "ibps-csa-xvi",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-po-mt",
       "error_type": "SSLError"
     },
     {
@@ -425,6 +381,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -435,10 +395,6 @@
     {
       "source_id": "nvs-recruitment",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "odisha-board",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "odisha-board-official",
@@ -483,10 +439,6 @@
     {
       "source_id": "rajasthan-university",
       "error_type": "ReadTimeout"
-    },
-    {
-      "source_id": "rajeduboard",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "resultbharat-syllabus",
