@@ -1,24 +1,24 @@
 {
-  "last_checked_at": "2026-12-24T13:57:27.741648+00:00",
-  "scan_started_at": "2026-12-24T13:54:43.073778+00:00",
-  "sources_enabled": 36,
-  "sources_succeeded": 30,
-  "sources_failed": 6,
-  "new_candidates": 9,
-  "recovered_records": 93,
-  "telegram_posts_sent": 0,
-  "alerts_pending": 5,
-  "alerts_held_for_review": 651,
+  "last_checked_at": "2026-12-24T14:07:37.279534+00:00",
+  "scan_started_at": "2026-12-24T14:04:18.752110+00:00",
+  "sources_enabled": 70,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
+  "new_candidates": 4,
+  "recovered_records": 65,
+  "telegram_posts_sent": 4,
+  "alerts_pending": 0,
+  "alerts_held_for_review": 652,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
     "Generic navigation or irrelevant title; held for review.": 112,
     "Existing backlog held for review after stricter filtering.": 241,
     "Generic, irrelevant, or unclassifiable title; held for review.": 31,
-    "Generic, irrelevant, speculative, or unclassifiable title.": 169,
+    "Generic, irrelevant, speculative, or unclassifiable title.": 170,
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 94, SSLError: 25, ConnectionError: 21, HTTPError: 21, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 98, ConnectionError: 26, SSLError: 26, HTTPError: 24, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -47,10 +47,6 @@
     {
       "source_id": "andhra-university",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "ap-cets",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-police",
@@ -165,6 +161,30 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "cisf-recruitment",
+      "error_type": "ValueError"
+    },
+    {
+      "source_id": "coal-india-careers",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "coast-guard-home",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "coast-guard-recruitment",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "drdo-careers",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "drdo-rac",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "du-exam-results-archive",
       "error_type": "HTTPError"
     },
@@ -173,7 +193,27 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "esic-recruitment",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "gail-careers",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "goa-psc",
+      "error_type": "HTTPError"
+    },
+    {
+      "source_id": "gpsc",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "gujarat-gsssb",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "gujarat-ojas",
       "error_type": "ConnectionError"
     },
     {
@@ -185,16 +225,28 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "hpbose-results",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "hppsc",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "hpsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "hpssc",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ibps-calendar",
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-recent-updates",
-      "error_type": "SSLError"
+      "source_id": "ibps-careers",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "ibps-rrb",
@@ -431,6 +483,10 @@
     {
       "source_id": "ranchi-university",
       "error_type": "TimeoutError"
+    },
+    {
+      "source_id": "rbi-opportunities",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "resultbharat-syllabus",
