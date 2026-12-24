@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-24T10:05:46.997244+00:00",
-  "scan_started_at": "2026-12-24T10:01:50.312562+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
-  "new_candidates": 0,
-  "recovered_records": 76,
+  "last_checked_at": "2026-12-24T10:05:43.027448+00:00",
+  "scan_started_at": "2026-12-24T10:04:08.299851+00:00",
+  "sources_enabled": 36,
+  "sources_succeeded": 30,
+  "sources_failed": 6,
+  "new_candidates": 8,
+  "recovered_records": 102,
   "telegram_posts_sent": 0,
-  "alerts_pending": 0,
+  "alerts_pending": 4,
   "alerts_held_for_review": 644,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 94, ConnectionError: 25, SSLError: 25, HTTPError: 22, TimeoutError: 12",
+  "failure_types": "ConnectTimeout: 90, SSLError: 22, HTTPError: 21, ConnectionError: 20, TimeoutError: 12",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -165,30 +165,6 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "cisf-recruitment",
-      "error_type": "ValueError"
-    },
-    {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "coast-guard-home",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "coast-guard-recruitment",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "drdo-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "drdo-rac",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "du-exam-results-archive",
       "error_type": "HTTPError"
     },
@@ -197,23 +173,7 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "esic-recruitment",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "gail-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "goa-psc",
-      "error_type": "HTTPError"
-    },
-    {
-      "source_id": "gpsc",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gujarat-gsssb",
       "error_type": "ConnectionError"
     },
     {
@@ -225,35 +185,15 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "hpbose-results",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "hppsc",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "hpsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "hpssc",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ibps-calendar",
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-careers",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "ibps-csa-xvi",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-po-mt",
       "error_type": "SSLError"
     },
     {
@@ -439,6 +379,10 @@
     {
       "source_id": "nvs-recruitment",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "odisha-board",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "odisha-board-official",
