@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-24T18:05:57.499656+00:00",
-  "scan_started_at": "2026-12-24T18:01:03.759486+00:00",
+  "last_checked_at": "2026-12-24T18:20:24.679606+00:00",
+  "scan_started_at": "2026-12-24T18:07:42.292319+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 32,
+  "sources_failed": 38,
   "new_candidates": 0,
-  "recovered_records": 44,
+  "recovered_records": 45,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 94, SSLError: 25, ConnectionError: 24, HTTPError: 22, TimeoutError: 5",
+  "failure_types": "ConnectTimeout: 95, ConnectionError: 26, SSLError: 25, HTTPError: 22, TimeoutError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -50,7 +50,7 @@
     },
     {
       "source_id": "ap-police",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ap-psc",
@@ -81,8 +81,16 @@
       "error_type": "ValueError"
     },
     {
+      "source_id": "atma",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "bel-careers",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "bharatresultfind-discovery",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bihar-daroga",
@@ -114,7 +122,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bsf-recruitment",
