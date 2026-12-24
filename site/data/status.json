@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-24T02:12:37.882543+00:00",
-  "scan_started_at": "2026-12-24T02:07:44.717615+00:00",
+  "last_checked_at": "2026-12-24T02:16:36.503798+00:00",
+  "scan_started_at": "2026-12-24T02:13:53.526911+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 108,
+  "recovered_records": 73,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 644,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 96, ConnectionError: 30, SSLError: 28, HTTPError: 22, ValueError: 4",
+  "failure_types": "ConnectTimeout: 97, ConnectionError: 30, SSLError: 28, HTTPError: 22, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -394,6 +394,10 @@
     },
     {
       "source_id": "mppsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "mumbai-university",
       "error_type": "ConnectTimeout"
     },
     {
