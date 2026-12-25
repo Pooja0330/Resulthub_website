@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-25T08:20:36.426185+00:00",
-  "scan_started_at": "2026-12-25T08:17:49.804181+00:00",
+  "last_checked_at": "2026-12-25T08:24:29.349686+00:00",
+  "scan_started_at": "2026-12-25T08:21:53.673221+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 41,
+  "sources_failed": 29,
   "new_candidates": 0,
-  "recovered_records": 98,
+  "recovered_records": 49,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, SSLError: 27, HTTPError: 26, ConnectionError: 25, ReadTimeout: 4",
+  "failure_types": "ConnectTimeout: 100, ConnectionError: 28, HTTPError: 26, SSLError: 26, ReadTimeout: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -89,6 +89,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "bihar-police",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "bihar-state-health-society-results-archive",
       "error_type": "SSLError"
     },
@@ -122,7 +126,11 @@
     },
     {
       "source_id": "bssc",
-      "error_type": "SSLError"
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "btsc",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "cbse-previous-years-results",
@@ -383,6 +391,14 @@
     {
       "source_id": "manipur-university",
       "error_type": "ReadTimeout"
+    },
+    {
+      "source_id": "meghalaya-board",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "meghalaya-psc",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "mizoram-psc",
