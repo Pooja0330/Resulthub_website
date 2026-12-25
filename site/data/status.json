@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-25T21:25:18.278400+00:00",
-  "scan_started_at": "2026-12-25T21:20:07.580157+00:00",
+  "last_checked_at": "2026-12-25T21:32:10.362111+00:00",
+  "scan_started_at": "2026-12-25T21:27:00.880474+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 71,
+  "recovered_records": 46,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 97, ConnectionError: 25, HTTPError: 25, SSLError: 25, ValueError: 6",
+  "failure_types": "ConnectTimeout: 99, ConnectionError: 26, HTTPError: 25, SSLError: 25, ReadTimeout: 6",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -42,11 +42,15 @@
     },
     {
       "source_id": "andhra-board",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "andhra-university",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ap-cets",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-police",
@@ -62,7 +66,7 @@
     },
     {
       "source_id": "appsc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "apsc",
@@ -82,7 +86,7 @@
     },
     {
       "source_id": "assam-rifles",
-      "error_type": "ValueError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "bel-careers",
@@ -98,7 +102,7 @@
     },
     {
       "source_id": "bitsat",
-      "error_type": "ValueError"
+      "error_type": "SSLError"
     },
     {
       "source_id": "bob-careers",
@@ -122,7 +126,7 @@
     },
     {
       "source_id": "bsf-recruitment",
-      "error_type": "ValueError"
+      "error_type": "HTTPError"
     },
     {
       "source_id": "bssc",
@@ -238,7 +242,7 @@
     },
     {
       "source_id": "hppsc",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "hpsc",
@@ -290,7 +294,7 @@
     },
     {
       "source_id": "indiapost-gds",
-      "error_type": "HTTPError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "indiapost-recruitment",
@@ -499,6 +503,10 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rajasthan-university",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "ranchi-university",
