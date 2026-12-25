@@ -1,9 +1,9 @@
 {
-  "last_checked_at": "2026-12-25T01:36:22.193427+00:00",
-  "scan_started_at": "2026-12-25T01:32:26.555039+00:00",
+  "last_checked_at": "2026-12-25T01:43:20.829229+00:00",
+  "scan_started_at": "2026-12-25T01:37:58.688663+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
   "recovered_records": 99,
   "telegram_posts_sent": 0,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 96, ConnectionError: 28, SSLError: 25, HTTPError: 24, ReadTimeout: 4",
+  "failure_types": "ConnectTimeout: 96, ConnectionError: 28, HTTPError: 25, SSLError: 25, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -282,7 +282,7 @@
     },
     {
       "source_id": "indiapost-gds",
-      "error_type": "ReadTimeout"
+      "error_type": "HTTPError"
     },
     {
       "source_id": "indiapost-recruitment",
