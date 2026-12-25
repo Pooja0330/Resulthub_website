@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-25T21:42:37.158524+00:00",
-  "scan_started_at": "2026-12-25T21:39:15.971117+00:00",
+  "last_checked_at": "2026-12-25T21:48:30.568181+00:00",
+  "scan_started_at": "2026-12-25T21:44:08.453788+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 72,
+  "recovered_records": 97,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, HTTPError: 27, ConnectionError: 26, SSLError: 25, ReadTimeout: 5",
+  "failure_types": "ConnectTimeout: 100, ConnectionError: 27, HTTPError: 27, SSLError: 25, ReadTimeout: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -122,7 +122,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bsf-recruitment",
@@ -391,6 +391,10 @@
     {
       "source_id": "manipur-university",
       "error_type": "ReadTimeout"
+    },
+    {
+      "source_id": "meghalaya-board",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "mizoram-psc",
