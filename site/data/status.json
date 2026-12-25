@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-25T18:57:38.707233+00:00",
-  "scan_started_at": "2026-12-25T18:53:03.463258+00:00",
+  "last_checked_at": "2026-12-25T19:02:45.461192+00:00",
+  "scan_started_at": "2026-12-25T18:59:22.887958+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
   "new_candidates": 0,
-  "recovered_records": 89,
+  "recovered_records": 92,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 96, ConnectionError: 26, SSLError: 26, HTTPError: 25, ValueError: 6",
+  "failure_types": "ConnectTimeout: 96, ConnectionError: 26, HTTPError: 26, SSLError: 26, ValueError: 6",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -291,6 +291,10 @@
     {
       "source_id": "indiapost-recruitment",
       "error_type": "ReadTimeout"
+    },
+    {
+      "source_id": "irdai-careers",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "itbp-recruitment",
