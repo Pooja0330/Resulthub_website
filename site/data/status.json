@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-25T17:04:21.405289+00:00",
-  "scan_started_at": "2026-12-25T16:50:49.657444+00:00",
+  "last_checked_at": "2026-12-25T17:08:40.858659+00:00",
+  "scan_started_at": "2026-12-25T17:05:51.093007+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 34,
-  "sources_failed": 36,
+  "sources_succeeded": 37,
+  "sources_failed": 33,
   "new_candidates": 0,
-  "recovered_records": 36,
+  "recovered_records": 63,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, HTTPError: 26, ConnectionError: 25, SSLError: 25, TimeoutError: 5",
+  "failure_types": "ConnectTimeout: 98, HTTPError: 25, SSLError: 25, ConnectionError: 23, ValueError: 6",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -114,11 +114,11 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bsf-recruitment",
-      "error_type": "HTTPError"
+      "error_type": "ValueError"
     },
     {
       "source_id": "bssc",
@@ -167,10 +167,6 @@
     {
       "source_id": "cisf-recruitment",
       "error_type": "ValueError"
-    },
-    {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "coast-guard-home",
@@ -430,10 +426,6 @@
     },
     {
       "source_id": "nta-data-public-notices",
-      "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
       "error_type": "TimeoutError"
     },
     {
