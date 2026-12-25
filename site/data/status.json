@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-25T13:13:50.840474+00:00",
-  "scan_started_at": "2026-12-25T13:05:31.374183+00:00",
+  "last_checked_at": "2026-12-25T13:17:23.899038+00:00",
+  "scan_started_at": "2026-12-25T13:15:02.827229+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 41,
-  "sources_failed": 29,
+  "sources_succeeded": 39,
+  "sources_failed": 31,
   "new_candidates": 0,
-  "recovered_records": 51,
-  "telegram_posts_sent": 2,
-  "alerts_pending": 1,
+  "recovered_records": 60,
+  "telegram_posts_sent": 1,
+  "alerts_pending": 0,
   "alerts_held_for_review": 659,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 91, HTTPError: 26, SSLError: 21, ConnectionError: 17, TimeoutError: 7",
+  "failure_types": "ConnectTimeout: 91, HTTPError: 26, SSLError: 24, ConnectionError: 19, TimeoutError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -47,6 +47,10 @@
     {
       "source_id": "andhra-university",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ap-cets",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-police",
@@ -153,12 +157,32 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "chandigarh-administration",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "cisce",
       "error_type": "HTTPError"
     },
     {
       "source_id": "cisce-results",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "cisf-recruitment",
+      "error_type": "ValueError"
+    },
+    {
+      "source_id": "coal-india-careers",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "coast-guard-home",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "coast-guard-recruitment",
+      "error_type": "SSLError"
     },
     {
       "source_id": "du-exam-results-archive",
@@ -345,19 +369,11 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "nta",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
     },
     {
       "source_id": "nta-data-public-notices",
-      "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
       "error_type": "TimeoutError"
     },
     {
