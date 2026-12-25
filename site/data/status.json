@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-25T14:47:09.555648+00:00",
-  "scan_started_at": "2026-12-25T14:40:33.407771+00:00",
+  "last_checked_at": "2026-12-25T14:51:02.107921+00:00",
+  "scan_started_at": "2026-12-25T14:48:29.524772+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 39,
+  "sources_failed": 31,
   "new_candidates": 0,
-  "recovered_records": 70,
+  "recovered_records": 27,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 94, ConnectionError: 27, HTTPError: 24, SSLError: 20, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 95, ConnectionError: 29, HTTPError: 24, SSLError: 19, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -42,15 +42,11 @@
     },
     {
       "source_id": "andhra-board",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "andhra-university",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "ap-cets",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-police",
@@ -89,6 +85,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "bihar-police",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "bitsat",
       "error_type": "ValueError"
     },
@@ -106,11 +106,15 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bssc",
-      "error_type": "SSLError"
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "btsc",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "cbse-previous-years-results",
@@ -394,10 +398,6 @@
     },
     {
       "source_id": "nta-data-public-notices",
-      "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
       "error_type": "TimeoutError"
     },
     {
