@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-25T00:40:47.071146+00:00",
-  "scan_started_at": "2026-12-25T00:36:53.879646+00:00",
+  "last_checked_at": "2026-12-25T00:51:39.637129+00:00",
+  "scan_started_at": "2026-12-25T00:42:51.262372+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 40,
+  "sources_failed": 30,
   "new_candidates": 0,
-  "recovered_records": 67,
+  "recovered_records": 53,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 96, ConnectionError: 28, HTTPError: 25, SSLError: 24, TimeoutError: 5",
+  "failure_types": "ConnectTimeout: 96, ConnectionError: 28, HTTPError: 25, SSLError: 24, TimeoutError: 8",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -421,8 +421,16 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "nta",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
@@ -463,6 +471,10 @@
     {
       "source_id": "pondicherry-university-old-results",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "portal-maharashtra-maharashtra-gov-in",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "punjab-psc",
