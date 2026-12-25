@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-25T14:04:38.081150+00:00",
-  "scan_started_at": "2026-12-25T14:00:45.447859+00:00",
+  "last_checked_at": "2026-12-25T14:12:07.178685+00:00",
+  "scan_started_at": "2026-12-25T14:06:28.085071+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 37,
-  "sources_failed": 33,
+  "sources_succeeded": 39,
+  "sources_failed": 31,
   "new_candidates": 0,
-  "recovered_records": 82,
-  "telegram_posts_sent": 3,
+  "recovered_records": 68,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 90, ConnectionError: 27, HTTPError: 23, SSLError: 20, ValueError: 5",
+  "failure_types": "ConnectTimeout: 93, ConnectionError: 27, HTTPError: 23, SSLError: 21, ValueError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -245,11 +245,19 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "indian-army",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "indian-army-jobs",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "indian-army-recruitment",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "indian-navy",
       "error_type": "ConnectTimeout"
     },
     {
@@ -267,6 +275,14 @@
     {
       "source_id": "indiapost-recruitment",
       "error_type": "ReadTimeout"
+    },
+    {
+      "source_id": "itbp-recruitment",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "jadavpur-university",
+      "error_type": "SSLError"
     },
     {
       "source_id": "jkbose",
