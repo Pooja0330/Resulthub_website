@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-25T23:40:02.383526+00:00",
-  "scan_started_at": "2026-12-25T23:36:35.787820+00:00",
+  "last_checked_at": "2026-12-25T23:45:07.762480+00:00",
+  "scan_started_at": "2026-12-25T23:41:45.245384+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 75,
+  "recovered_records": 90,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, HTTPError: 26, SSLError: 26, ConnectionError: 25, ReadTimeout: 5",
+  "failure_types": "ConnectTimeout: 100, SSLError: 26, ConnectionError: 25, HTTPError: 25, ReadTimeout: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -255,10 +255,6 @@
     {
       "source_id": "ibps-rrb",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-rrb-xv",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "indian-airforce-afcat",
