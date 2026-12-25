@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-25T01:16:39.475000+00:00",
-  "scan_started_at": "2026-12-25T01:10:37.015547+00:00",
+  "last_checked_at": "2026-12-25T01:24:36.074631+00:00",
+  "scan_started_at": "2026-12-25T01:18:10.367009+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 58,
+  "recovered_records": 71,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 96, ConnectionError: 28, SSLError: 26, HTTPError: 24, TimeoutError: 6",
+  "failure_types": "ConnectTimeout: 96, ConnectionError: 28, SSLError: 26, HTTPError: 24, ReadTimeout: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -605,10 +605,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "rrc-eastern",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "rrc-ecr",
       "error_type": "ConnectTimeout"
     },
@@ -631,10 +627,6 @@
     {
       "source_id": "rrc-secr",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rrc-ser",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "rrc-south-central",
