@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-25T11:13:33.155650+00:00",
-  "scan_started_at": "2026-12-25T11:08:48.421683+00:00",
+  "last_checked_at": "2026-12-25T11:20:24.980735+00:00",
+  "scan_started_at": "2026-12-25T11:14:56.828596+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 83,
-  "telegram_posts_sent": 0,
+  "recovered_records": 61,
+  "telegram_posts_sent": 3,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, SSLError: 28, ConnectionError: 27, HTTPError: 25, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 98, HTTPError: 25, SSLError: 25, ConnectionError: 22, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -118,7 +118,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bsf-recruitment",
@@ -167,30 +167,6 @@
     {
       "source_id": "cisce-results",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "cisf-recruitment",
-      "error_type": "ValueError"
-    },
-    {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "coast-guard-home",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "coast-guard-recruitment",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "drdo-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "drdo-rac",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "du-exam-results-archive",
@@ -465,20 +441,12 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "osssc",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "patna-university",
       "error_type": "SSLError"
     },
     {
       "source_id": "pgimer",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "portal-maharashtra-maharashtra-gov-in",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "punjab-psc",
