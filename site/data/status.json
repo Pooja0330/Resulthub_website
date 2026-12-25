@@ -1,9 +1,9 @@
 {
-  "last_checked_at": "2026-12-25T09:28:40.730627+00:00",
-  "scan_started_at": "2026-12-25T09:23:39.158394+00:00",
+  "last_checked_at": "2026-12-25T09:33:42.500137+00:00",
+  "scan_started_at": "2026-12-25T09:30:01.407948+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
   "recovered_records": 71,
   "telegram_posts_sent": 0,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, ConnectionError: 25, SSLError: 25, HTTPError: 24, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 101, SSLError: 25, ConnectionError: 24, HTTPError: 24, ReadTimeout: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -114,7 +114,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bsf-recruitment",
@@ -423,6 +423,10 @@
     {
       "source_id": "neet-pg-nbems",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "nid-dat",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "nios",
