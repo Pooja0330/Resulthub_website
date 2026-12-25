@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-25T12:32:40.682772+00:00",
-  "scan_started_at": "2026-12-25T12:28:29.301429+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
-  "new_candidates": 0,
-  "recovered_records": 57,
+  "last_checked_at": "2026-12-25T12:32:07.657738+00:00",
+  "scan_started_at": "2026-12-25T12:28:56.391187+00:00",
+  "sources_enabled": 32,
+  "sources_succeeded": 23,
+  "sources_failed": 9,
+  "new_candidates": 31,
+  "recovered_records": 55,
   "telegram_posts_sent": 0,
-  "alerts_pending": 0,
+  "alerts_pending": 10,
   "alerts_held_for_review": 659,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 97, ConnectionError: 26, SSLError: 25, HTTPError: 24, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 92, HTTPError: 25, ConnectionError: 24, SSLError: 23, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -114,7 +114,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bsf-recruitment",
@@ -241,6 +241,14 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "ibps-recent-updates",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-recruitment",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "ibps-rrb",
       "error_type": "SSLError"
     },
@@ -253,19 +261,11 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "indian-army",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "indian-army-jobs",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "indian-army-recruitment",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "indian-navy",
       "error_type": "ConnectTimeout"
     },
     {
@@ -285,18 +285,6 @@
       "error_type": "ReadTimeout"
     },
     {
-      "source_id": "itbp-recruitment",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "jadavpur-university",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "jipmer",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "jkbose",
       "error_type": "ConnectTimeout"
     },
@@ -305,23 +293,7 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "jkpsc",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "jkssb",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "karnataka-board",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "karnataka-board-official",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "karnataka-kea",
       "error_type": "ConnectTimeout"
     },
     {
