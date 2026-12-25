@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-25T12:49:56.340366+00:00",
-  "scan_started_at": "2026-12-25T12:43:57.919916+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
-  "new_candidates": 0,
-  "recovered_records": 67,
-  "telegram_posts_sent": 10,
-  "alerts_pending": 0,
+  "last_checked_at": "2026-12-25T12:53:21.821068+00:00",
+  "scan_started_at": "2026-12-25T12:44:10.469250+00:00",
+  "sources_enabled": 36,
+  "sources_succeeded": 30,
+  "sources_failed": 6,
+  "new_candidates": 7,
+  "recovered_records": 90,
+  "telegram_posts_sent": 0,
+  "alerts_pending": 13,
   "alerts_held_for_review": 659,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 92, HTTPError: 25, ConnectionError: 24, SSLError: 23, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 89, HTTPError: 25, SSLError: 21, ConnectionError: 18, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -161,26 +161,6 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "cisf-recruitment",
-      "error_type": "ValueError"
-    },
-    {
-      "source_id": "coast-guard-home",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "coast-guard-recruitment",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "drdo-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "drdo-rac",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "du-exam-results-archive",
       "error_type": "HTTPError"
     },
@@ -189,27 +169,7 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "esic-recruitment",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "gail-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "goa-psc",
-      "error_type": "HTTPError"
-    },
-    {
-      "source_id": "gpsc",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gujarat-gsssb",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gujarat-ojas",
       "error_type": "ConnectionError"
     },
     {
@@ -218,22 +178,14 @@
     },
     {
       "source_id": "hp-university",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "hpbose-results",
-      "error_type": "ConnectTimeout"
+      "error_type": "HTTPError"
     },
     {
       "source_id": "hppsc",
       "error_type": "SSLError"
     },
     {
-      "source_id": "hpsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "hpssc",
+      "source_id": "ibps",
       "error_type": "ConnectionError"
     },
     {
