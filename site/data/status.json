@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-25T13:03:50.510598+00:00",
-  "scan_started_at": "2026-12-25T12:58:01.089263+00:00",
+  "last_checked_at": "2026-12-25T13:13:50.840474+00:00",
+  "scan_started_at": "2026-12-25T13:05:31.374183+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
+  "sources_succeeded": 41,
+  "sources_failed": 29,
   "new_candidates": 0,
-  "recovered_records": 96,
-  "telegram_posts_sent": 10,
-  "alerts_pending": 3,
+  "recovered_records": 51,
+  "telegram_posts_sent": 2,
+  "alerts_pending": 1,
   "alerts_held_for_review": 659,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 91, HTTPError: 25, SSLError: 21, ConnectionError: 18, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 91, HTTPError: 26, SSLError: 21, ConnectionError: 17, TimeoutError: 7",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -114,7 +114,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bsf-recruitment",
@@ -345,11 +345,19 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "nta",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
     },
     {
       "source_id": "nta-data-public-notices",
+      "error_type": "TimeoutError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
       "error_type": "TimeoutError"
     },
     {
@@ -387,6 +395,10 @@
     {
       "source_id": "pgimer",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "pondicherry-university-old-results",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "punjab-psc",
@@ -539,6 +551,10 @@
     {
       "source_id": "rrc-secr",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rrc-ser",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "rrc-south-central",
