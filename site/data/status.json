@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-25T13:51:01.079635+00:00",
-  "scan_started_at": "2026-12-25T13:43:37.337073+00:00",
+  "last_checked_at": "2026-12-25T13:59:12.401848+00:00",
+  "scan_started_at": "2026-12-25T13:53:01.886755+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 42,
-  "sources_failed": 28,
+  "sources_succeeded": 37,
+  "sources_failed": 33,
   "new_candidates": 0,
-  "recovered_records": 66,
-  "telegram_posts_sent": 0,
-  "alerts_pending": 0,
+  "recovered_records": 38,
+  "telegram_posts_sent": 10,
+  "alerts_pending": 3,
   "alerts_held_for_review": 659,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, SSLError: 26, HTTPError: 25, ConnectionError: 24, TimeoutError: 6",
+  "failure_types": "ConnectTimeout: 90, ConnectionError: 26, HTTPError: 23, SSLError: 20, ValueError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -42,11 +42,15 @@
     },
     {
       "source_id": "andhra-board",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "andhra-university",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ap-cets",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-police",
@@ -62,7 +66,7 @@
     },
     {
       "source_id": "appsc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "apsc",
@@ -78,27 +82,15 @@
     },
     {
       "source_id": "assam-rifles",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "bel-careers",
-      "error_type": "SSLError"
+      "error_type": "ValueError"
     },
     {
       "source_id": "bihar-daroga",
       "error_type": "SSLError"
     },
     {
-      "source_id": "bihar-state-health-society-results-archive",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "bitsat",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "bob-careers",
-      "error_type": "TimeoutError"
+      "error_type": "ValueError"
     },
     {
       "source_id": "boi-recruitment",
@@ -117,16 +109,8 @@
       "error_type": "ReadTimeout"
     },
     {
-      "source_id": "bsf-recruitment",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "bssc",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "canara-recruitment",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "cbse-previous-years-results",
@@ -261,19 +245,11 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "indian-army",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "indian-army-jobs",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "indian-army-recruitment",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "indian-navy",
       "error_type": "ConnectTimeout"
     },
     {
@@ -293,18 +269,6 @@
       "error_type": "ReadTimeout"
     },
     {
-      "source_id": "itbp-recruitment",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "jadavpur-university",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "jipmer",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "jkbose",
       "error_type": "ConnectTimeout"
     },
@@ -313,23 +277,7 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "jkpsc",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "jkssb",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "karnataka-board",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "karnataka-board-official",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "karnataka-kea",
       "error_type": "ConnectTimeout"
     },
     {
@@ -430,10 +378,6 @@
     },
     {
       "source_id": "nta-data-public-notices",
-      "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
       "error_type": "TimeoutError"
     },
     {
