@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-25T10:04:22.317119+00:00",
-  "scan_started_at": "2026-12-25T09:58:50.998411+00:00",
+  "last_checked_at": "2026-12-25T10:11:45.529962+00:00",
+  "scan_started_at": "2026-12-25T10:05:55.376880+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 113,
+  "recovered_records": 59,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, ConnectionError: 27, SSLError: 25, HTTPError: 24, ReadTimeout: 3",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 28, SSLError: 26, HTTPError: 24, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -433,10 +433,6 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "nid-dat",
-      "error_type": "ReadTimeout"
-    },
-    {
       "source_id": "nios",
       "error_type": "ConnectTimeout"
     },
@@ -473,12 +469,20 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "osssc",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "patna-university",
       "error_type": "SSLError"
     },
     {
       "source_id": "pgimer",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "portal-maharashtra-maharashtra-gov-in",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "punjab-psc",
