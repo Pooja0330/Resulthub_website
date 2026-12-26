@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-26T19:05:59.736359+00:00",
-  "scan_started_at": "2026-12-26T19:02:01.860282+00:00",
+  "last_checked_at": "2026-12-26T19:13:23.457277+00:00",
+  "scan_started_at": "2026-12-26T19:07:43.335877+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 81,
+  "recovered_records": 62,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -423,6 +423,10 @@
     {
       "source_id": "neet-pg-nbems",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "nid-dat",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "nios",
