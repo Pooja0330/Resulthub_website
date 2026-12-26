@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-26T12:05:38.118280+00:00",
-  "scan_started_at": "2026-12-26T12:03:00.190751+00:00",
+  "last_checked_at": "2026-12-26T12:10:17.949296+00:00",
+  "scan_started_at": "2026-12-26T12:07:11.717741+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 38,
+  "sources_failed": 32,
   "new_candidates": 0,
-  "recovered_records": 83,
+  "recovered_records": 75,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, HTTPError: 26, SSLError: 26, ConnectionError: 25, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 107, SSLError: 26, ConnectionError: 25, HTTPError: 25, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -293,12 +293,8 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "indiapost-recruitment",
-      "error_type": "ReadTimeout"
-    },
-    {
-      "source_id": "irdai-careers",
-      "error_type": "HTTPError"
+      "source_id": "ipu",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "itbp-recruitment",
@@ -329,6 +325,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "jntuh",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "karnataka-board",
       "error_type": "ConnectTimeout"
     },
@@ -353,8 +353,16 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "kerala-cee",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "kerala-university",
       "error_type": "TimeoutError"
+    },
+    {
+      "source_id": "keralapsc",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "kurukshetra-university",
@@ -365,8 +373,20 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "kvs",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "kvs-recruitment",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "ladakh-administration",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "lakshadweep-administration",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "maha-rojgar",
@@ -594,7 +614,7 @@
     },
     {
       "source_id": "rrb-ranchi",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-sec",
