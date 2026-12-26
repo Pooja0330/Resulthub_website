@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-26T10:23:51.803899+00:00",
-  "scan_started_at": "2026-12-26T10:20:57.265061+00:00",
+  "last_checked_at": "2026-12-26T10:28:54.373083+00:00",
+  "scan_started_at": "2026-12-26T10:25:28.368775+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 42,
-  "sources_failed": 28,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 87,
+  "recovered_records": 94,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, SSLError: 28, ConnectionError: 26, HTTPError: 26, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 100, SSLError: 28, ConnectionError: 26, HTTPError: 26, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -346,10 +346,6 @@
     },
     {
       "source_id": "karnataka-results",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "kashmir-university",
       "error_type": "ConnectTimeout"
     },
     {
