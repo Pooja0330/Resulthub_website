@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-26T07:48:50.571632+00:00",
-  "scan_started_at": "2026-12-26T07:43:59.307087+00:00",
+  "last_checked_at": "2026-12-26T07:55:44.475580+00:00",
+  "scan_started_at": "2026-12-26T07:50:31.853230+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 54,
+  "recovered_records": 88,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 103, HTTPError: 26, SSLError: 26, ConnectionError: 24, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 26, SSLError: 26, HTTPError: 25, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -50,7 +50,7 @@
     },
     {
       "source_id": "ap-police",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-psc",
@@ -193,6 +193,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "du",
+      "error_type": "ReadTimeout"
+    },
+    {
       "source_id": "du-exam-results-archive",
       "error_type": "HTTPError"
     },
@@ -238,7 +242,7 @@
     },
     {
       "source_id": "hppsc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "hpsc",
@@ -373,10 +377,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "manipur-university",
-      "error_type": "ReadTimeout"
-    },
-    {
       "source_id": "meghalaya-psc",
       "error_type": "ConnectTimeout"
     },
@@ -479,10 +479,6 @@
     {
       "source_id": "pnb-recruitment",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "pondicherry-university-old-results",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "punjab-psc",
