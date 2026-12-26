@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-26T04:01:25.189435+00:00",
-  "scan_started_at": "2026-12-26T03:57:15.901357+00:00",
+  "last_checked_at": "2026-12-26T04:06:38.290403+00:00",
+  "scan_started_at": "2026-12-26T04:03:14.858389+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 35,
+  "recovered_records": 83,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 104, ConnectionError: 25, HTTPError: 25, SSLError: 25, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 103, HTTPError: 25, SSLError: 25, ConnectionError: 24, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -85,10 +85,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "bceceb",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "bel-careers",
       "error_type": "SSLError"
     },
@@ -111,10 +107,6 @@
     {
       "source_id": "boi-recruitment",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "bpsc",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bse-ap",
@@ -191,10 +183,6 @@
     {
       "source_id": "coast-guard-recruitment",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "columbia-ciet-raipur",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "drdo-careers",
