@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-26T19:25:09.232477+00:00",
-  "scan_started_at": "2026-12-26T18:51:42.408967+00:00",
-  "sources_enabled": 368,
-  "sources_succeeded": 213,
-  "sources_failed": 155,
+  "last_checked_at": "2026-12-26T19:27:22.508191+00:00",
+  "scan_started_at": "2026-12-26T19:22:54.774219+00:00",
+  "sources_enabled": 70,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 366,
+  "recovered_records": 67,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, HTTPError: 26, ConnectionError: 25, SSLError: 25, TimeoutError: 5",
+  "failure_types": "ConnectTimeout: 98, HTTPError: 27, ConnectionError: 26, SSLError: 25, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -246,7 +246,7 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ibps-calendar",
@@ -290,7 +290,7 @@
     },
     {
       "source_id": "irdai-careers",
-      "error_type": "HTTPError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "itbp-recruitment",
@@ -373,6 +373,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "manipur-university",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "mizoram-psc",
       "error_type": "HTTPError"
     },
@@ -417,20 +421,16 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "nid-dat",
+      "error_type": "ReadTimeout"
+    },
+    {
       "source_id": "nios",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nta-data-public-notices",
-      "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
@@ -470,7 +470,7 @@
     },
     {
       "source_id": "pnb-recruitment",
-      "error_type": "ConnectTimeout"
+      "error_type": "HTTPError"
     },
     {
       "source_id": "pondicherry-university-old-results",
@@ -623,10 +623,6 @@
     {
       "source_id": "rrc-secr",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rrc-ser",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "rrc-south-central",
