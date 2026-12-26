@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-26T04:37:46.594742+00:00",
-  "scan_started_at": "2026-12-26T04:33:38.759698+00:00",
+  "last_checked_at": "2026-12-26T04:42:55.383967+00:00",
+  "scan_started_at": "2026-12-26T04:39:15.148289+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 46,
+  "recovered_records": 96,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 103, HTTPError: 27, SSLError: 26, ConnectionError: 23, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 102, HTTPError: 27, SSLError: 26, ConnectionError: 24, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -118,7 +118,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bsf-recruitment",
@@ -207,10 +207,6 @@
     {
       "source_id": "gail-careers",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gate",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "goa-psc",
