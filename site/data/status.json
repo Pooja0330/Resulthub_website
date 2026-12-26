@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-26T07:42:23.940826+00:00",
-  "scan_started_at": "2026-12-26T07:38:41.397798+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "last_checked_at": "2026-12-26T07:47:59.687938+00:00",
+  "scan_started_at": "2026-12-26T07:15:59.427015+00:00",
+  "sources_enabled": 368,
+  "sources_succeeded": 212,
+  "sources_failed": 156,
   "new_candidates": 0,
-  "recovered_records": 71,
+  "recovered_records": 373,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 103, HTTPError: 26, SSLError: 25, ConnectionError: 24, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 100, ConnectionError: 25, HTTPError: 25, SSLError: 25, TimeoutError: 6",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -50,7 +50,7 @@
     },
     {
       "source_id": "ap-police",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-psc",
@@ -118,7 +118,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bsf-recruitment",
@@ -193,6 +193,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "du",
+      "error_type": "ReadTimeout"
+    },
+    {
       "source_id": "du-exam-results-archive",
       "error_type": "HTTPError"
     },
@@ -238,7 +242,7 @@
     },
     {
       "source_id": "hppsc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "hpsc",
@@ -287,10 +291,6 @@
     {
       "source_id": "indian-navy-jobs",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "irdai-careers",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "itbp-recruitment",
@@ -373,14 +373,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "manipur-university",
-      "error_type": "ReadTimeout"
-    },
-    {
-      "source_id": "meghalaya-psc",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "mizoram-psc",
       "error_type": "HTTPError"
     },
@@ -437,6 +429,10 @@
       "error_type": "TimeoutError"
     },
     {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -475,10 +471,6 @@
     {
       "source_id": "pnb-recruitment",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "pondicherry-university-old-results",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "punjab-psc",
@@ -635,6 +627,10 @@
     {
       "source_id": "rrc-secr",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rrc-ser",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "rrc-south-central",
