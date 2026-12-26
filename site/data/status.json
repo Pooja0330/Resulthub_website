@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-26T14:02:11.715900+00:00",
-  "scan_started_at": "2026-12-26T13:58:23.360163+00:00",
+  "last_checked_at": "2026-12-26T14:10:29.453153+00:00",
+  "scan_started_at": "2026-12-26T14:03:56.415516+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 64,
+  "recovered_records": 70,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, HTTPError: 26, ConnectionError: 25, SSLError: 25, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 100, HTTPError: 26, ConnectionError: 25, SSLError: 25, TimeoutError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -127,10 +127,6 @@
     {
       "source_id": "bssc",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "btsc",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "canara-recruitment",
@@ -430,6 +426,10 @@
     },
     {
       "source_id": "nta-data-public-notices",
+      "error_type": "TimeoutError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
       "error_type": "TimeoutError"
     },
     {
