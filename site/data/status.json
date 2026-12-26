@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-26T11:11:45.766580+00:00",
-  "scan_started_at": "2026-12-26T11:08:42.087721+00:00",
+  "last_checked_at": "2026-12-26T11:22:00.035103+00:00",
+  "scan_started_at": "2026-12-26T11:13:23.007186+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 40,
+  "sources_failed": 30,
   "new_candidates": 0,
-  "recovered_records": 58,
+  "recovered_records": 59,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, SSLError: 26, ConnectionError: 25, HTTPError: 25, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 100, SSLError: 26, ConnectionError: 25, HTTPError: 25, TimeoutError: 9",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -429,11 +429,19 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "nta",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
     },
     {
       "source_id": "nta-data-public-notices",
+      "error_type": "TimeoutError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
       "error_type": "TimeoutError"
     },
     {
@@ -475,6 +483,10 @@
     {
       "source_id": "pnb-recruitment",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "portal-maharashtra-maharashtra-gov-in",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "punjab-psc",
@@ -609,6 +621,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "rrc-eastern",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "rrc-ecr",
       "error_type": "ConnectTimeout"
     },
@@ -631,6 +647,10 @@
     {
       "source_id": "rrc-secr",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rrc-ser",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "rrc-south-central",
