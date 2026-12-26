@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-26T01:20:02.804607+00:00",
-  "scan_started_at": "2026-12-26T01:17:10.911135+00:00",
+  "last_checked_at": "2026-12-26T01:24:41.226596+00:00",
+  "scan_started_at": "2026-12-26T01:21:24.641140+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 96,
+  "recovered_records": 80,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, HTTPError: 27, ConnectionError: 26, SSLError: 25, ReadTimeout: 5",
+  "failure_types": "ConnectTimeout: 99, ConnectionError: 26, HTTPError: 25, SSLError: 25, ReadTimeout: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -253,16 +253,8 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-recruitment",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "ibps-rrb",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-rrb-xv",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "indian-airforce-afcat",
@@ -302,10 +294,6 @@
     },
     {
       "source_id": "indiapost-recruitment",
-      "error_type": "ReadTimeout"
-    },
-    {
-      "source_id": "irdai-careers",
       "error_type": "ReadTimeout"
     },
     {
