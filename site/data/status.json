@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-27T23:50:59.440942+00:00",
-  "scan_started_at": "2026-12-27T23:47:45.579199+00:00",
+  "last_checked_at": "2026-12-27T23:55:47.527873+00:00",
+  "scan_started_at": "2026-12-27T23:52:27.346290+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 32,
+  "recovered_records": 80,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -93,6 +93,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "bharatresultfind-discovery",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "bihar-daroga",
       "error_type": "SSLError"
     },
@@ -122,7 +126,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bsf-recruitment",
