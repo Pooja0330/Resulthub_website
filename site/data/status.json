@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-27T00:07:19.323757+00:00",
-  "scan_started_at": "2026-12-27T00:03:52.454243+00:00",
+  "last_checked_at": "2026-12-27T00:14:15.658152+00:00",
+  "scan_started_at": "2026-12-27T00:08:41.014977+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 51,
+  "recovered_records": 70,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, ConnectionError: 25, SSLError: 25, HTTPError: 23, ValueError: 4",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 26, SSLError: 25, HTTPError: 23, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -469,6 +469,10 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "portal-maharashtra-maharashtra-gov-in",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "punjab-psc",
       "error_type": "ConnectTimeout"
     },
@@ -589,6 +593,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "rrc-eastern",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "rrc-ecr",
       "error_type": "ConnectTimeout"
     },
@@ -611,10 +619,6 @@
     {
       "source_id": "rrc-secr",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rrc-ser",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "rrc-south-central",
