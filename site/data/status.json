@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-27T18:42:38.961605+00:00",
-  "scan_started_at": "2026-12-27T18:35:59.273437+00:00",
+  "last_checked_at": "2026-12-27T18:48:36.750781+00:00",
+  "scan_started_at": "2026-12-27T18:44:20.154882+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 44,
   "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 75,
+  "recovered_records": 67,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, HTTPError: 26, ConnectionError: 25, SSLError: 25, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 100, HTTPError: 26, ConnectionError: 25, SSLError: 25, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -118,7 +118,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bsf-recruitment",
@@ -429,10 +429,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -493,6 +489,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "rajeduboard",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "resultbharat-syllabus",
       "error_type": "HTTPError"
     },
@@ -518,7 +518,7 @@
     },
     {
       "source_id": "rrb-bangalore",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "rrb-bbs",
