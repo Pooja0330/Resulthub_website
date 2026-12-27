@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-27T19:43:06.131502+00:00",
-  "scan_started_at": "2026-12-27T19:39:16.523798+00:00",
+  "last_checked_at": "2026-12-27T19:52:34.394547+00:00",
+  "scan_started_at": "2026-12-27T19:45:16.610855+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 81,
+  "recovered_records": 60,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, ConnectionError: 25, HTTPError: 25, SSLError: 25, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 25, HTTPError: 25, SSLError: 25, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -118,7 +118,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bsf-recruitment",
@@ -429,6 +429,10 @@
       "error_type": "TimeoutError"
     },
     {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -490,7 +494,7 @@
     },
     {
       "source_id": "rajasthan-university",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "resultbharat-syllabus",
