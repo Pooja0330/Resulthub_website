@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-27T20:10:35.770415+00:00",
-  "scan_started_at": "2026-12-27T20:05:10.712784+00:00",
+  "last_checked_at": "2026-12-27T20:14:57.475019+00:00",
+  "scan_started_at": "2026-12-27T20:11:55.648332+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 52,
+  "recovered_records": 90,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, HTTPError: 26, ConnectionError: 25, SSLError: 25, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 100, HTTPError: 26, SSLError: 25, ConnectionError: 24, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -118,7 +118,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bsf-recruitment",
@@ -370,10 +370,6 @@
     },
     {
       "source_id": "manipur-board",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "meghalaya-psc",
       "error_type": "ConnectTimeout"
     },
     {
