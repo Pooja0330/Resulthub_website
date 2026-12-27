@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-27T12:17:24.205532+00:00",
-  "scan_started_at": "2026-12-27T12:10:33.751922+00:00",
+  "last_checked_at": "2026-12-27T12:24:02.128524+00:00",
+  "scan_started_at": "2026-12-27T12:18:54.418088+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 42,
-  "sources_failed": 28,
-  "new_candidates": 0,
-  "recovered_records": 55,
-  "telegram_posts_sent": 0,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
+  "new_candidates": 2,
+  "recovered_records": 73,
+  "telegram_posts_sent": 2,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, ConnectionError: 27, SSLError: 26, HTTPError: 24, TimeoutError: 9",
+  "failure_types": "ConnectTimeout: 99, ConnectionError: 27, SSLError: 26, HTTPError: 24, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -421,10 +421,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -593,10 +589,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "rrc-eastern",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "rrc-ecr",
       "error_type": "ConnectTimeout"
     },
@@ -617,40 +609,20 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "rrc-nwr",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "rrc-secr",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rrc-ser",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "rrc-south-central",
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "rrc-swr",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "rrc-wcr",
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "rrc-western",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "rrcb-central",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "sbi-current-openings",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "secl-careers",
