@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-27T09:19:36.967802+00:00",
-  "scan_started_at": "2026-12-27T09:16:17.433668+00:00",
+  "last_checked_at": "2026-12-27T09:25:48.791904+00:00",
+  "scan_started_at": "2026-12-27T09:21:03.697065+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 72,
+  "recovered_records": 64,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, ConnectionError: 27, HTTPError: 26, SSLError: 25, ValueError: 3",
+  "failure_types": "ConnectTimeout: 100, ConnectionError: 27, SSLError: 25, HTTPError: 24, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -42,7 +42,7 @@
     },
     {
       "source_id": "andhra-board",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "andhra-university",
@@ -254,7 +254,7 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ibps-calendar",
@@ -466,11 +466,7 @@
     },
     {
       "source_id": "pnb-recruitment",
-      "error_type": "HTTPError"
-    },
-    {
-      "source_id": "pondicherry-university-old-results",
-      "error_type": "HTTPError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "punjab-psc",
@@ -590,6 +586,10 @@
     },
     {
       "source_id": "rrb-trivandrum",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rrc-eastern",
       "error_type": "ConnectTimeout"
     },
     {
