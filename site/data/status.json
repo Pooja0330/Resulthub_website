@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-27T18:24:28.486488+00:00",
-  "scan_started_at": "2026-12-27T18:20:12.187904+00:00",
+  "last_checked_at": "2026-12-27T18:29:31.994474+00:00",
+  "scan_started_at": "2026-12-27T18:26:18.754646+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 44,
   "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 80,
+  "recovered_records": 101,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -291,6 +291,10 @@
     {
       "source_id": "indian-navy-jobs",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "irdai-careers",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "itbp-recruitment",
