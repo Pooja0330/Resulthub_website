@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-27T12:48:07.336062+00:00",
-  "scan_started_at": "2026-12-27T12:42:53.397855+00:00",
+  "last_checked_at": "2026-12-27T12:57:13.948779+00:00",
+  "scan_started_at": "2026-12-27T12:49:45.443516+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
-  "new_candidates": 0,
-  "recovered_records": 55,
-  "telegram_posts_sent": 0,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
+  "new_candidates": 6,
+  "recovered_records": 64,
+  "telegram_posts_sent": 3,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, ConnectionError: 27, SSLError: 26, HTTPError: 24, ValueError: 3",
+  "failure_types": "ConnectTimeout: 99, ConnectionError: 27, SSLError: 25, HTTPError: 24, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -421,6 +421,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -449,10 +453,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "osssc",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "patna-university",
       "error_type": "SSLError"
     },
@@ -463,10 +463,6 @@
     {
       "source_id": "pnb-recruitment",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "portal-maharashtra-maharashtra-gov-in",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "punjab-psc",
@@ -483,6 +479,10 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rajasthan-university",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "resultbharat-syllabus",
