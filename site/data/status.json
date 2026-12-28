@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-28T18:19:46.572014+00:00",
-  "scan_started_at": "2026-12-28T18:13:32.813132+00:00",
+  "last_checked_at": "2026-12-28T18:27:38.593463+00:00",
+  "scan_started_at": "2026-12-28T18:21:22.469246+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 42,
-  "sources_failed": 28,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 63,
+  "recovered_records": 61,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 661,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 102, ConnectionError: 26, SSLError: 26, HTTPError: 23, ReadTimeout: 4",
+  "failure_types": "ConnectTimeout: 102, ConnectionError: 27, SSLError: 26, HTTPError: 23, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -122,7 +122,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bsf-recruitment",
@@ -639,10 +639,6 @@
     {
       "source_id": "rrcb-central",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "sbi-careers",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "secl-careers",
