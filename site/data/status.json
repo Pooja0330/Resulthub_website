@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-28T17:53:20.115100+00:00",
-  "scan_started_at": "2026-12-28T17:47:31.959358+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
+  "last_checked_at": "2026-12-28T17:56:18.176728+00:00",
+  "scan_started_at": "2026-12-28T17:45:16.146419+00:00",
+  "sources_enabled": 368,
+  "sources_succeeded": 212,
+  "sources_failed": 156,
   "new_candidates": 0,
-  "recovered_records": 67,
+  "recovered_records": 358,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 661,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, SSLError: 27, ConnectionError: 25, HTTPError: 24, ReadTimeout: 6",
+  "failure_types": "ConnectTimeout: 103, ConnectionError: 27, SSLError: 26, HTTPError: 24, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -122,7 +122,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bsf-recruitment",
@@ -213,6 +213,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "gate",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "goa-psc",
       "error_type": "HTTPError"
     },
@@ -242,7 +246,7 @@
     },
     {
       "source_id": "hppsc",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "hpsc",
@@ -250,19 +254,19 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ibps-calendar",
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-rrb",
-      "error_type": "SSLError"
+      "source_id": "ibps-careers",
+      "error_type": "HTTPError"
     },
     {
-      "source_id": "icmr-careers",
-      "error_type": "ReadTimeout"
+      "source_id": "ibps-rrb",
+      "error_type": "SSLError"
     },
     {
       "source_id": "indian-airforce-afcat",
@@ -297,16 +301,8 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "indiapost-gds",
-      "error_type": "HTTPError"
-    },
-    {
-      "source_id": "irdai-careers",
-      "error_type": "ReadTimeout"
-    },
-    {
       "source_id": "itbp-recruitment",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "jadavpur-university",
@@ -361,10 +357,6 @@
       "error_type": "ReadTimeout"
     },
     {
-      "source_id": "kerala-university",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "kurukshetra-university",
       "error_type": "HTTPError"
     },
@@ -406,6 +398,10 @@
     },
     {
       "source_id": "mppsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "mumbai-university",
       "error_type": "ConnectTimeout"
     },
     {
@@ -457,16 +453,16 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "ongc-recruitment",
-      "error_type": "ReadTimeout"
-    },
-    {
       "source_id": "osmania-university",
       "error_type": "SSLError"
     },
     {
       "source_id": "ossc",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "osssc",
+      "error_type": "SSLError"
     },
     {
       "source_id": "patna-university",
