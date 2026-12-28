@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-28T16:05:25.141419+00:00",
-  "scan_started_at": "2026-12-28T16:02:39.051803+00:00",
+  "last_checked_at": "2026-12-28T16:12:07.963067+00:00",
+  "scan_started_at": "2026-12-28T16:07:18.636728+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 40,
-  "sources_failed": 30,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 85,
+  "recovered_records": 53,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 661,
@@ -631,6 +631,10 @@
     {
       "source_id": "rrcb-central",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "sbi-careers",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "secl-careers",
