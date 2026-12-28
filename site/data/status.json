@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-28T15:24:36.473765+00:00",
-  "scan_started_at": "2026-12-28T15:20:01.032092+00:00",
+  "last_checked_at": "2026-12-28T15:28:54.579720+00:00",
+  "scan_started_at": "2026-12-28T15:25:55.066786+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 35,
-  "sources_failed": 35,
+  "sources_succeeded": 40,
+  "sources_failed": 30,
   "new_candidates": 0,
-  "recovered_records": 71,
+  "recovered_records": 63,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 661,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, HTTPError: 26, SSLError: 25, ConnectionError: 22, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 100, HTTPError: 26, SSLError: 26, ConnectionError: 22, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -249,15 +249,15 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-careers",
+      "source_id": "ibps-recent-updates",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-recruitment",
       "error_type": "HTTPError"
     },
     {
       "source_id": "ibps-rrb",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-spl-xvi",
       "error_type": "SSLError"
     },
     {
@@ -269,11 +269,19 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "indian-army",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "indian-army-jobs",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "indian-army-recruitment",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "indian-navy",
       "error_type": "ConnectTimeout"
     },
     {
@@ -286,6 +294,10 @@
     },
     {
       "source_id": "itbp-recruitment",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "jadavpur-university",
       "error_type": "SSLError"
     },
     {
