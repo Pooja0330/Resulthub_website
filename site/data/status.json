@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-28T14:42:31.033602+00:00",
-  "scan_started_at": "2026-12-28T14:39:02.115805+00:00",
-  "sources_enabled": 32,
-  "sources_succeeded": 25,
-  "sources_failed": 7,
-  "new_candidates": 1,
-  "recovered_records": 57,
+  "last_checked_at": "2026-12-28T14:47:50.431669+00:00",
+  "scan_started_at": "2026-12-28T14:44:23.257277+00:00",
+  "sources_enabled": 70,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
+  "new_candidates": 0,
+  "recovered_records": 89,
   "telegram_posts_sent": 0,
-  "alerts_pending": 1,
+  "alerts_pending": 0,
   "alerts_held_for_review": 661,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 96, HTTPError: 25, ConnectionError: 24, SSLError: 24, ValueError: 3",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 26, SSLError: 26, HTTPError: 25, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -118,7 +118,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bsf-recruitment",
@@ -265,11 +265,19 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "indian-army",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "indian-army-jobs",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "indian-army-recruitment",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "indian-navy",
       "error_type": "ConnectTimeout"
     },
     {
@@ -282,6 +290,14 @@
     },
     {
       "source_id": "itbp-recruitment",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "jadavpur-university",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "jipmer",
       "error_type": "SSLError"
     },
     {
@@ -293,11 +309,27 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "jkpsc",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "jkssb",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "jntuh",
       "error_type": "SSLError"
     },
     {
+      "source_id": "karnataka-board",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "karnataka-board-official",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "karnataka-kea",
       "error_type": "ConnectTimeout"
     },
     {
