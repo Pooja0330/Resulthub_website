@@ -14,7 +14,7 @@ import re
 
 # Company and office paperwork. Never an exam notice, whatever else the title says.
 BUSINESS_RE = re.compile(
-    r"\bstock exchange\b|\btrading window\b|\bfinancial results?\b|\banalyst (?:presentation|meet|call)\b|"
+    r"\be-?voting\b|\bvoting results?\b|\bAGM\b|\bshareholders?\b|\bdividends?\b|\btenders?\b|\be-?auction\b|\bstock exchange\b|\btrading window\b|\bfinancial results?\b|\banalyst (?:presentation|meet|call)\b|"
     r"\binvestors? (?:presentation|meet|call|relations page)\b|\bearnings call\b|\bpostal ballot\b|"
     r"\bshareholding pattern\b|\bannual general meeting\b|\bextra-?ordinary general meeting\b|"
     r"\bboard meeting\b|\bfund raising\b|\bshare certificates?\b|\bintimation loss\b|"
