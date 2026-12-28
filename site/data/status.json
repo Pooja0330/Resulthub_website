@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-28T11:56:50.383078+00:00",
-  "scan_started_at": "2026-12-28T11:52:45.491240+00:00",
+  "last_checked_at": "2026-12-28T12:06:45.730590+00:00",
+  "scan_started_at": "2026-12-28T11:58:34.627196+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
   "new_candidates": 0,
-  "recovered_records": 66,
+  "recovered_records": 57,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 661,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, ConnectionError: 27, SSLError: 26, HTTPError: 24, ValueError: 3",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 28, SSLError: 26, HTTPError: 24, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -122,7 +122,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bsf-recruitment",
@@ -429,8 +429,16 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "nta",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
@@ -471,6 +479,10 @@
     {
       "source_id": "pnb-recruitment",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "puducherry-government",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "punjab-psc",
