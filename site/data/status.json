@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-28T08:41:22.930252+00:00",
-  "scan_started_at": "2026-12-28T08:38:03.651013+00:00",
+  "last_checked_at": "2026-12-28T08:51:06.016839+00:00",
+  "scan_started_at": "2026-12-28T08:43:18.122550+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 38,
+  "sources_failed": 32,
   "new_candidates": 0,
-  "recovered_records": 60,
+  "recovered_records": 86,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 661,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, ConnectionError: 26, SSLError: 26, HTTPError: 24, ValueError: 3",
+  "failure_types": "ConnectTimeout: 104, ConnectionError: 29, SSLError: 25, HTTPError: 24, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -93,6 +93,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "bihar-police",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "bihar-state-health-society-results-archive",
       "error_type": "SSLError"
     },
@@ -126,7 +130,11 @@
     },
     {
       "source_id": "bssc",
-      "error_type": "SSLError"
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "btsc",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "canara-recruitment",
@@ -341,6 +349,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "kashmir-university",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "kerala-board-official",
       "error_type": "ConnectTimeout"
     },
@@ -370,6 +382,14 @@
     },
     {
       "source_id": "manipur-board",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "meghalaya-board",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "meghalaya-psc",
       "error_type": "ConnectTimeout"
     },
     {
@@ -423,6 +443,10 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
