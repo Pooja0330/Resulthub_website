@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-28T01:20:49.598485+00:00",
-  "scan_started_at": "2026-12-28T01:15:59.435575+00:00",
+  "last_checked_at": "2026-12-28T01:30:18.131191+00:00",
+  "scan_started_at": "2026-12-28T01:22:36.264144+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 87,
+  "recovered_records": 89,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -349,6 +349,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "kerala-university",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "kurukshetra-university",
       "error_type": "HTTPError"
     },
@@ -427,6 +431,10 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
