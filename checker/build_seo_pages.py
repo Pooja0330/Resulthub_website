@@ -10,7 +10,7 @@ import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urlparse, quote
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from quality import is_non_exam_notice, is_personal_phd_result, is_vague_title  # noqa: E402
@@ -92,6 +92,57 @@ def safe_https(value):
         return value if parsed.scheme == "https" and parsed.netloc else ""
     except Exception:
         return ""
+
+def item_href(item):
+    """Where a listed notice should open: the official page when the feed has one,
+    otherwise GoResultHub's notice viewer. No separate page is made per notice."""
+    for key in ("url", "official_url", "application_url", "apply_url", "portal_url", "source_url"):
+        link = safe_https(item.get(key))
+        if link:
+            return link
+    return "notice.html?id=" + quote(str(item.get("id") or ""), safe="")
+
+def item_link(item, text, absolute=False):
+    href = item_href(item)
+    if href.startswith("https://"):
+        return f'<a href="{esc(href)}" target="_blank" rel="nofollow noopener">{text}</a>'
+    return f'<a href="{esc(href)}">{text}</a>'
+
+def item_abs_url(item):
+    href = item_href(item)
+    return href if href.startswith("https://") else f"{BASE}/{href}"
+
+ADSENSE_CLIENT = "ca-pub-1349514866763498"
+AD_MARK = "google-adsense-account"
+AD_HEAD = ('<meta name="google-adsense-account" content="' + ADSENSE_CLIENT + '">'
+           '<script>(function(){var p=null;try{p=JSON.parse(localStorage.getItem("grh_cookie_preferences")||"null")}catch(e){}'
+           'window.adsbygoogle=window.adsbygoogle||[];if(!(p&&p.ads===true)){window.adsbygoogle.requestNonPersonalizedAds=1}})();</script>'
+           '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + ADSENSE_CLIENT +
+           '" crossorigin="anonymous" data-grh-adsense="true"></script>')
+AD_SKIP = {"admin.html", "go.html", "privacy-policy.html", "404.html"}
+
+def add_ad_code_text(text):
+    if AD_MARK in text or "</head>" not in text:
+        return text
+    if re.search(r'<meta name="robots" content="noindex', text):
+        return text
+    return text.replace("</head>", AD_HEAD + "</head>", 1)
+
+def add_ad_code():
+    """Put the AdSense tag in the head of every public page so Google can find it."""
+    changed = 0
+    for path in SITE.rglob("*.html"):
+        if path.name in AD_SKIP or "updates" in path.parts:
+            continue
+        try:
+            text = path.read_text(encoding="utf-8")
+        except Exception:
+            continue
+        new = add_ad_code_text(text)
+        if new != text:
+            path.write_text(new, encoding="utf-8")
+            changed += 1
+    print(f"AdSense tag added to {changed} pages")
 
 def safe_json(value):
     return (json.dumps(value, ensure_ascii=False, separators=(",", ":"))
@@ -364,12 +415,12 @@ def render_hub(hub, items):
     for it in items:
         when = date_value(it.get("detected_at") or it.get("published"))
         auth = it.get("source_name") or it.get("authority") or "Official source"
-        rows.append(f'<li><a href="updates/{esc(str(it["id"]))}.html">{esc(short(clean_title(it.get("title") or it.get("exam")) or it.get("title"), 150))}</a>'
+        rows.append('<li>' + item_link(it, esc(short(clean_title(it.get("title") or it.get("exam")) or it.get("title"), 150))) +
                     f'<small>{esc(short(auth, 60))}' + (f" · {esc(when)}" if when else "") + "</small></li>")
     item_list = safe_json({
         "@context": "https://schema.org", "@type": "ItemList", "name": h1, "url": canonical,
         "itemListElement": [{"@type": "ListItem", "position": i + 1,
-                             "url": f'{BASE}/updates/{it["id"]}.html',
+                             "url": item_abs_url(it),
                              "name": short(it.get("title") or it.get("exam"), 110)}
                             for i, it in enumerate(items[:25])]})
     today = datetime.now(timezone.utc).strftime("%d %B %Y")
@@ -404,7 +455,7 @@ def inject_homepage(items):
         return
     text = path.read_text(encoding="utf-8")
     rows = "".join(
-        f'<li><a href="updates/{esc(str(it["id"]))}.html">{esc(short(it.get("title") or it.get("exam"), 140))}</a> '
+        '<li>' + item_link(it, esc(short(it.get("title") or it.get("exam"), 140))) + ' '
         f'<small>{esc(short(it.get("source_name") or it.get("authority") or "Official source", 50))}</small></li>'
         for it in items[:HOME_LATEST])
     block = (f'{START}<div class="seo-static-latest"><ul style="list-style:none;padding:0;margin:0;line-height:1.9">{rows}</ul>'
@@ -569,7 +620,7 @@ def render_grid(live):
             except ValueError:
                 pass
             src = short(it.get("source_name") or it.get("authority") or "Official source", 48)
-            rows.append(f'<li><a href="updates/{esc(str(it["id"]))}.html">{esc(short(name, 120))}</a>'
+            rows.append('<li>' + item_link(it, esc(short(name, 120)))
                         + ('<span class="rh-new">NEW</span>' if fresh else "")
                         + f'<small>{esc(src)}</small></li>')
             if len(rows) >= HOME_ROWS:
@@ -661,8 +712,6 @@ def add_telegram_cta():
     # The homepage already has the "Live updates" button in that corner, so it gets the
     # banner (inside the homepage grid) but no floating button.
     jobs = [(SITE / hub[0], "</h1>") for hub in HUBS]
-    jobs += [(p, '<a class="seo-secondary" href="../#updates">More exam updates</a></div>')
-             for p in (SITE / "updates").glob("*.html")]
     if tracked is not None:  # generated state / exam pages (not stored in git)
         for p in SITE.glob("*.html"):
             rel = p.relative_to(ROOT).as_posix()
@@ -708,19 +757,11 @@ def build():
     except Exception as error:
         print("Homepage grid skipped:", error)
     urls[f"{BASE}/"] = today_iso
+    # Notices are no longer turned into one thin page each (AdSense "low value content").
+    # Lists link to the official notice; old /updates/ links are sent to notice.html by 404.html.
     written = 0
-    for ident, item in unique.items():
-        pool = [r for r in by_cat.get(str(item.get("category") or ""), []) if r.get("id") != ident][:6]
-        page = render_detail(item, pool)
-        if not page:
-            continue
-        (updates_dir / f"{ident}.html").write_text(page, encoding="utf-8")
-        if is_indexable(item):
-            urls[f"{BASE}/updates/{ident}.html"] = date_value(item.get("detected_at") or item.get("published"))
-        written += 1
     for path in updates_dir.glob("*.html"):
-        if path.stem not in unique:
-            path.unlink()
+        path.unlink()
     rows = ['<?xml version="1.0" encoding="UTF-8"?>',
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for url, modified in sorted(urls.items()):
@@ -747,3 +788,7 @@ if __name__ == "__main__":
         add_telegram_cta()
     except Exception as error:
         print("Telegram button skipped:", error)
+    try:
+        add_ad_code()
+    except Exception as error:
+        print("AdSense tag skipped:", error)

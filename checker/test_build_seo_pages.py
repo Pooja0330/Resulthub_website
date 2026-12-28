@@ -56,7 +56,24 @@ class SeoQualityTests(unittest.TestCase):
         from build_seo_pages import render_hub, HUBS
         page = render_hub(HUBS[0], [{"id": "abc123456789", "title": "Sample Result 2026", "source_name": "Board"}])
         self.assertIn("ItemList", page)
-        self.assertIn("updates/abc123456789.html", page)
+        self.assertNotIn("updates/abc123456789.html", page)
+        self.assertIn("notice.html?id=abc123456789", page)
+
+    def test_hub_links_official_page_when_known(self):
+        from build_seo_pages import render_hub, HUBS
+        page = render_hub(HUBS[0], [{"id": "abc123456789", "title": "Sample Result 2026", "source_name": "Board",
+                                     "url": "https://board.example.gov.in/result"}])
+        self.assertIn('href="https://board.example.gov.in/result" target="_blank" rel="nofollow noopener"', page)
+
+    def test_ad_tag_added_to_public_pages_only(self):
+        from build_seo_pages import add_ad_code_text, AD_MARK
+        public = "<html><head><title>x</title></head><body></body></html>"
+        hidden = '<html><head><meta name="robots" content="noindex,follow"></head><body></body></html>'
+        self.assertIn(AD_MARK, add_ad_code_text(public))
+        self.assertIn("adsbygoogle.js?client=ca-pub-1349514866763498", add_ad_code_text(public))
+        self.assertEqual(add_ad_code_text(hidden), hidden)
+        once = add_ad_code_text(public)
+        self.assertEqual(add_ad_code_text(once), once)
 
 
 class LiveListQualityTests(unittest.TestCase):

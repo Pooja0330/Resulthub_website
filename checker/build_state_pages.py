@@ -164,7 +164,7 @@ def render_state(state, portals, items):
     rows = []
     for i in latest[:15]:
         url = safe_url(i.get("url") or i.get("official_url"))
-        inner = f'updates/{esc(i["id"])}.html' if i.get("id") else (esc(url) or "#")
+        inner = (esc(url) + '" target="_blank" rel="nofollow noopener') if url else (('notice.html?id=' + esc(__import__('urllib.parse', fromlist=['quote']).quote(str(i['id']), safe=''))) if i.get('id') else '#')
         tag = CATEGORY_LABEL.get(str(i.get("category") or ""), "Update")
         off = (f'<a class="priority-exam-view-link" href="{esc(url)}" target="_blank" rel="noopener noreferrer">Official link ↗</a>'
                if url else "")
@@ -269,8 +269,21 @@ def render_redirect(state):
             f'<meta http-equiv="refresh" content="0;url={target}"></head><body><p><a href="{target}">{esc(state)} exam results</a></p></body></html>')
 
 
+def notice_href(item):
+    for key in ("url", "official_url", "source_url"):
+        link = str(item.get(key) or "").strip()
+        if link.startswith("https://"):
+            return link
+    from urllib.parse import quote
+    return "notice.html?id=" + quote(str(item.get("id") or ""), safe="")
+
+
+def notice_rel(item):
+    return ' target="_blank" rel="nofollow noopener"' if notice_href(item).startswith("https://") else ""
+
+
 def render_small_state(state, portals, notices):
-    rows = "".join(f'<li><a href="updates/{esc(i["id"])}.html">{esc(str(i.get("title") or "")[:140])}</a> '
+    rows = "".join(f'<li><a href="{esc(notice_href(i))}"{notice_rel(i)}>{esc(str(i.get("title") or "")[:140])}</a> '
                    f'<small class="muted">{esc(short_date(i.get("detected_at")))}</small></li>' for i in notices[:5] if i.get("id"))
     links = "".join(f'<li><a href="{esc(u)}" target="_blank" rel="noopener noreferrer"><strong>{esc(n)}</strong> ↗</a></li>'
                     for n, u in state_portals(state, portals))

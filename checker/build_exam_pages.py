@@ -424,7 +424,7 @@ def render_exam(e, items, related):
     for i in found[:12]:
         u = str(i.get("url") or "")
         u = u if u.startswith("https://") else ""
-        inner = f'updates/{esc(i["id"])}.html' if i.get("id") else (esc(u) or "#")
+        inner = (esc(u) + '" target="_blank" rel="nofollow noopener') if u else (('notice.html?id=' + esc(__import__('urllib.parse', fromlist=['quote']).quote(str(i['id']), safe=''))) if i.get('id') else '#')
         off = (f'<a class="priority-exam-view-link" href="{esc(u)}" target="_blank" rel="noopener noreferrer">Official link ↗</a>' if u else "")
         rows.append(f'<article class="priority-exam-row"><span class="priority-exam-tag">{esc(CATEGORY_LABEL.get(str(i.get("category") or ""), "Update"))}</span>'
                     f'<div class="priority-exam-copy"><a class="priority-exam-title-link" href="{inner}">{esc(str(i.get("title") or "")[:160])}</a>'

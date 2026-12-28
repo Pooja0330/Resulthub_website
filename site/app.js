@@ -6,7 +6,7 @@ const knownResultKeys = new Set();
 
 function detailPageUrl(item){
  const id=String(item?.id||"").trim();
- return id?"updates/"+encodeURIComponent(id)+".html":"notice.html?q="+encodeURIComponent(item?.title||item?.exam||"Exam update");
+ return id?"notice.html?id="+encodeURIComponent(id):"notice.html?q="+encodeURIComponent(item?.title||item?.exam||"Exam update");
 }
 
 function feedItemKey(item){
