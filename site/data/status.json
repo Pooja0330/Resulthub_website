@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-28T01:40:52.932089+00:00",
-  "scan_started_at": "2026-12-28T01:32:14.199072+00:00",
+  "last_checked_at": "2026-12-28T01:51:04.352734+00:00",
+  "scan_started_at": "2026-12-28T01:42:38.156834+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 42,
-  "sources_failed": 28,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 65,
+  "recovered_records": 41,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 659,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, ConnectionError: 28, SSLError: 26, HTTPError: 25, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 99, ConnectionError: 27, SSLError: 26, HTTPError: 25, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -105,6 +105,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "bob-careers",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "boi-recruitment",
       "error_type": "HTTPError"
     },
@@ -118,7 +122,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bsf-recruitment",
@@ -429,19 +433,11 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "nta",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
     },
     {
       "source_id": "nta-data-public-notices",
-      "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
       "error_type": "TimeoutError"
     },
     {
