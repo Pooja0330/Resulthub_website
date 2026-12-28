@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-28T08:51:06.016839+00:00",
-  "scan_started_at": "2026-12-28T08:43:18.122550+00:00",
+  "last_checked_at": "2026-12-28T09:00:21.731861+00:00",
+  "scan_started_at": "2026-12-28T08:52:49.856610+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 38,
-  "sources_failed": 32,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
   "new_candidates": 0,
-  "recovered_records": 86,
+  "recovered_records": 47,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 661,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 104, ConnectionError: 29, SSLError: 25, HTTPError: 24, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 104, SSLError: 27, ConnectionError: 26, HTTPError: 24, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -93,10 +93,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "bihar-police",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "bihar-state-health-society-results-archive",
       "error_type": "SSLError"
     },
@@ -130,11 +126,7 @@
     },
     {
       "source_id": "bssc",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "btsc",
-      "error_type": "ConnectionError"
+      "error_type": "SSLError"
     },
     {
       "source_id": "canara-recruitment",
@@ -441,6 +433,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "nta",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
     },
@@ -475,6 +471,10 @@
     {
       "source_id": "ossc",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "osssc",
+      "error_type": "SSLError"
     },
     {
       "source_id": "patna-university",
