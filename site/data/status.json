@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-28T17:24:30.678512+00:00",
-  "scan_started_at": "2026-12-28T17:20:18.276271+00:00",
+  "last_checked_at": "2026-12-28T17:29:27.571038+00:00",
+  "scan_started_at": "2026-12-28T17:25:47.454068+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
+  "sources_succeeded": 39,
+  "sources_failed": 31,
   "new_candidates": 0,
-  "recovered_records": 40,
+  "recovered_records": 67,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 661,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, SSLError: 27, ConnectionError: 24, HTTPError: 24, ReadTimeout: 4",
+  "failure_types": "ConnectTimeout: 100, SSLError: 27, ConnectionError: 25, HTTPError: 24, ReadTimeout: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -175,6 +175,10 @@
     {
       "source_id": "cisf-recruitment",
       "error_type": "ValueError"
+    },
+    {
+      "source_id": "coal-india-careers",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "coast-guard-home",
