@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-28T07:07:29.441430+00:00",
-  "scan_started_at": "2026-12-28T07:02:54.550289+00:00",
+  "last_checked_at": "2026-12-28T07:16:57.734932+00:00",
+  "scan_started_at": "2026-12-28T07:09:28.706668+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 44,
   "sources_failed": 26,
-  "new_candidates": 0,
-  "recovered_records": 103,
-  "telegram_posts_sent": 0,
+  "new_candidates": 1,
+  "recovered_records": 59,
+  "telegram_posts_sent": 1,
   "alerts_pending": 0,
   "alerts_held_for_review": 661,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, SSLError: 26, ConnectionError: 25, HTTPError: 24, ReadTimeout: 4",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 26, SSLError: 25, HTTPError: 24, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -62,7 +62,7 @@
     },
     {
       "source_id": "appsc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "apsc",
@@ -70,7 +70,7 @@
     },
     {
       "source_id": "arunachal-psc",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "asrb",
@@ -238,7 +238,7 @@
     },
     {
       "source_id": "hppsc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "hpsc",
@@ -345,10 +345,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "kerala-university",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "kurukshetra-university",
       "error_type": "HTTPError"
     },
@@ -421,10 +417,6 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "nift-admissions",
-      "error_type": "ReadTimeout"
-    },
-    {
       "source_id": "nios",
       "error_type": "ConnectTimeout"
     },
@@ -433,12 +425,16 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
     {
       "source_id": "nvs",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "nvs-recruitment",
@@ -459,10 +455,6 @@
     {
       "source_id": "ossc",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "osssc",
-      "error_type": "SSLError"
     },
     {
       "source_id": "patna-university",
