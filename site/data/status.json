@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-29T02:44:28.031227+00:00",
-  "scan_started_at": "2026-12-29T02:38:54.122711+00:00",
+  "last_checked_at": "2026-12-29T02:50:51.979494+00:00",
+  "scan_started_at": "2026-12-29T02:45:53.841329+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
-  "new_candidates": 1,
-  "recovered_records": 95,
-  "telegram_posts_sent": 1,
+  "new_candidates": 0,
+  "recovered_records": 77,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 662,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, ConnectionError: 30, SSLError: 26, HTTPError: 25, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 99, ConnectionError: 29, HTTPError: 25, SSLError: 25, TimeoutError: 2",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -425,10 +425,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "nta-data-public-notices",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -449,24 +445,12 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "ongc-recruitment",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "osmania-university",
       "error_type": "SSLError"
     },
     {
       "source_id": "ossc",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "osssc",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "panjab-university",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "patna-university",
