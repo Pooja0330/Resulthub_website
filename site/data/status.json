@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-29T16:56:40.827255+00:00",
-  "scan_started_at": "2026-12-29T16:53:33.487265+00:00",
+  "last_checked_at": "2026-12-29T17:01:42.880911+00:00",
+  "scan_started_at": "2026-12-29T16:58:45.845564+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 40,
+  "sources_failed": 30,
   "new_candidates": 0,
-  "recovered_records": 45,
+  "recovered_records": 73,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 665,
@@ -87,6 +87,10 @@
     {
       "source_id": "bel-careers",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "bharatresultfind-discovery",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bihar-daroga",
@@ -171,10 +175,6 @@
     {
       "source_id": "cisf-recruitment",
       "error_type": "ValueError"
-    },
-    {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "coast-guard-home",
