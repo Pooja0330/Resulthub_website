@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-29T12:57:54.244182+00:00",
-  "scan_started_at": "2026-12-29T12:54:44.323141+00:00",
+  "last_checked_at": "2026-12-29T13:03:42.509384+00:00",
+  "scan_started_at": "2026-12-29T12:59:46.798724+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 39,
-  "sources_failed": 31,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 69,
-  "telegram_posts_sent": 0,
+  "recovered_records": 66,
+  "telegram_posts_sent": 3,
   "alerts_pending": 0,
   "alerts_held_for_review": 665,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, SSLError: 27, ConnectionError: 24, HTTPError: 24, ValueError: 5",
+  "failure_types": "ConnectTimeout: 101, HTTPError: 24, SSLError: 24, ConnectionError: 23, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -157,32 +157,12 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "chandigarh-administration",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "cisce",
       "error_type": "HTTPError"
     },
     {
       "source_id": "cisce-results",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "cisf-recruitment",
-      "error_type": "ValueError"
-    },
-    {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "coast-guard-home",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "coast-guard-recruitment",
-      "error_type": "SSLError"
     },
     {
       "source_id": "drdo-careers",
