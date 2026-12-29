@@ -1,28 +1,28 @@
 {
-  "last_checked_at": "2026-12-29T01:51:08.891695+00:00",
-  "scan_started_at": "2026-12-29T01:17:34.235808+00:00",
-  "sources_enabled": 368,
-  "sources_succeeded": 209,
-  "sources_failed": 159,
-  "new_candidates": 1,
-  "recovered_records": 363,
+  "last_checked_at": "2026-12-29T01:55:30.393143+00:00",
+  "scan_started_at": "2026-12-29T01:51:44.361686+00:00",
+  "sources_enabled": 70,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
+  "new_candidates": 0,
+  "recovered_records": 57,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
-  "alerts_held_for_review": 662,
+  "alerts_held_for_review": 661,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
     "Generic navigation or irrelevant title; held for review.": 112,
     "Existing backlog held for review after stricter filtering.": 241,
     "Generic, irrelevant, or unclassifiable title; held for review.": 31,
-    "Generic, irrelevant, speculative, or unclassifiable title.": 180,
+    "Generic, irrelevant, speculative, or unclassifiable title.": 179,
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, ConnectionError: 29, SSLError: 27, HTTPError: 26, TimeoutError: 5",
+  "failure_types": "ConnectTimeout: 102, ConnectionError: 27, SSLError: 25, HTTPError: 23, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
-      "error_type": "ConnectionError"
+      "error_type": "ValueError"
     },
     {
       "source_id": "airforce-afcat",
@@ -42,11 +42,15 @@
     },
     {
       "source_id": "andhra-board",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "andhra-university",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ap-cets",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-police",
@@ -122,7 +126,7 @@
     },
     {
       "source_id": "bsf-recruitment",
-      "error_type": "HTTPError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bssc",
@@ -238,7 +242,7 @@
     },
     {
       "source_id": "hppsc",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "hpsc",
@@ -253,15 +257,7 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-recruitment",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "ibps-rrb",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-spl-xvi",
       "error_type": "SSLError"
     },
     {
@@ -433,10 +429,6 @@
       "error_type": "TimeoutError"
     },
     {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -457,24 +449,12 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "ongc-recruitment",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "osmania-university",
       "error_type": "SSLError"
     },
     {
       "source_id": "ossc",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "osssc",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "panjab-university",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "patna-university",
@@ -506,6 +486,10 @@
     },
     {
       "source_id": "rajasthan-rssb",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rajasthan-university",
       "error_type": "ConnectTimeout"
     },
     {
@@ -618,7 +602,7 @@
     },
     {
       "source_id": "rrc-ncr",
-      "error_type": "HTTPError"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "rrc-ner",
@@ -635,10 +619,6 @@
     {
       "source_id": "rrc-secr",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rrc-ser",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "rrc-south-central",
