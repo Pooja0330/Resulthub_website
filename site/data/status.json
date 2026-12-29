@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-29T10:08:38.694931+00:00",
-  "scan_started_at": "2026-12-29T10:03:48.057052+00:00",
+  "last_checked_at": "2026-12-29T10:15:17.816714+00:00",
+  "scan_started_at": "2026-12-29T10:10:46.564952+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 36,
-  "sources_failed": 34,
+  "sources_succeeded": 34,
+  "sources_failed": 36,
   "new_candidates": 0,
-  "recovered_records": 36,
-  "telegram_posts_sent": 0,
+  "recovered_records": 66,
+  "telegram_posts_sent": 4,
   "alerts_pending": 0,
   "alerts_held_for_review": 664,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, SSLError: 23, ConnectionError: 22, HTTPError: 22, ValueError: 3",
+  "failure_types": "ConnectTimeout: 94, HTTPError: 26, ConnectionError: 23, SSLError: 22, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -82,7 +82,7 @@
     },
     {
       "source_id": "assam-rifles",
-      "error_type": "ConnectionError"
+      "error_type": "ValueError"
     },
     {
       "source_id": "bel-careers",
@@ -149,8 +149,16 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "drdo-careers",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "drdo-rac",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "du",
-      "error_type": "ReadTimeout"
+      "error_type": "HTTPError"
     },
     {
       "source_id": "du-exam-results-archive",
@@ -161,7 +169,19 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "esic-recruitment",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "gail-careers",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "goa-psc",
+      "error_type": "HTTPError"
+    },
+    {
+      "source_id": "gpsc",
       "error_type": "ConnectionError"
     },
     {
@@ -170,10 +190,6 @@
     },
     {
       "source_id": "gujarat-ojas",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gujarat-university",
       "error_type": "ConnectionError"
     },
     {
@@ -198,10 +214,18 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ibps-calendar",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-careers",
+      "error_type": "HTTPError"
+    },
+    {
+      "source_id": "ibps-csa-xvi",
       "error_type": "SSLError"
     },
     {
@@ -213,6 +237,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "ibps-rrb-xv",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "indian-airforce-afcat",
       "error_type": "ConnectionError"
     },
@@ -221,19 +249,11 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "indian-army",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "indian-army-jobs",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "indian-army-recruitment",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "indian-navy",
       "error_type": "ConnectTimeout"
     },
     {
@@ -249,10 +269,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "jadavpur-university",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "jkbose",
       "error_type": "ConnectTimeout"
     },
@@ -261,27 +277,11 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "jkpsc",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "jkssb",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "jntuh",
       "error_type": "SSLError"
     },
     {
-      "source_id": "karnataka-board",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "karnataka-board-official",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "karnataka-kea",
       "error_type": "ConnectTimeout"
     },
     {
