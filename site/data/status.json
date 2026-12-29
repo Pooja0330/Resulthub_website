@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-29T04:35:44.620487+00:00",
-  "scan_started_at": "2026-12-29T04:29:24.183945+00:00",
+  "last_checked_at": "2026-12-29T04:42:46.855696+00:00",
+  "scan_started_at": "2026-12-29T04:37:33.902529+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 65,
+  "recovered_records": 31,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 662,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, ConnectionError: 30, HTTPError: 26, SSLError: 25, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 99, ConnectionError: 29, SSLError: 27, HTTPError: 26, TimeoutError: 2",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -83,10 +83,6 @@
     {
       "source_id": "assam-rifles",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "atma",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "bel-careers",
@@ -433,10 +429,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -713,8 +705,16 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "ubse-results",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "uiic-recruitment",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "ukssc",
+      "error_type": "SSLError"
     },
     {
       "source_id": "up-board",
