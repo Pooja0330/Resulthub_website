@@ -1,24 +1,24 @@
 {
-  "last_checked_at": "2026-12-29T10:58:12.646076+00:00",
-  "scan_started_at": "2026-12-29T10:54:39.173567+00:00",
+  "last_checked_at": "2026-12-29T11:03:01.613455+00:00",
+  "scan_started_at": "2026-12-29T10:59:55.852903+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 37,
+  "sources_failed": 33,
   "new_candidates": 2,
-  "recovered_records": 69,
-  "telegram_posts_sent": 2,
+  "recovered_records": 30,
+  "telegram_posts_sent": 1,
   "alerts_pending": 0,
-  "alerts_held_for_review": 664,
+  "alerts_held_for_review": 665,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
     "Generic navigation or irrelevant title; held for review.": 112,
     "Existing backlog held for review after stricter filtering.": 241,
     "Generic, irrelevant, or unclassifiable title; held for review.": 31,
-    "Generic, irrelevant, speculative, or unclassifiable title.": 182,
+    "Generic, irrelevant, speculative, or unclassifiable title.": 183,
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 86, SSLError: 22, HTTPError: 21, ConnectionError: 18, ValueError: 4",
+  "failure_types": "ConnectTimeout: 93, SSLError: 23, HTTPError: 21, ConnectionError: 18, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -33,8 +33,24 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "amu",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "andaman-administration",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "andhra-board",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "andhra-university",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ap-police",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ap-psc",
@@ -45,7 +61,23 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "appsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "apsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "arunachal-psc",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "asrb",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "assam-direct",
       "error_type": "ConnectTimeout"
     },
     {
