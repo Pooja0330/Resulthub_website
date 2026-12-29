@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-29T09:24:00.008703+00:00",
-  "scan_started_at": "2026-12-29T09:18:34.781237+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "last_checked_at": "2026-12-29T09:17:33.082473+00:00",
+  "scan_started_at": "2026-12-29T09:15:47.703412+00:00",
+  "sources_enabled": 32,
+  "sources_succeeded": 25,
+  "sources_failed": 7,
   "new_candidates": 0,
-  "recovered_records": 49,
+  "recovered_records": 57,
   "telegram_posts_sent": 0,
-  "alerts_pending": 0,
+  "alerts_pending": 4,
   "alerts_held_for_review": 664,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 95, HTTPError: 25, SSLError: 24, ConnectionError: 18, TimeoutError: 2",
+  "failure_types": "ConnectTimeout: 91, HTTPError: 24, SSLError: 23, ConnectionError: 18, TimeoutError: 2",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -154,7 +154,7 @@
     },
     {
       "source_id": "cgpsc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "cisce",
@@ -201,10 +201,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-rrb-xv",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "indian-airforce-afcat",
       "error_type": "ConnectionError"
     },
@@ -213,19 +209,11 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "indian-army",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "indian-army-jobs",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "indian-army-recruitment",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "indian-navy",
       "error_type": "ConnectTimeout"
     },
     {
@@ -241,20 +229,12 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "jadavpur-university",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "jkbose",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "jkbose-results",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "jkpsc",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "jntuh",
@@ -418,7 +398,7 @@
     },
     {
       "source_id": "rajasthan-university",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "resultbharat-syllabus",
