@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-29T13:14:53.360312+00:00",
-  "scan_started_at": "2026-12-29T13:11:10.738084+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 36,
-  "sources_failed": 34,
-  "new_candidates": 0,
-  "recovered_records": 47,
+  "last_checked_at": "2026-12-29T13:16:00.308188+00:00",
+  "scan_started_at": "2026-12-29T13:02:03.637313+00:00",
+  "sources_enabled": 36,
+  "sources_succeeded": 29,
+  "sources_failed": 7,
+  "new_candidates": 6,
+  "recovered_records": 88,
   "telegram_posts_sent": 0,
-  "alerts_pending": 0,
+  "alerts_pending": 3,
   "alerts_held_for_review": 665,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, HTTPError: 24, SSLError: 24, ConnectionError: 23, ValueError: 4",
+  "failure_types": "ConnectTimeout: 96, SSLError: 24, HTTPError: 22, ConnectionError: 20, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -153,10 +153,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "cgpsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "cisce",
       "error_type": "HTTPError"
     },
@@ -165,11 +161,7 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "drdo-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "drdo-rac",
+      "source_id": "coal-india-careers",
       "error_type": "ConnectionError"
     },
     {
@@ -185,27 +177,7 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "esic-recruitment",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "gail-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "goa-psc",
-      "error_type": "HTTPError"
-    },
-    {
-      "source_id": "gpsc",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gujarat-gsssb",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gujarat-ojas",
       "error_type": "ConnectionError"
     },
     {
@@ -214,23 +186,11 @@
     },
     {
       "source_id": "hp-university",
-      "error_type": "HTTPError"
-    },
-    {
-      "source_id": "hpbose-results",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "hppsc",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "hpsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "hpssc",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ibps-calendar",
