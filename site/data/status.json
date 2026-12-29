@@ -1,24 +1,24 @@
 {
-  "last_checked_at": "2026-12-29T17:16:44.046136+00:00",
-  "scan_started_at": "2026-12-29T17:13:21.901476+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
-  "new_candidates": 0,
-  "recovered_records": 85,
-  "telegram_posts_sent": 0,
+  "last_checked_at": "2026-12-29T17:23:58.864087+00:00",
+  "scan_started_at": "2026-12-29T16:48:43.563970+00:00",
+  "sources_enabled": 368,
+  "sources_succeeded": 212,
+  "sources_failed": 156,
+  "new_candidates": 3,
+  "recovered_records": 388,
+  "telegram_posts_sent": 2,
   "alerts_pending": 0,
-  "alerts_held_for_review": 665,
+  "alerts_held_for_review": 666,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
     "Generic navigation or irrelevant title; held for review.": 112,
     "Existing backlog held for review after stricter filtering.": 241,
     "Generic, irrelevant, or unclassifiable title; held for review.": 31,
-    "Generic, irrelevant, speculative, or unclassifiable title.": 183,
+    "Generic, irrelevant, speculative, or unclassifiable title.": 184,
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, SSLError: 27, ConnectionError: 25, HTTPError: 25, ValueError: 5",
+  "failure_types": "ConnectTimeout: 98, SSLError: 27, ConnectionError: 26, HTTPError: 25, TimeoutError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -82,7 +82,7 @@
     },
     {
       "source_id": "assam-rifles",
-      "error_type": "ValueError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "bel-careers",
@@ -98,7 +98,7 @@
     },
     {
       "source_id": "bitsat",
-      "error_type": "ValueError"
+      "error_type": "SSLError"
     },
     {
       "source_id": "bob-careers",
@@ -118,7 +118,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bsf-recruitment",
@@ -293,6 +293,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "indiapost-recruitment",
+      "error_type": "ReadTimeout"
+    },
+    {
       "source_id": "itbp-recruitment",
       "error_type": "SSLError"
     },
@@ -343,10 +347,6 @@
     {
       "source_id": "kerala-board-official",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "kerala-devaswom",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "kerala-university",
@@ -433,6 +433,10 @@
       "error_type": "TimeoutError"
     },
     {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -458,11 +462,7 @@
     },
     {
       "source_id": "ossc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "osssc",
-      "error_type": "SSLError"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "patna-university",
@@ -495,10 +495,6 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rajasthan-university",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "resultbharat-syllabus",
@@ -627,6 +623,10 @@
     {
       "source_id": "rrc-secr",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rrc-ser",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "rrc-south-central",
