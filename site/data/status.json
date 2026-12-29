@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-29T09:17:33.082473+00:00",
-  "scan_started_at": "2026-12-29T09:15:47.703412+00:00",
-  "sources_enabled": 32,
-  "sources_succeeded": 25,
-  "sources_failed": 7,
+  "last_checked_at": "2026-12-29T09:28:46.317461+00:00",
+  "scan_started_at": "2026-12-29T09:25:44.386391+00:00",
+  "sources_enabled": 70,
+  "sources_succeeded": 41,
+  "sources_failed": 29,
   "new_candidates": 0,
-  "recovered_records": 57,
-  "telegram_posts_sent": 0,
-  "alerts_pending": 4,
+  "recovered_records": 53,
+  "telegram_posts_sent": 4,
+  "alerts_pending": 0,
   "alerts_held_for_review": 664,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 91, HTTPError: 24, SSLError: 23, ConnectionError: 18, TimeoutError: 2",
+  "failure_types": "ConnectTimeout: 92, SSLError: 26, HTTPError: 24, ConnectionError: 17, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -118,7 +118,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bsf-recruitment",
@@ -154,7 +154,11 @@
     },
     {
       "source_id": "cgpsc",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "chandigarh-administration",
+      "error_type": "SSLError"
     },
     {
       "source_id": "cisce",
@@ -163,6 +167,18 @@
     {
       "source_id": "cisce-results",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "cisf-recruitment",
+      "error_type": "ValueError"
+    },
+    {
+      "source_id": "coast-guard-home",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "coast-guard-recruitment",
+      "error_type": "SSLError"
     },
     {
       "source_id": "du-exam-results-archive",
