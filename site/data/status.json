@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-29T11:25:55.304925+00:00",
-  "scan_started_at": "2026-12-29T11:22:35.716049+00:00",
+  "last_checked_at": "2026-12-29T11:31:14.560063+00:00",
+  "scan_started_at": "2026-12-29T11:27:15.715714+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
-  "new_candidates": 0,
-  "recovered_records": 66,
-  "telegram_posts_sent": 0,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
+  "new_candidates": 1,
+  "recovered_records": 57,
+  "telegram_posts_sent": 4,
   "alerts_pending": 0,
   "alerts_held_for_review": 665,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 86, SSLError: 27, HTTPError: 23, ConnectionError: 21, ValueError: 5",
+  "failure_types": "ConnectTimeout: 86, SSLError: 24, HTTPError: 23, ConnectionError: 18, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -125,36 +125,12 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "chandigarh-administration",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "cisce",
       "error_type": "HTTPError"
     },
     {
       "source_id": "cisce-results",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "cisf-recruitment",
-      "error_type": "ValueError"
-    },
-    {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "coast-guard-home",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "coast-guard-recruitment",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "drdo-rac",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "du",
@@ -189,7 +165,7 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-po-mt",
+      "source_id": "ibps-recent-updates",
       "error_type": "SSLError"
     },
     {
@@ -419,10 +395,6 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "rajasthan-university",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "resultbharat-syllabus",
