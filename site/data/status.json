@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-29T19:25:15.280054+00:00",
-  "scan_started_at": "2026-12-29T19:20:29.287677+00:00",
+  "last_checked_at": "2026-12-29T19:29:39.892870+00:00",
+  "scan_started_at": "2026-12-29T19:26:53.229635+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 48,
+  "recovered_records": 100,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 666,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, ConnectionError: 27, SSLError: 27, HTTPError: 26, ReadTimeout: 3",
+  "failure_types": "ConnectTimeout: 98, ConnectionError: 27, SSLError: 27, HTTPError: 26, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -118,7 +118,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bsf-recruitment",
@@ -209,10 +209,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "exim-careers",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "gail-careers",
       "error_type": "ConnectionError"
     },
@@ -230,10 +226,6 @@
     },
     {
       "source_id": "gujarat-ojas",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gujarat-university",
       "error_type": "ConnectionError"
     },
     {
