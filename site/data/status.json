@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-29T18:49:58.821455+00:00",
-  "scan_started_at": "2026-12-29T18:43:10.977792+00:00",
+  "last_checked_at": "2026-12-29T18:54:47.435980+00:00",
+  "scan_started_at": "2026-12-29T18:51:43.049732+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 77,
+  "recovered_records": 72,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 666,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, SSLError: 28, ConnectionError: 25, HTTPError: 25, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 102, SSLError: 28, ConnectionError: 25, HTTPError: 25, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -206,6 +206,10 @@
     },
     {
       "source_id": "esic-recruitment",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "exim-careers",
       "error_type": "ConnectTimeout"
     },
     {
@@ -431,10 +435,6 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
