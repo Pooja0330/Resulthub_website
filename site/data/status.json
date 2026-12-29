@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-29T15:32:11.921918+00:00",
-  "scan_started_at": "2026-12-29T15:27:02.347962+00:00",
+  "last_checked_at": "2026-12-29T15:36:10.821349+00:00",
+  "scan_started_at": "2026-12-29T15:33:31.136670+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 41,
-  "sources_failed": 29,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
   "new_candidates": 1,
-  "recovered_records": 82,
+  "recovered_records": 64,
   "telegram_posts_sent": 1,
   "alerts_pending": 0,
   "alerts_held_for_review": 665,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, ConnectionError: 28, HTTPError: 26, SSLError: 26, ValueError: 5",
+  "failure_types": "ConnectTimeout: 99, SSLError: 27, ConnectionError: 26, HTTPError: 25, ValueError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -93,10 +93,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "bihar-police",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "bihar-state-health-society-results-archive",
       "error_type": "SSLError"
     },
@@ -130,11 +126,7 @@
     },
     {
       "source_id": "bssc",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "btsc",
-      "error_type": "ConnectionError"
+      "error_type": "SSLError"
     },
     {
       "source_id": "canara-recruitment",
@@ -262,15 +254,11 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ibps-calendar",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-recruitment",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "ibps-rrb",
@@ -307,6 +295,10 @@
     {
       "source_id": "indian-navy-jobs",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "irdai-careers",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "itbp-recruitment",
