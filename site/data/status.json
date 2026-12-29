@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-29T13:23:25.746403+00:00",
-  "scan_started_at": "2026-12-29T13:16:35.062862+00:00",
+  "last_checked_at": "2026-12-29T13:28:33.106646+00:00",
+  "scan_started_at": "2026-12-29T13:25:09.963252+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 42,
-  "sources_failed": 28,
-  "new_candidates": 1,
-  "recovered_records": 57,
-  "telegram_posts_sent": 1,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
+  "new_candidates": 0,
+  "recovered_records": 66,
+  "telegram_posts_sent": 3,
   "alerts_pending": 0,
   "alerts_held_for_review": 665,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, HTTPError: 25, ConnectionError: 24, SSLError: 24, ValueError: 4",
+  "failure_types": "ConnectTimeout: 96, SSLError: 24, HTTPError: 23, ConnectionError: 21, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -165,11 +165,7 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "drdo-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "drdo-rac",
+      "source_id": "coal-india-careers",
       "error_type": "ConnectionError"
     },
     {
@@ -185,27 +181,7 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "esic-recruitment",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "gail-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "goa-psc",
-      "error_type": "HTTPError"
-    },
-    {
-      "source_id": "gpsc",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gujarat-gsssb",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gujarat-ojas",
       "error_type": "ConnectionError"
     },
     {
@@ -214,23 +190,11 @@
     },
     {
       "source_id": "hp-university",
-      "error_type": "HTTPError"
-    },
-    {
-      "source_id": "hpbose-results",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "hppsc",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "hpsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "hpssc",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ibps-calendar",
@@ -411,10 +375,6 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
