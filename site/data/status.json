@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-29T14:54:41.654222+00:00",
-  "scan_started_at": "2026-12-29T14:50:45.115417+00:00",
+  "last_checked_at": "2026-12-29T15:02:42.607579+00:00",
+  "scan_started_at": "2026-12-29T14:56:21.130955+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 38,
-  "sources_failed": 32,
-  "new_candidates": 0,
-  "recovered_records": 71,
-  "telegram_posts_sent": 0,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
+  "new_candidates": 1,
+  "recovered_records": 55,
+  "telegram_posts_sent": 1,
   "alerts_pending": 0,
   "alerts_held_for_review": 665,
   "held_alert_reasons": {
@@ -439,6 +439,10 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
