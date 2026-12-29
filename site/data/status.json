@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-29T11:16:00.282501+00:00",
-  "scan_started_at": "2026-12-29T11:04:32.114928+00:00",
+  "last_checked_at": "2026-12-29T11:20:43.839949+00:00",
+  "scan_started_at": "2026-12-29T11:17:39.083342+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 35,
-  "sources_failed": 35,
-  "new_candidates": 4,
-  "recovered_records": 62,
-  "telegram_posts_sent": 6,
+  "sources_succeeded": 39,
+  "sources_failed": 31,
+  "new_candidates": 0,
+  "recovered_records": 67,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 665,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 84, SSLError: 25, HTTPError: 23, ConnectionError: 19, ValueError: 5",
+  "failure_types": "ConnectTimeout: 86, SSLError: 27, HTTPError: 23, ConnectionError: 21, ValueError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -86,7 +86,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bsf-recruitment",
@@ -225,6 +225,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "jadavpur-university",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "jkbose",
       "error_type": "ConnectTimeout"
     },
@@ -233,11 +237,27 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "jkpsc",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "jkssb",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "jntuh",
       "error_type": "SSLError"
     },
     {
+      "source_id": "karnataka-board",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "karnataka-board-official",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "karnataka-kea",
       "error_type": "ConnectTimeout"
     },
     {
@@ -251,6 +271,10 @@
     {
       "source_id": "kerala-board-official",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "kerala-devaswom",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "kerala-university",
