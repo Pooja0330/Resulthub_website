@@ -1,9 +1,9 @@
 {
-  "last_checked_at": "2026-12-30T14:45:48.247620+00:00",
-  "scan_started_at": "2026-12-30T14:40:54.128210+00:00",
+  "last_checked_at": "2026-12-30T14:52:49.841486+00:00",
+  "scan_started_at": "2026-12-30T14:47:51.302150+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 38,
-  "sources_failed": 32,
+  "sources_succeeded": 37,
+  "sources_failed": 33,
   "new_candidates": 0,
   "recovered_records": 60,
   "telegram_posts_sent": 0,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectionError: 86, ConnectTimeout: 54, SSLError: 19, HTTPError: 13, ValueError: 4",
+  "failure_types": "ConnectionError: 88, ConnectTimeout: 55, SSLError: 19, HTTPError: 13, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -183,6 +183,18 @@
     {
       "source_id": "coast-guard-recruitment",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "csvtu-university",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "drdo-careers",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "drdo-rac",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "du-exam-results-archive",
