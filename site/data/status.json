@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-30T23:04:55.258284+00:00",
-  "scan_started_at": "2026-12-30T22:56:36.907190+00:00",
+  "last_checked_at": "2026-12-30T23:11:22.048046+00:00",
+  "scan_started_at": "2026-12-30T23:06:38.630021+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 42,
-  "sources_failed": 28,
+  "sources_succeeded": 41,
+  "sources_failed": 29,
   "new_candidates": 0,
-  "recovered_records": 60,
+  "recovered_records": 45,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 666,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 102, ConnectionError: 28, SSLError: 25, HTTPError: 24, TimeoutError: 4",
+  "failure_types": "ConnectTimeout: 102, ConnectionError: 33, HTTPError: 24, SSLError: 24, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -85,12 +85,20 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "bceceb",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "bel-careers",
       "error_type": "SSLError"
     },
     {
       "source_id": "bihar-daroga",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "bihar-police",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bihar-state-health-society-results-archive",
@@ -107,6 +115,10 @@
     {
       "source_id": "boi-recruitment",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "bpsc",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bse-ap",
@@ -126,7 +138,11 @@
     },
     {
       "source_id": "bssc",
-      "error_type": "SSLError"
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "btsc",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "cbse-previous-years-results",
@@ -430,10 +446,6 @@
     },
     {
       "source_id": "nta-data-public-notices",
-      "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
       "error_type": "TimeoutError"
     },
     {
