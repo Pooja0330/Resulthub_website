@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-30T06:58:25.317541+00:00",
-  "scan_started_at": "2026-12-30T06:53:55.431487+00:00",
+  "last_checked_at": "2026-12-30T07:04:57.980274+00:00",
+  "scan_started_at": "2026-12-30T07:00:06.674073+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 44,
   "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 107,
+  "recovered_records": 62,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 666,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, ConnectionError: 25, SSLError: 25, HTTPError: 22, TimeoutError: 8",
+  "failure_types": "ConnectTimeout: 100, SSLError: 26, ConnectionError: 25, HTTPError: 22, TimeoutError: 7",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -453,6 +453,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "osssc",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "patna-university",
       "error_type": "SSLError"
     },
@@ -463,10 +467,6 @@
     {
       "source_id": "pnb-recruitment",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "powergrid-jobs",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "punjab-psc",
