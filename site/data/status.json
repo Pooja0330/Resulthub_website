@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-30T08:19:59.062840+00:00",
-  "scan_started_at": "2026-12-30T08:16:58.153606+00:00",
+  "last_checked_at": "2026-12-30T08:25:04.828308+00:00",
+  "scan_started_at": "2026-12-30T08:21:38.383188+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 37,
+  "sources_failed": 33,
   "new_candidates": 0,
-  "recovered_records": 47,
-  "telegram_posts_sent": 4,
+  "recovered_records": 62,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 666,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 90, SSLError: 23, ConnectionError: 21, HTTPError: 21, ValueError: 3",
+  "failure_types": "ConnectTimeout: 91, SSLError: 26, ConnectionError: 24, HTTPError: 21, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -157,12 +157,40 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "chandigarh-administration",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "cisce",
       "error_type": "HTTPError"
     },
     {
       "source_id": "cisce-results",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "cisf-recruitment",
+      "error_type": "ValueError"
+    },
+    {
+      "source_id": "coal-india-careers",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "coast-guard-home",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "coast-guard-recruitment",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "drdo-careers",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "drdo-rac",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "du",
@@ -175,6 +203,10 @@
     {
       "source_id": "epfindia",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "esic-recruitment",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "gail-careers",
