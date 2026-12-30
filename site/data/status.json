@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-30T16:07:40.403638+00:00",
-  "scan_started_at": "2026-12-30T16:03:48.049326+00:00",
+  "last_checked_at": "2026-12-30T16:11:36.265334+00:00",
+  "scan_started_at": "2026-12-30T16:09:08.673124+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 36,
-  "sources_failed": 34,
+  "sources_succeeded": 38,
+  "sources_failed": 32,
   "new_candidates": 0,
-  "recovered_records": 74,
+  "recovered_records": 63,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 666,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectionError: 85, ConnectTimeout: 55, SSLError: 17, HTTPError: 15, ValueError: 4",
+  "failure_types": "ConnectionError: 86, ConnectTimeout: 57, SSLError: 19, HTTPError: 16, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -257,15 +257,35 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "ibps-po-mt",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-recruitment",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "ibps-rrb",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-rrb-xv",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "indian-airforce-afcat",
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "indian-airforce-careers",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "indian-airforce-jobs",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "indian-army",
       "error_type": "ConnectTimeout"
     },
     {
@@ -277,6 +297,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "indian-navy",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "indian-navy-careers",
       "error_type": "ConnectTimeout"
     },
@@ -285,15 +309,11 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "indiapost-gds",
-      "error_type": "HTTPError"
-    },
-    {
-      "source_id": "indiapost-recruitment",
-      "error_type": "ReadTimeout"
-    },
-    {
       "source_id": "itbp-recruitment",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "jadavpur-university",
       "error_type": "SSLError"
     },
     {
