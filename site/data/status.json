@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-30T14:08:39.790114+00:00",
-  "scan_started_at": "2026-12-30T14:03:08.348738+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
-  "new_candidates": 0,
-  "recovered_records": 66,
+  "last_checked_at": "2026-12-30T14:08:50.823032+00:00",
+  "scan_started_at": "2026-12-30T13:54:00.471750+00:00",
+  "sources_enabled": 37,
+  "sources_succeeded": 32,
+  "sources_failed": 5,
+  "new_candidates": 6,
+  "recovered_records": 97,
   "telegram_posts_sent": 0,
-  "alerts_pending": 0,
+  "alerts_pending": 6,
   "alerts_held_for_review": 666,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectionError: 79, ConnectTimeout: 50, SSLError: 15, HTTPError: 13, ValueError: 3",
+  "failure_types": "ConnectionError: 80, ConnectTimeout: 47, SSLError: 14, HTTPError: 13, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -149,20 +149,12 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "cgpsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "cisce",
       "error_type": "HTTPError"
     },
     {
       "source_id": "cisce-results",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "du",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "du-exam-results-archive",
@@ -233,23 +225,11 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "jkssb",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "jntuh",
       "error_type": "SSLError"
     },
     {
-      "source_id": "karnataka-board",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "karnataka-board-official",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "karnataka-kea",
       "error_type": "ConnectTimeout"
     },
     {
@@ -533,6 +513,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "rrc-ser",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "rrc-south-central",
       "error_type": "ConnectionError"
     },
@@ -554,6 +538,10 @@
     },
     {
       "source_id": "sikkim-psc",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "sikkim-university",
       "error_type": "ConnectionError"
     },
     {
