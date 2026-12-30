@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-30T01:06:05.723258+00:00",
-  "scan_started_at": "2026-12-30T01:02:41.121423+00:00",
+  "last_checked_at": "2026-12-30T01:12:57.597721+00:00",
+  "scan_started_at": "2026-12-30T01:07:33.540526+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 70,
+  "recovered_records": 84,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 666,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, ConnectionError: 25, HTTPError: 25, SSLError: 25, ReadTimeout: 3",
+  "failure_types": "ConnectTimeout: 102, ConnectionError: 25, HTTPError: 25, SSLError: 25, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -349,10 +349,6 @@
       "error_type": "ReadTimeout"
     },
     {
-      "source_id": "kerala-university",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "kurukshetra-university",
       "error_type": "HTTPError"
     },
@@ -374,6 +370,10 @@
     },
     {
       "source_id": "manipur-board",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "meghalaya-board",
       "error_type": "ConnectTimeout"
     },
     {
