@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-30T16:11:36.265334+00:00",
-  "scan_started_at": "2026-12-30T16:09:08.673124+00:00",
+  "last_checked_at": "2026-12-30T16:23:02.585813+00:00",
+  "scan_started_at": "2026-12-30T16:13:39.579940+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 38,
-  "sources_failed": 32,
+  "sources_succeeded": 40,
+  "sources_failed": 30,
   "new_candidates": 0,
-  "recovered_records": 63,
+  "recovered_records": 80,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 666,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectionError: 86, ConnectTimeout: 57, SSLError: 19, HTTPError: 16, ValueError: 4",
+  "failure_types": "ConnectionError: 87, ConnectTimeout: 58, SSLError: 20, HTTPError: 16, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -325,8 +325,20 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "jkpsc",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "jkssb",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "jntuh",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "karnataka-board",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "karnataka-board-official",
@@ -427,6 +439,10 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
