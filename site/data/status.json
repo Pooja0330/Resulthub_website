@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-30T11:36:23.814941+00:00",
-  "scan_started_at": "2026-12-30T11:31:16.740996+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 40,
-  "sources_failed": 30,
+  "last_checked_at": "2026-12-30T11:29:53.790754+00:00",
+  "scan_started_at": "2026-12-30T11:26:21.706195+00:00",
+  "sources_enabled": 31,
+  "sources_succeeded": 26,
+  "sources_failed": 5,
   "new_candidates": 0,
-  "recovered_records": 76,
+  "recovered_records": 61,
   "telegram_posts_sent": 0,
-  "alerts_pending": 0,
+  "alerts_pending": 6,
   "alerts_held_for_review": 666,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 91, SSLError: 25, ConnectionError: 21, HTTPError: 21, ValueError: 5",
+  "failure_types": "ConnectTimeout: 87, SSLError: 22, HTTPError: 21, ConnectionError: 19, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -62,7 +62,7 @@
     },
     {
       "source_id": "appsc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "apsc",
@@ -149,40 +149,12 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "cgpsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "chandigarh-administration",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "cisce",
       "error_type": "HTTPError"
     },
     {
       "source_id": "cisce-results",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "cisf-recruitment",
-      "error_type": "ValueError"
-    },
-    {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "coast-guard-home",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "coast-guard-recruitment",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "columbia-ciet-raipur",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "du",
@@ -218,6 +190,10 @@
     },
     {
       "source_id": "ibps-rrb",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-spl-xvi",
       "error_type": "SSLError"
     },
     {
@@ -257,27 +233,11 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "jkpsc",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "jkssb",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "jntuh",
       "error_type": "SSLError"
     },
     {
-      "source_id": "karnataka-board",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "karnataka-board-official",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "karnataka-kea",
       "error_type": "ConnectTimeout"
     },
     {
@@ -291,10 +251,6 @@
     {
       "source_id": "kerala-board-official",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "kerala-devaswom",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "kurukshetra-university",
