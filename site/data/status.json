@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-30T14:08:50.823032+00:00",
-  "scan_started_at": "2026-12-30T13:54:00.471750+00:00",
-  "sources_enabled": 37,
-  "sources_succeeded": 32,
-  "sources_failed": 5,
-  "new_candidates": 6,
-  "recovered_records": 97,
+  "last_checked_at": "2026-12-30T14:13:38.186521+00:00",
+  "scan_started_at": "2026-12-30T14:10:20.361218+00:00",
+  "sources_enabled": 70,
+  "sources_succeeded": 38,
+  "sources_failed": 32,
+  "new_candidates": 0,
+  "recovered_records": 61,
   "telegram_posts_sent": 0,
-  "alerts_pending": 6,
+  "alerts_pending": 0,
   "alerts_held_for_review": 666,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectionError: 80, ConnectTimeout: 47, SSLError: 14, HTTPError: 13, ValueError: 3",
+  "failure_types": "ConnectionError: 81, ConnectTimeout: 52, SSLError: 16, HTTPError: 15, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -149,12 +149,20 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "cgpsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "cisce",
       "error_type": "HTTPError"
     },
     {
       "source_id": "cisce-results",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "du",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "du-exam-results-archive",
@@ -185,15 +193,31 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "ibps-recruitment",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "ibps-rrb",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-rrb-xv",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "indian-airforce-afcat",
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "indian-airforce-careers",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "indian-airforce-jobs",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "indian-army",
       "error_type": "ConnectTimeout"
     },
     {
@@ -202,6 +226,10 @@
     },
     {
       "source_id": "indian-army-recruitment",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "indian-navy",
       "error_type": "ConnectTimeout"
     },
     {
@@ -217,6 +245,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "jadavpur-university",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "jkbose",
       "error_type": "ConnectTimeout"
     },
@@ -225,11 +257,27 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "jkpsc",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "jkssb",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "jntuh",
       "error_type": "SSLError"
     },
     {
+      "source_id": "karnataka-board",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "karnataka-board-official",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "karnataka-kea",
       "error_type": "ConnectTimeout"
     },
     {
@@ -513,10 +561,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "rrc-ser",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "rrc-south-central",
       "error_type": "ConnectionError"
     },
@@ -538,10 +582,6 @@
     },
     {
       "source_id": "sikkim-psc",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "sikkim-university",
       "error_type": "ConnectionError"
     },
     {
