@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-30T11:29:55.380414+00:00",
-  "scan_started_at": "2026-12-30T11:21:32.746782+00:00",
+  "last_checked_at": "2026-12-30T11:36:23.814941+00:00",
+  "scan_started_at": "2026-12-30T11:31:16.740996+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 33,
-  "sources_failed": 37,
+  "sources_succeeded": 40,
+  "sources_failed": 30,
   "new_candidates": 0,
-  "recovered_records": 46,
-  "telegram_posts_sent": 5,
+  "recovered_records": 76,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 666,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 89, SSLError: 24, HTTPError: 21, ConnectionError: 20, ValueError: 5",
+  "failure_types": "ConnectTimeout: 91, SSLError: 25, ConnectionError: 21, HTTPError: 21, ValueError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -257,11 +257,27 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "jkpsc",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "jkssb",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "jntuh",
       "error_type": "SSLError"
     },
     {
+      "source_id": "karnataka-board",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "karnataka-board-official",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "karnataka-kea",
       "error_type": "ConnectTimeout"
     },
     {
@@ -275,6 +291,10 @@
     {
       "source_id": "kerala-board-official",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "kerala-devaswom",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "kurukshetra-university",
