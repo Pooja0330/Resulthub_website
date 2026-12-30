@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-30T09:22:47.040708+00:00",
-  "scan_started_at": "2026-12-30T09:14:32.527459+00:00",
+  "last_checked_at": "2026-12-30T09:30:02.766094+00:00",
+  "scan_started_at": "2026-12-30T09:24:27.498207+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 38,
-  "sources_failed": 32,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 65,
-  "telegram_posts_sent": 0,
+  "recovered_records": 58,
+  "telegram_posts_sent": 3,
   "alerts_pending": 0,
   "alerts_held_for_review": 666,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 89, SSLError: 24, ConnectionError: 22, HTTPError: 22, ValueError: 5",
+  "failure_types": "ConnectTimeout: 89, HTTPError: 22, ConnectionError: 21, SSLError: 21, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -121,10 +121,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "chandigarh-administration",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "cisce",
       "error_type": "HTTPError"
     },
@@ -133,20 +129,8 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "cisf-recruitment",
-      "error_type": "ValueError"
-    },
-    {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "coast-guard-home",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "coast-guard-recruitment",
-      "error_type": "SSLError"
+      "source_id": "du",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "du-exam-results-archive",
@@ -355,10 +339,6 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
