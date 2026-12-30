@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-30T13:47:01.865584+00:00",
-  "scan_started_at": "2026-12-30T13:42:37.696536+00:00",
+  "last_checked_at": "2026-12-30T13:54:41.913635+00:00",
+  "scan_started_at": "2026-12-30T13:49:10.450024+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
-  "new_candidates": 2,
-  "recovered_records": 61,
-  "telegram_posts_sent": 2,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
+  "new_candidates": 0,
+  "recovered_records": 93,
+  "telegram_posts_sent": 6,
   "alerts_pending": 0,
   "alerts_held_for_review": 666,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectionError: 89, ConnectTimeout: 55, SSLError: 19, HTTPError: 13, ValueError: 4",
+  "failure_types": "ConnectionError: 80, ConnectTimeout: 50, SSLError: 15, HTTPError: 13, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -153,44 +153,12 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "chandigarh-administration",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "cisce",
       "error_type": "HTTPError"
     },
     {
       "source_id": "cisce-results",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "cisf-recruitment",
-      "error_type": "ValueError"
-    },
-    {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "coast-guard-home",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "coast-guard-recruitment",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "csvtu-university",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "drdo-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "drdo-rac",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "du",
@@ -202,30 +170,10 @@
     },
     {
       "source_id": "epfindia",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "esic-recruitment",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "gail-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "goa-psc",
       "error_type": "HTTPError"
     },
     {
-      "source_id": "gpsc",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gujarat-gsssb",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gujarat-ojas",
+      "source_id": "gail-careers",
       "error_type": "ConnectionError"
     },
     {
@@ -239,14 +187,6 @@
     {
       "source_id": "hppsc",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "hpsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "hpssc",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "ibps-calendar",
@@ -265,19 +205,11 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "indian-army",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "indian-army-jobs",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "indian-army-recruitment",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "indian-navy",
       "error_type": "ConnectTimeout"
     },
     {
@@ -293,20 +225,12 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "jadavpur-university",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "jkbose",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "jkbose-results",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "jkpsc",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "jkssb",
