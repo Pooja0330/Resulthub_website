@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-30T06:52:34.563995+00:00",
-  "scan_started_at": "2026-12-30T06:49:38.788683+00:00",
+  "last_checked_at": "2026-12-30T06:58:25.317541+00:00",
+  "scan_started_at": "2026-12-30T06:53:55.431487+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 82,
+  "recovered_records": 107,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 666,
@@ -287,6 +287,10 @@
     {
       "source_id": "indian-navy-jobs",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "indiapost-gds",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "itbp-recruitment",
