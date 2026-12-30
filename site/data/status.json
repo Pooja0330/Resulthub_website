@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-30T23:41:36.672553+00:00",
-  "scan_started_at": "2026-12-30T23:38:51.316454+00:00",
+  "last_checked_at": "2026-12-30T23:48:01.167952+00:00",
+  "scan_started_at": "2026-12-30T23:43:25.618769+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 65,
+  "recovered_records": 71,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 666,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, ConnectionError: 30, HTTPError: 24, SSLError: 24, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 28, HTTPError: 24, SSLError: 24, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -85,10 +85,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "bceceb",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "bel-careers",
       "error_type": "SSLError"
     },
@@ -111,10 +107,6 @@
     {
       "source_id": "boi-recruitment",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "bpsc",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "bse-ap",
