@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-30T15:08:29.322365+00:00",
-  "scan_started_at": "2026-12-30T15:01:59.474812+00:00",
+  "last_checked_at": "2026-12-30T15:14:27.629647+00:00",
+  "scan_started_at": "2026-12-30T15:09:59.657323+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 41,
-  "sources_failed": 29,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 91,
+  "recovered_records": 59,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 666,
@@ -122,7 +122,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bsf-recruitment",
@@ -429,10 +429,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "ntpc-careers",
       "error_type": "ConnectionError"
     },
@@ -450,10 +446,6 @@
     },
     {
       "source_id": "odisha-results",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "ongc-recruitment",
       "error_type": "ConnectionError"
     },
     {
