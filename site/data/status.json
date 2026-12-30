@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-30T12:20:08.293262+00:00",
-  "scan_started_at": "2026-12-30T12:17:19.903482+00:00",
+  "last_checked_at": "2026-12-30T12:25:44.678274+00:00",
+  "scan_started_at": "2026-12-30T12:21:49.289222+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 36,
-  "sources_failed": 34,
+  "sources_succeeded": 38,
+  "sources_failed": 32,
   "new_candidates": 1,
-  "recovered_records": 68,
+  "recovered_records": 74,
   "telegram_posts_sent": 1,
   "alerts_pending": 0,
   "alerts_held_for_review": 666,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectionError: 118, ConnectTimeout: 50, SSLError: 17, HTTPError: 11, ValueError: 4",
+  "failure_types": "ConnectionError: 122, ConnectTimeout: 51, SSLError: 18, HTTPError: 12, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -209,6 +209,22 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "goa-psc",
+      "error_type": "HTTPError"
+    },
+    {
+      "source_id": "gpsc",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "gujarat-gsssb",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "gujarat-ojas",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "haryana-psc",
       "error_type": "ConnectTimeout"
     },
@@ -218,6 +234,18 @@
     },
     {
       "source_id": "hppsc",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "hpsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "hpssc",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "ibps",
       "error_type": "SSLError"
     },
     {
@@ -790,34 +818,6 @@
     },
     {
       "source_id": "upsc-active-examinations",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "upsssc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "utkal-university",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "uttarakhand-psc",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "vyapam-cg",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "wb-police",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "wbpsc",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "wbpsc-results-archive",
       "error_type": "ConnectionError"
     }
   ],
