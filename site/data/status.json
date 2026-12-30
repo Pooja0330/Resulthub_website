@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-30T13:23:45.691972+00:00",
-  "scan_started_at": "2026-12-30T13:20:37.399767+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 40,
-  "sources_failed": 30,
+  "last_checked_at": "2026-12-30T13:20:44.723511+00:00",
+  "scan_started_at": "2026-12-30T13:18:54.988970+00:00",
+  "sources_enabled": 31,
+  "sources_succeeded": 26,
+  "sources_failed": 5,
   "new_candidates": 0,
-  "recovered_records": 71,
+  "recovered_records": 61,
   "telegram_posts_sent": 0,
-  "alerts_pending": 0,
+  "alerts_pending": 6,
   "alerts_held_for_review": 666,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectionError: 97, ConnectTimeout: 51, SSLError: 19, HTTPError: 13, ValueError: 4",
+  "failure_types": "ConnectionError: 114, ConnectTimeout: 46, SSLError: 14, HTTPError: 11, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -149,36 +149,12 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "cgpsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "chandigarh-administration",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "cisce",
       "error_type": "HTTPError"
     },
     {
       "source_id": "cisce-results",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "cisf-recruitment",
-      "error_type": "ValueError"
-    },
-    {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "coast-guard-home",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "coast-guard-recruitment",
-      "error_type": "SSLError"
     },
     {
       "source_id": "du",
@@ -190,18 +166,10 @@
     },
     {
       "source_id": "epfindia",
-      "error_type": "HTTPError"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "gail-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "gujarat-ojas",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "hal-careers",
       "error_type": "ConnectionError"
     },
     {
@@ -217,24 +185,12 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "hpsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "hpssc",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "ibps-calendar",
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-csa-xvi",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-po-mt",
-      "error_type": "SSLError"
+      "source_id": "ibps-recruitment",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "ibps-rrb",
@@ -249,19 +205,11 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "indian-army",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "indian-army-jobs",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "indian-army-recruitment",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "indian-navy",
       "error_type": "ConnectTimeout"
     },
     {
@@ -410,7 +358,7 @@
     },
     {
       "source_id": "nagaland-psc",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "naval-coastguard-jobs",
@@ -429,11 +377,39 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "nehu",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "nhb",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "nic-admissions-counselling",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "nid-dat",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "nielit-recruitment",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "nift-admissions",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "nios",
       "error_type": "ConnectionError"
     },
     {
       "source_id": "nta-data-portal",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "nta-data-public-notices",
       "error_type": "ConnectionError"
     },
     {
@@ -449,6 +425,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "odisha-board",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "odisha-board-official",
       "error_type": "HTTPError"
     },
@@ -457,11 +437,19 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "opsc",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "osmania-university",
       "error_type": "ConnectionError"
     },
     {
       "source_id": "ossc",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "osssc",
       "error_type": "ConnectionError"
     },
     {
@@ -475,10 +463,6 @@
     {
       "source_id": "pnb-recruitment",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "pondicherry-university-old-results",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "punjab-psc",
@@ -661,8 +645,20 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "snap-test",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "ssb-recruitment",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "ssc",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ssc-northern-region-whats-new",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ssc-notice-board",
@@ -686,7 +682,7 @@
     },
     {
       "source_id": "tnea",
-      "error_type": "HTTPError"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "tnmrbrecruit",
@@ -725,11 +721,27 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "ubse-results",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "uiic-recruitment",
       "error_type": "ConnectionError"
     },
     {
       "source_id": "up-board",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "up-police",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "upsc-active-examinations",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "upsc-active-exams",
       "error_type": "ConnectionError"
     },
     {
