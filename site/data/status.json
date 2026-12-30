@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-30T13:06:40.796297+00:00",
-  "scan_started_at": "2026-12-30T13:03:07.992926+00:00",
+  "last_checked_at": "2026-12-30T13:13:30.252780+00:00",
+  "scan_started_at": "2026-12-30T13:08:21.828243+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 38,
-  "sources_failed": 32,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 72,
-  "telegram_posts_sent": 0,
+  "recovered_records": 66,
+  "telegram_posts_sent": 6,
   "alerts_pending": 0,
   "alerts_held_for_review": 666,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectionError: 115, ConnectTimeout: 51, SSLError: 16, HTTPError: 11, ValueError: 3",
+  "failure_types": "ConnectionError: 103, ConnectTimeout: 51, SSLError: 16, HTTPError: 12, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -118,7 +118,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bsf-recruitment",
@@ -159,10 +159,6 @@
     {
       "source_id": "cisce-results",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "columbia-institute-pharmacy-raipur",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "du",
@@ -394,7 +390,7 @@
     },
     {
       "source_id": "nagaland-psc",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "naval-coastguard-jobs",
@@ -413,39 +409,11 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "nehu",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nhb",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nic-admissions-counselling",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nid-dat",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nielit-recruitment",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nift-admissions",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "nios",
       "error_type": "ConnectionError"
     },
     {
       "source_id": "nta-data-portal",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nta-data-public-notices",
       "error_type": "ConnectionError"
     },
     {
@@ -461,10 +429,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "odisha-board",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "odisha-board-official",
       "error_type": "HTTPError"
     },
@@ -473,19 +437,11 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "opsc",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "osmania-university",
       "error_type": "ConnectionError"
     },
     {
       "source_id": "ossc",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "osssc",
       "error_type": "ConnectionError"
     },
     {
@@ -499,6 +455,10 @@
     {
       "source_id": "pnb-recruitment",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "pondicherry-university-old-results",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "punjab-psc",
