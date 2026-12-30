@@ -1,9 +1,9 @@
 {
-  "last_checked_at": "2026-12-30T03:53:24.060876+00:00",
-  "scan_started_at": "2026-12-30T03:51:06.175534+00:00",
+  "last_checked_at": "2026-12-30T03:58:40.855263+00:00",
+  "scan_started_at": "2026-12-30T03:54:50.966353+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
   "recovered_records": 83,
   "telegram_posts_sent": 0,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, SSLError: 27, ConnectionError: 25, HTTPError: 22, ValueError: 4",
+  "failure_types": "ConnectTimeout: 100, SSLError: 26, ConnectionError: 25, HTTPError: 22, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -250,10 +250,6 @@
     },
     {
       "source_id": "ibps-calendar",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-po-mt",
       "error_type": "SSLError"
     },
     {
