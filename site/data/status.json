@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-30T16:02:01.455684+00:00",
-  "scan_started_at": "2026-12-30T15:57:40.257363+00:00",
+  "last_checked_at": "2026-12-30T16:07:40.403638+00:00",
+  "scan_started_at": "2026-12-30T16:03:48.049326+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 40,
-  "sources_failed": 30,
+  "sources_succeeded": 36,
+  "sources_failed": 34,
   "new_candidates": 0,
-  "recovered_records": 71,
+  "recovered_records": 74,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 666,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectionError: 80, ConnectTimeout: 53, SSLError: 17, HTTPError: 14, ValueError: 4",
+  "failure_types": "ConnectionError: 85, ConnectTimeout: 55, SSLError: 17, HTTPError: 15, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -181,6 +181,18 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "csvtu-university",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "drdo-careers",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "drdo-rac",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "du",
       "error_type": "ReadTimeout"
     },
@@ -193,7 +205,27 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "esic-recruitment",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "gail-careers",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "goa-psc",
+      "error_type": "HTTPError"
+    },
+    {
+      "source_id": "gpsc",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "gujarat-gsssb",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "gujarat-ojas",
       "error_type": "ConnectionError"
     },
     {
