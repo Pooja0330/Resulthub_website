@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-30T12:31:49.622734+00:00",
-  "scan_started_at": "2026-12-30T12:27:32.852508+00:00",
+  "last_checked_at": "2026-12-30T12:41:32.594252+00:00",
+  "scan_started_at": "2026-12-30T12:33:37.076788+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 35,
-  "sources_failed": 35,
-  "new_candidates": 0,
-  "recovered_records": 38,
-  "telegram_posts_sent": 6,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
+  "new_candidates": 5,
+  "recovered_records": 58,
+  "telegram_posts_sent": 4,
   "alerts_pending": 0,
   "alerts_held_for_review": 666,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectionError: 127, ConnectTimeout: 47, SSLError: 15, HTTPError: 12, ValueError: 3",
+  "failure_types": "ConnectionError: 113, ConnectTimeout: 47, SSLError: 15, HTTPError: 12, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -417,12 +417,20 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "nta",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
     },
     {
       "source_id": "nta-data-public-notices",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
@@ -477,22 +485,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "pondicherry-university-old-results",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "portal-maharashtra-maharashtra-gov-in",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "powergrid-jobs",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "punjab-board",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "punjab-psc",
       "error_type": "ConnectionError"
     },
@@ -510,14 +502,6 @@
     },
     {
       "source_id": "rajasthan-university",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "rajeduboard",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "ranchi-university",
       "error_type": "ConnectionError"
     },
     {
@@ -625,14 +609,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "rrc-eastern",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "rrc-ecor",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "rrc-ecr",
       "error_type": "ConnectionError"
     },
@@ -653,23 +629,15 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "rrc-nwr",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "rrc-secr",
       "error_type": "ConnectionError"
     },
     {
       "source_id": "rrc-ser",
-      "error_type": "ConnectionError"
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "rrc-south-central",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "rrc-swr",
       "error_type": "ConnectionError"
     },
     {
@@ -677,19 +645,7 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "rrc-western",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "rrcb-central",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "sbi-current-openings",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "sbi-recruitment-results",
       "error_type": "ConnectionError"
     },
     {
@@ -819,6 +775,34 @@
     {
       "source_id": "uttarakhand-psc",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "vyapam-cg",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "wb-police",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "wbpsc",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "wbpsc-results-archive",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "wbresults",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "westbengal-board-official",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "westbengal-psc",
+      "error_type": "ConnectTimeout"
     }
   ],
   "note": "Diagnostic list includes up to 200 failed source IDs and error types. Source IDs are safe identifiers; no credentials, response bodies, or request headers are exposed."
