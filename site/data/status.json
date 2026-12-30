@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2026-12-30T11:09:15.032495+00:00",
-  "scan_started_at": "2026-12-30T10:59:25.155036+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 36,
-  "sources_failed": 34,
+  "last_checked_at": "2026-12-30T11:11:28.156658+00:00",
+  "scan_started_at": "2026-12-30T11:08:59.965502+00:00",
+  "sources_enabled": 31,
+  "sources_succeeded": 27,
+  "sources_failed": 4,
   "new_candidates": 0,
-  "recovered_records": 66,
+  "recovered_records": 61,
   "telegram_posts_sent": 0,
-  "alerts_pending": 0,
+  "alerts_pending": 5,
   "alerts_held_for_review": 666,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 89, SSLError: 25, HTTPError: 22, ConnectionError: 21, ValueError: 5",
+  "failure_types": "ConnectTimeout: 88, HTTPError: 21, ConnectionError: 20, SSLError: 19, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -85,24 +85,12 @@
       "error_type": "ValueError"
     },
     {
-      "source_id": "bel-careers",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "bihar-daroga",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "bihar-state-health-society-results-archive",
       "error_type": "SSLError"
     },
     {
       "source_id": "bitsat",
       "error_type": "ValueError"
-    },
-    {
-      "source_id": "bob-careers",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "boi-recruitment",
@@ -119,10 +107,6 @@
     {
       "source_id": "bseb",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "bsf-recruitment",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "bssc",
@@ -149,14 +133,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "cgpsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "chandigarh-administration",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "cisce",
       "error_type": "HTTPError"
     },
@@ -165,20 +141,8 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "cisf-recruitment",
-      "error_type": "ValueError"
-    },
-    {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "coast-guard-home",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "coast-guard-recruitment",
-      "error_type": "SSLError"
+      "source_id": "du",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "du-exam-results-archive",
@@ -210,10 +174,6 @@
     },
     {
       "source_id": "ibps-rrb",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-spl-xvi",
       "error_type": "SSLError"
     },
     {
