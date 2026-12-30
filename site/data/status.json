@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-30T12:55:22.057631+00:00",
-  "scan_started_at": "2026-12-30T12:43:19.559094+00:00",
+  "last_checked_at": "2026-12-30T13:01:27.120741+00:00",
+  "scan_started_at": "2026-12-30T12:56:57.941734+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 33,
-  "sources_failed": 37,
-  "new_candidates": 1,
-  "recovered_records": 45,
-  "telegram_posts_sent": 1,
+  "sources_succeeded": 35,
+  "sources_failed": 35,
+  "new_candidates": 0,
+  "recovered_records": 72,
+  "telegram_posts_sent": 6,
   "alerts_pending": 0,
   "alerts_held_for_review": 666,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectionError: 112, ConnectTimeout: 47, SSLError: 15, HTTPError: 12, TimeoutError: 3",
+  "failure_types": "ConnectionError: 116, ConnectTimeout: 50, SSLError: 17, HTTPError: 12, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -118,7 +118,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bsf-recruitment",
@@ -161,6 +161,10 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "columbia-institute-pharmacy-raipur",
+      "error_type": "ReadTimeout"
+    },
+    {
       "source_id": "du",
       "error_type": "ReadTimeout"
     },
@@ -177,6 +181,14 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "gujarat-ojas",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "hal-careers",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "haryana-psc",
       "error_type": "ConnectTimeout"
     },
@@ -189,19 +201,35 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-calendar",
-      "error_type": "SSLError"
+      "source_id": "hpsc",
+      "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "ibps-careers",
-      "error_type": "HTTPError"
+      "source_id": "hpssc",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "ibps-calendar",
+      "error_type": "SSLError"
     },
     {
       "source_id": "ibps-csa-xvi",
       "error_type": "SSLError"
     },
     {
+      "source_id": "ibps-recent-updates",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-recruitment",
+      "error_type": "HTTPError"
+    },
+    {
       "source_id": "ibps-rrb",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-spl-xvi",
       "error_type": "SSLError"
     },
     {
@@ -213,11 +241,19 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "indian-army",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "indian-army-jobs",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "indian-army-recruitment",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "indian-navy",
       "error_type": "ConnectTimeout"
     },
     {
@@ -419,10 +455,6 @@
     {
       "source_id": "nta-data-public-notices",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
@@ -787,14 +819,6 @@
     {
       "source_id": "wbresults",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "westbengal-board-official",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "westbengal-psc",
-      "error_type": "ConnectTimeout"
     }
   ],
   "note": "Diagnostic list includes up to 200 failed source IDs and error types. Source IDs are safe identifiers; no credentials, response bodies, or request headers are exposed."
