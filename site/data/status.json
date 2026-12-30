@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-30T12:15:59.116569+00:00",
-  "scan_started_at": "2026-12-30T12:12:09.424571+00:00",
+  "last_checked_at": "2026-12-30T12:20:08.293262+00:00",
+  "scan_started_at": "2026-12-30T12:17:19.903482+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
-  "new_candidates": 0,
-  "recovered_records": 47,
-  "telegram_posts_sent": 6,
+  "sources_succeeded": 36,
+  "sources_failed": 34,
+  "new_candidates": 1,
+  "recovered_records": 68,
+  "telegram_posts_sent": 1,
   "alerts_pending": 0,
   "alerts_held_for_review": 666,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectionError: 116, ConnectTimeout: 47, SSLError: 14, HTTPError: 11, ValueError: 3",
+  "failure_types": "ConnectionError: 118, ConnectTimeout: 50, SSLError: 17, HTTPError: 11, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -153,6 +153,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "chandigarh-administration",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "cisce",
       "error_type": "HTTPError"
     },
@@ -161,12 +165,44 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "cisf-recruitment",
+      "error_type": "ValueError"
+    },
+    {
+      "source_id": "coal-india-careers",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "coast-guard-home",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "coast-guard-recruitment",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "csvtu-university",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "drdo-careers",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "drdo-rac",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "du-exam-results-archive",
       "error_type": "HTTPError"
     },
     {
       "source_id": "epfindia",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "esic-recruitment",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "gail-careers",
@@ -758,7 +794,7 @@
     },
     {
       "source_id": "upsssc",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "utkal-university",
@@ -783,18 +819,6 @@
     {
       "source_id": "wbpsc-results-archive",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "wbresults",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "westbengal-board-official",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "westbengal-psc",
-      "error_type": "ConnectTimeout"
     }
   ],
   "note": "Diagnostic list includes up to 200 failed source IDs and error types. Source IDs are safe identifiers; no credentials, response bodies, or request headers are exposed."
