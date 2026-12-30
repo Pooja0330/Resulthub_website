@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-30T10:26:22.493054+00:00",
-  "scan_started_at": "2026-12-30T10:18:15.101062+00:00",
+  "last_checked_at": "2026-12-30T10:33:43.249655+00:00",
+  "scan_started_at": "2026-12-30T10:28:07.477147+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 35,
-  "sources_failed": 35,
-  "new_candidates": 0,
-  "recovered_records": 61,
-  "telegram_posts_sent": 0,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
+  "new_candidates": 1,
+  "recovered_records": 66,
+  "telegram_posts_sent": 5,
   "alerts_pending": 0,
   "alerts_held_for_review": 666,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 94, SSLError: 27, HTTPError: 22, ConnectionError: 21, ValueError: 5",
+  "failure_types": "ConnectTimeout: 93, SSLError: 25, HTTPError: 22, ConnectionError: 20, ValueError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -185,10 +185,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "csvtu-university",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "du-exam-results-archive",
       "error_type": "HTTPError"
     },
@@ -217,15 +213,7 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-po-mt",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "ibps-rrb",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-spl-xvi",
       "error_type": "SSLError"
     },
     {
@@ -237,11 +225,19 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "indian-army",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "indian-army-jobs",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "indian-army-recruitment",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "indian-navy",
       "error_type": "ConnectTimeout"
     },
     {
@@ -257,6 +253,10 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "jadavpur-university",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "jkbose",
       "error_type": "ConnectTimeout"
     },
@@ -265,27 +265,11 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "jkpsc",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "jkssb",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "jntuh",
       "error_type": "SSLError"
     },
     {
-      "source_id": "karnataka-board",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "karnataka-board-official",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "karnataka-kea",
       "error_type": "ConnectTimeout"
     },
     {
