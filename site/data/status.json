@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-31T18:40:34.058814+00:00",
-  "scan_started_at": "2026-12-31T18:37:40.222776+00:00",
+  "last_checked_at": "2026-12-31T18:46:48.231698+00:00",
+  "scan_started_at": "2026-12-31T18:41:59.818371+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 39,
-  "sources_failed": 31,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 72,
+  "recovered_records": 59,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 667,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, ConnectionError: 28, HTTPError: 25, SSLError: 23, ValueError: 6",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 28, HTTPError: 25, SSLError: 23, ValueError: 7",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -594,6 +594,14 @@
     },
     {
       "source_id": "rrb-trivandrum",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rrc-central",
+      "error_type": "ValueError"
+    },
+    {
+      "source_id": "rrc-eastern",
       "error_type": "ConnectTimeout"
     },
     {
