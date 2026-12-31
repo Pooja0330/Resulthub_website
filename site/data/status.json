@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-31T03:25:48.618944+00:00",
-  "scan_started_at": "2026-12-31T03:18:36.255568+00:00",
+  "last_checked_at": "2026-12-31T03:31:56.639798+00:00",
+  "scan_started_at": "2026-12-31T03:27:28.620254+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 44,
   "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 69,
+  "recovered_records": 87,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 666,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 103, ConnectionError: 27, HTTPError: 25, SSLError: 24, ReadTimeout: 3",
+  "failure_types": "ConnectTimeout: 102, ConnectionError: 27, HTTPError: 25, SSLError: 24, ReadTimeout: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -118,7 +118,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bsf-recruitment",
@@ -181,10 +181,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "columbia-institute-pharmacy-raipur",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "csvtu-university",
       "error_type": "ConnectTimeout"
     },
@@ -199,6 +195,10 @@
     {
       "source_id": "du",
       "error_type": "ReadTimeout"
+    },
+    {
+      "source_id": "du-exam-branch",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "du-exam-results-archive",
@@ -439,10 +439,6 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
