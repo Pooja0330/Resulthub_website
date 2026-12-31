@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-31T09:30:13.192591+00:00",
-  "scan_started_at": "2026-12-31T09:25:15.003465+00:00",
+  "last_checked_at": "2026-12-31T09:36:11.587763+00:00",
+  "scan_started_at": "2026-12-31T09:32:08.691040+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 38,
-  "sources_failed": 32,
-  "new_candidates": 1,
-  "recovered_records": 63,
-  "telegram_posts_sent": 1,
+  "sources_succeeded": 41,
+  "sources_failed": 29,
+  "new_candidates": 0,
+  "recovered_records": 79,
+  "telegram_posts_sent": 4,
   "alerts_pending": 0,
   "alerts_held_for_review": 665,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, SSLError: 25, ConnectionError: 24, HTTPError: 23, ReadTimeout: 3",
+  "failure_types": "ConnectTimeout: 100, SSLError: 27, ConnectionError: 26, HTTPError: 23, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -122,7 +122,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bsf-recruitment",
@@ -297,11 +297,27 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "jadavpur-university",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "jkbose",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "jkbose-results",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "jkpsc",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "jkssb",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "karnataka-board",
       "error_type": "ConnectTimeout"
     },
     {
