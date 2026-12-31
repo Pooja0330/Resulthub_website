@@ -1,9 +1,9 @@
 {
-  "last_checked_at": "2026-12-31T19:54:49.951342+00:00",
-  "scan_started_at": "2026-12-31T19:51:55.991857+00:00",
+  "last_checked_at": "2026-12-31T20:04:01.669201+00:00",
+  "scan_started_at": "2026-12-31T19:56:37.880415+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 41,
-  "sources_failed": 29,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
   "new_candidates": 0,
   "recovered_records": 71,
   "telegram_posts_sent": 0,
@@ -434,6 +434,10 @@
     },
     {
       "source_id": "nta-data-public-notices",
+      "error_type": "TimeoutError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
       "error_type": "TimeoutError"
     },
     {
