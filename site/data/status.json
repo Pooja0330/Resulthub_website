@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-31T11:04:13.839934+00:00",
-  "scan_started_at": "2026-12-31T10:57:48.247801+00:00",
+  "last_checked_at": "2026-12-31T11:14:32.130474+00:00",
+  "scan_started_at": "2026-12-31T11:06:12.745585+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 40,
-  "sources_failed": 30,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
   "new_candidates": 0,
-  "recovered_records": 86,
+  "recovered_records": 57,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 665,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 97, SSLError: 27, HTTPError: 21, ConnectionError: 20, ValueError: 4",
+  "failure_types": "ConnectTimeout: 97, SSLError: 27, HTTPError: 21, ConnectionError: 20, TimeoutError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -381,6 +381,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "nta",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
     },
@@ -575,6 +579,10 @@
     {
       "source_id": "rrc-secr",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rrc-ser",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "rrc-south-central",
