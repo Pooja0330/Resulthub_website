@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-31T17:18:52.826301+00:00",
-  "scan_started_at": "2026-12-31T17:14:59.481011+00:00",
+  "last_checked_at": "2026-12-31T17:30:29.370158+00:00",
+  "scan_started_at": "2026-12-31T17:20:20.838127+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
+  "sources_succeeded": 36,
+  "sources_failed": 34,
   "new_candidates": 0,
-  "recovered_records": 40,
+  "recovered_records": 45,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 667,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, HTTPError: 27, ConnectionError: 26, SSLError: 22, ValueError: 4",
+  "failure_types": "ConnectTimeout: 100, ConnectionError: 27, HTTPError: 27, SSLError: 23, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -47,6 +47,10 @@
     {
       "source_id": "andhra-university",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ap-cets",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-police",
@@ -151,6 +155,10 @@
     {
       "source_id": "cgpsc",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "chandigarh-administration",
+      "error_type": "SSLError"
     },
     {
       "source_id": "cisce",
