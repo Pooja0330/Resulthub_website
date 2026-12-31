@@ -1,20 +1,20 @@
 {
-  "last_checked_at": "2026-12-31T16:52:43.578101+00:00",
-  "scan_started_at": "2026-12-31T16:48:31.191159+00:00",
+  "last_checked_at": "2026-12-31T17:01:10.799201+00:00",
+  "scan_started_at": "2026-12-31T16:54:22.909894+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 39,
-  "sources_failed": 31,
-  "new_candidates": 0,
-  "recovered_records": 85,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
+  "new_candidates": 2,
+  "recovered_records": 68,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
-  "alerts_held_for_review": 665,
+  "alerts_held_for_review": 667,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
     "Generic navigation or irrelevant title; held for review.": 112,
     "Existing backlog held for review after stricter filtering.": 241,
     "Generic, irrelevant, or unclassifiable title; held for review.": 31,
-    "Generic, irrelevant, speculative, or unclassifiable title.": 183,
+    "Generic, irrelevant, speculative, or unclassifiable title.": 185,
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
@@ -411,6 +411,10 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
