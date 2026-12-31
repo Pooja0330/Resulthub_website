@@ -1,6 +1,6 @@
 {
-  "last_checked_at": "2026-12-31T18:19:06.685774+00:00",
-  "scan_started_at": "2026-12-31T18:13:45.706843+00:00",
+  "last_checked_at": "2026-12-31T18:24:12.864457+00:00",
+  "scan_started_at": "2026-12-31T18:20:44.501066+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 44,
   "sources_failed": 26,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, ConnectionError: 26, HTTPError: 25, SSLError: 23, ValueError: 6",
+  "failure_types": "ConnectTimeout: 100, ConnectionError: 27, HTTPError: 25, SSLError: 23, ValueError: 6",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -639,6 +639,10 @@
     {
       "source_id": "sikkim-psc",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "sikkim-university",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ssc",
