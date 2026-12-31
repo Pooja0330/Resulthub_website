@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-31T18:50:44.848248+00:00",
-  "scan_started_at": "2026-12-31T18:48:07.733344+00:00",
+  "last_checked_at": "2026-12-31T18:57:47.498988+00:00",
+  "scan_started_at": "2026-12-31T18:52:25.030828+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 43,
   "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 64,
+  "recovered_records": 45,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 667,
@@ -49,6 +49,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "ap-cets",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "ap-police",
       "error_type": "ConnectTimeout"
     },
@@ -85,10 +89,6 @@
       "error_type": "ValueError"
     },
     {
-      "source_id": "bceceb",
-      "error_type": "ChunkedEncodingError"
-    },
-    {
       "source_id": "bel-careers",
       "error_type": "SSLError"
     },
@@ -122,7 +122,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bsf-recruitment",
