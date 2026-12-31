@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-31T22:26:04.586184+00:00",
-  "scan_started_at": "2026-12-31T22:21:12.472465+00:00",
+  "last_checked_at": "2026-12-31T22:32:19.708512+00:00",
+  "scan_started_at": "2026-12-31T22:27:49.795442+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 47,
+  "recovered_records": 68,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 667,
@@ -187,6 +187,10 @@
     {
       "source_id": "drdo-rac",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "du",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "du-exam-results-archive",
