@@ -469,7 +469,7 @@ def render_exam(e, items, related):
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{esc(desc)}">
-<meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="{canon}">
+<meta name="robots" content="noindex,follow"><link rel="canonical" href="{canon}">
 <meta name="theme-color" content="#123c75">
 <meta property="og:type" content="website"><meta property="og:title" content="{esc(html.unescape(title))}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{canon}"><meta property="og:image" content="{BASE}/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -485,7 +485,7 @@ def render_exam(e, items, related):
 <article class="prose">
 <nav class="crumbs"><a href="./">Home</a> / <a href="all-exams.html">All exams</a> / {esc(name)}</nav>
 <h2 style="font-size:1.6rem">{esc(name)}: results, admit cards, notifications and how to check</h2>
-<p class="byline">By GoResultHub Editorial Team &middot; Updated {TODAY_TXT}</p>
+<p class="byline">Notice list compiled automatically by GoResultHub &middot; Updated {TODAY_TXT}</p>
 <a class="official-cta" href="{esc(url)}" target="_blank" rel="noopener noreferrer">Open the official {esc(name)} website ↗</a>
 <h2 id="about">About {esc(name)}</h2>
 <p>{esc(about)} It is conducted by <strong>{esc(body)}</strong>, and every official notice is published on <strong>{esc(site)}</strong>.</p>
@@ -561,15 +561,17 @@ def main():
         by_group.setdefault(e[2], []).append((page_name(e[0]), e[1]))
     for u, t, g in FEATURED:
         by_group.setdefault(g, []).append((u, t))
-    written = []
+    written, count = [], 0
     for e in EXAMS:
         related = [x for x in by_group.get(e[2], []) if x[0] != page_name(e[0])][:8]
         (SITE / page_name(e[0])).write_text(render_exam(e, items, related), encoding="utf-8")
-        written.append(page_name(e[0]))
+        # Template pages: open to visitors, but noindex and out of the sitemap
+        # (AdSense "low value content"). Give an exam a full written page to index it.
+        count += 1
     (SITE / "all-exams.html").write_text(render_hub(), encoding="utf-8")
     written.append("all-exams.html")
     add_to_sitemap(written)
-    print(f"Exam pages generated: {len(written)}")
+    print(f"Exam pages generated: {count} (noindex) + {len(written)} indexed")
 
 
 if __name__ == "__main__":

@@ -218,7 +218,7 @@ def render_state(state, portals, items):
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{esc(desc)}">
-<meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="{url}">
+<meta name="robots" content="noindex,follow"><link rel="canonical" href="{url}">
 <meta name="theme-color" content="#123c75">
 <meta property="og:type" content="website"><meta property="og:title" content="{esc(title_plain)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -234,7 +234,7 @@ def render_state(state, portals, items):
 <article class="prose">
 <nav class="crumbs"><a href="./">Home</a> / <a href="states-exam-results.html">Results by state</a> / {esc(state)}</nav>
 <h2 style="font-size:1.6rem">{esc(state)} exam results, admit cards and government job notifications</h2>
-<p class="byline">By GoResultHub Editorial Team &middot; Updated {TODAY_TXT}</p>
+<p class="byline">Notice list compiled automatically by GoResultHub &middot; Updated {TODAY_TXT}</p>
 <p>This page collects exam and recruitment notices from official {esc(state)} sources: the state public service commission, recruitment and police boards, the school board and universities. {intro_stats} Each notice links to its official source, so you can confirm it before acting on it.</p>
 {f'<div class="chips">{chips}</div>' if chips else ''}
 <h2 id="portals">Official {esc(state)} exam and recruitment websites</h2>
@@ -340,17 +340,17 @@ def add_to_sitemap(paths):
 def main():
     states, portals = load_states()
     items = load_items()
-    written = []
+    written, count = [], 0
     for s in states:
         if len(state_notices(s, items)) < MIN_NOTICES:
             (SITE / page_name(s)).write_text(render_redirect(s), encoding="utf-8")
             continue
         (SITE / page_name(s)).write_text(render_state(s, portals, items), encoding="utf-8")
-        written.append(page_name(s))
+        count += 1  # template page: noindex and out of the sitemap
     (SITE / "states-exam-results.html").write_text(render_hub(states, items, portals), encoding="utf-8")
     written.append("states-exam-results.html")
     add_to_sitemap(written)
-    print(f"State pages generated: {len(written)}")
+    print(f"State pages generated: {count} (noindex) + {len(written)} indexed")
 
 
 if __name__ == "__main__":

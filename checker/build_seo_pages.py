@@ -71,8 +71,8 @@ POPULAR = [
 ]
 BASE_SITEMAP = [
     "/", "/latest-results.html", "/admit-cards.html", "/answer-keys.html", "/latest-jobs.html", "/state.html", "/how-to-check-exam-results.html",
-    "/state-board-results.html", "/entrance-exam-updates.html",
-    "/central-government-exams.html", "/about.html", "/contact.html",
+    "/percentile-and-normalisation-guide.html", "/document-verification-checklist.html",
+    "/about.html", "/contact.html",
     "/editorial-policy.html", "/privacy.html", "/disclaimer.html", "/terms.html",
     "/guides.html", "/how-to-check-upsc-result.html", "/ibps-po-clerk-selection-process.html",
     "/how-to-check-ca-exam-result.html", "/ielts-score-guide.html", "/gre-score-guide.html",
@@ -455,7 +455,7 @@ def inject_homepage(items):
         return
     text = path.read_text(encoding="utf-8")
     rows = "".join(
-        '<li>' + item_link(it, esc(short(it.get("title") or it.get("exam"), 140))) + ' '
+        '<li>' + item_link(it, esc(short(clean_title(it.get("title") or it.get("exam")) or it.get("title"), 140))) + ' '
         f'<small>{esc(short(it.get("source_name") or it.get("authority") or "Official source", 50))}</small></li>'
         for it in items[:HOME_LATEST])
     block = (f'{START}<div class="seo-static-latest"><ul style="list-style:none;padding:0;margin:0;line-height:1.9">{rows}</ul>'
@@ -467,7 +467,31 @@ def inject_homepage(items):
         if marker not in text:
             return
         text = text.replace(marker, block + marker, 1)
+    text = fill_placeholders(text, items)
     path.write_text(text, encoding="utf-8")
+
+
+ALERT_START, ALERT_END = "<!--ALERTS-START-->", "<!--ALERTS-END-->"
+
+
+def fill_placeholders(text, items):
+    """Replace "Loading..." text with real notices, so visitors and reviewers without
+    JavaScript never see an empty section. app.js replaces these rows when it runs."""
+    rows = "".join(
+        '<article class="priority-exam-row"><span class="priority-exam-tag">'
+        + esc(str(it.get("category") or "update").replace("_", " ").title())
+        + '</span><div class="priority-exam-copy">'
+        + item_link(it, esc(short(clean_title(it.get("title") or it.get("exam")) or it.get("title"), 140)))
+        + f'<small>{esc(short(it.get("source_name") or it.get("authority") or "Official source", 60))}</small></div></article>'
+        for it in items[:8])
+    if rows:
+        block = ALERT_START + rows + ALERT_END
+        if ALERT_START in text and ALERT_END in text:
+            text = re.sub(re.escape(ALERT_START) + r".*?" + re.escape(ALERT_END), lambda _m: block, text, flags=re.S)
+        else:
+            text = text.replace('<p class="priority-empty">Loading the latest exam alerts\u2026</p>', block, 1)
+    text = text.replace("Loading latest scan status\u2026", "Official exam websites are checked through the day.")
+    return text.replace(END + '<div class="empty">Loading updates\u2026</div>', END, 1)
 
 
 # ---------------------------------------------------------------------------
@@ -479,7 +503,7 @@ _CLEAN_PATTERNS = [
     r"\bcl\w{1,3}k\s+here\s+(?:to|for)\s+(?:view/?\s*)?(?:down\w*|view|check|see|apply)?\s*(?:the\s+)?",
     r"\bcl\w{1,3}k\s+here\b", r"format:\s*pdf.*$", r"\bpdf\s*\(\s*[\d.]+\s*[km]b\s*\)", r"\(\s*[\d.]+\s*[km]b\s*\)",
     r"\barrow_right_alt\b", r"^\s*20\d\d\s+\d{1,2}\s+(?:st|nd|rd|th)\s+[a-z]{3}\b", r"\bposted on [a-z]{3} \d{1,2}, 20\d\d$",
-    r"\s*-?\s*\bpdf size\b.*$", r"\bnew\s+picture_.*$", r"\bnew\s+\d.*$", r"\bview\s*$", r"^\s*\d{1,2}\s+[a-z]{3}\s+(?=[a-z])",
+    r"\s*-?\s*\bpdf size\b.*$", r"\s*-?\s*(?:\bregarding\b)?\s*,?\s*\bpdf,?\s*[\d.]+\s*[km]b\b.*$", r"\s*-\s*regarding\b(?=\W*(?:new!?)?\W*$)", r"\bnew\s+picture_.*$", r"\bnew\s+\d.*$", r"\bview\s*$", r"^\s*\d{1,2}\s+[a-z]{3}\s+(?=[a-z])",
     r"open in your browser.*$", r"\bread\s+more\b", r"\bview\s+details?\b", r"\bnew!?$", r"\bnew!",
     r"^\s*(?:\d{1,2}[./-]\d{1,2}[./-]\d{2,4}|\d{1,2}\s+\d{1,2}\s+\w{3}\s+\d{4}|\d{1,2}\s+\w{3,9},?\s+\d{4})\s*[-:|–]?\s*",
     r"^\s*\d{1,3}\s+(?=[A-Za-z])", r"^\s*\d{1,3}[.)]\s*",
@@ -501,7 +525,7 @@ def clean_title(value):
         out = []
         for w in text.split():
             core = re.sub(r"[^A-Za-z]", "", w)
-            if len(core) <= 4 and core.upper() not in {x.upper() for x in small}:
+            if (len(core) <= 4 or re.search(r"[&/_]", w)) and core.upper() not in {x.upper() for x in small}:
                 out.append(w)  # keep acronyms such as PCS, SSC, UPSC
             elif core.lower() in small and out:
                 out.append(w.lower())
@@ -574,6 +598,8 @@ HOME_GUIDES = [
     ("ibps-po-2026.html", "IBPS PO 2026", "Vacancies raised to 8,302; final result expected in January"),
     ("upsc-cse-2026.html", "UPSC Civil Services 2026", "Interviews resume on 4 January: dates and next steps"),
     ("neet-ug-2027.html", "NEET UG 2027", "What is announced so far, and what is not"),
+    ("percentile-and-normalisation-guide.html", "Percentile and normalisation", "Worked examples: what your score really means"),
+    ("document-verification-checklist.html", "Document verification", "Checklist and the mistakes that cost candidates a place"),
     ("result-website-not-opening.html", "Result website not opening?", "Safe things to try on result day"),
 ]
 HOME_ROWS = 6   # notices per box on the homepage
