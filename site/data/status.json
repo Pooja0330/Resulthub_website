@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-31T14:21:02.392717+00:00",
-  "scan_started_at": "2026-12-31T14:15:51.043950+00:00",
+  "last_checked_at": "2026-12-31T14:26:15.570237+00:00",
+  "scan_started_at": "2026-12-31T14:22:38.639369+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 40,
-  "sources_failed": 30,
+  "sources_succeeded": 39,
+  "sources_failed": 31,
   "new_candidates": 0,
-  "recovered_records": 60,
-  "telegram_posts_sent": 4,
+  "recovered_records": 76,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 665,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 95, SSLError: 26, HTTPError: 24, ConnectionError: 21, ValueError: 4",
+  "failure_types": "ConnectTimeout: 96, SSLError: 26, ConnectionError: 25, HTTPError: 25, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -181,6 +181,14 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "drdo-careers",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "drdo-rac",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "du-exam-results-archive",
       "error_type": "HTTPError"
     },
@@ -189,7 +197,23 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "esic-recruitment",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "gail-careers",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "goa-psc",
+      "error_type": "HTTPError"
+    },
+    {
+      "source_id": "gpsc",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "gujarat-gsssb",
       "error_type": "ConnectionError"
     },
     {
