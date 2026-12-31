@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-31T20:28:02.109636+00:00",
-  "scan_started_at": "2026-12-31T20:21:12.437756+00:00",
+  "last_checked_at": "2026-12-31T20:35:18.097900+00:00",
+  "scan_started_at": "2026-12-31T20:29:47.417419+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 44,
   "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 70,
+  "recovered_records": 43,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 667,
@@ -47,6 +47,10 @@
     {
       "source_id": "andhra-university",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ap-cets",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-police",
@@ -118,7 +122,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bsf-recruitment",
@@ -431,10 +435,6 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
