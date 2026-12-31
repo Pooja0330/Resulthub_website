@@ -564,14 +564,14 @@ def grid_rank(item):
 # Guides and full exam pages shown first on the homepage, above the notice boxes.
 HOME_GUIDES = [
     ("ca-exam-january-2027.html", "CA January 2027", "Admit card is out: paper dates, timings and passing marks"),
-    ("rrb-ntpc-2026.html", "RRB NTPC 2026", "Undergraduate city slip is out, plus CBT 1 dates and admit card timing"),
-    ("jee-main-2027.html", "JEE Main 2027", "City slip on 30 December, exam-day timings and percentile explained"),
+    ("rrb-ntpc-2026.html", "RRB NTPC 2026", "Undergraduate admit card is out for 2 January, plus city slips and CBT 1 dates"),
+    ("jee-main-2027.html", "JEE Main 2027", "City slip is out; admit card on 13 January, timings and percentile"),
+    ("sbi-po-2026.html", "SBI PO 2026", "Final result is out: how to check it and what comes next"),
     ("cat-2026.html", "CAT 2026 result", "Result is out: scorecard, percentile and next steps"),
     ("gate-2027.html", "GATE 2027", "Paper-wise schedule is out, with a study plan"),
     ("cbse-board-exam-2027.html", "CBSE board exams 2027", "Class 10 and 12 dates, with free days before each paper"),
     ("ssc-cgl-2026.html", "SSC CGL 2026", "Tier 1 result status and what comes next"),
     ("ibps-po-2026.html", "IBPS PO 2026", "Vacancies raised to 8,302; final result expected in January"),
-    ("sbi-po-2026.html", "SBI PO 2026", "Interview stage and final merit rules"),
     ("upsc-cse-2026.html", "UPSC Civil Services 2026", "Interviews resume on 4 January: dates and next steps"),
     ("neet-ug-2027.html", "NEET UG 2027", "What is announced so far, and what is not"),
     ("result-website-not-opening.html", "Result website not opening?", "Safe things to try on result day"),
