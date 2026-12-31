@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-31T02:36:35.005108+00:00",
-  "scan_started_at": "2026-12-31T02:32:48.065330+00:00",
+  "last_checked_at": "2026-12-31T02:43:47.108069+00:00",
+  "scan_started_at": "2026-12-31T02:38:27.445560+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 94,
+  "recovered_records": 76,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 666,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 103, ConnectionError: 26, SSLError: 26, HTTPError: 24, ReadTimeout: 4",
+  "failure_types": "ConnectTimeout: 103, ConnectionError: 26, HTTPError: 24, SSLError: 24, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -261,14 +261,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-csa-xvi",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-po-mt",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "ibps-rrb",
       "error_type": "SSLError"
     },
@@ -307,10 +299,6 @@
     {
       "source_id": "indian-navy-jobs",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "indiapost-recruitment",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "itbp-recruitment",
