@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-31T16:30:47.053596+00:00",
-  "scan_started_at": "2026-12-31T16:25:38.963607+00:00",
+  "last_checked_at": "2026-12-31T16:46:52.962930+00:00",
+  "scan_started_at": "2026-12-31T16:32:33.229173+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 32,
+  "sources_failed": 38,
   "new_candidates": 0,
-  "recovered_records": 63,
+  "recovered_records": 36,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 665,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, ConnectionError: 27, HTTPError: 26, SSLError: 20, ValueError: 4",
+  "failure_types": "ConnectTimeout: 100, HTTPError: 27, ConnectionError: 26, SSLError: 22, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -42,15 +42,11 @@
     },
     {
       "source_id": "andhra-board",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "andhra-university",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "ap-cets",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-police",
@@ -66,7 +62,7 @@
     },
     {
       "source_id": "appsc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "apsc",
@@ -89,12 +85,24 @@
       "error_type": "ValueError"
     },
     {
+      "source_id": "bel-careers",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "bihar-daroga",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "bihar-state-health-society-results-archive",
       "error_type": "SSLError"
     },
     {
       "source_id": "bitsat",
       "error_type": "ValueError"
+    },
+    {
+      "source_id": "bob-careers",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "boi-recruitment",
@@ -111,6 +119,10 @@
     {
       "source_id": "bseb",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "bsf-recruitment",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "bssc",
@@ -399,6 +411,10 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
