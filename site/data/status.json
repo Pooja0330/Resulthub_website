@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2026-12-31T13:00:12.205253+00:00",
-  "scan_started_at": "2026-12-31T12:56:27.998634+00:00",
+  "last_checked_at": "2026-12-31T13:07:41.776658+00:00",
+  "scan_started_at": "2026-12-31T13:02:27.074634+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 73,
-  "telegram_posts_sent": 0,
+  "recovered_records": 46,
+  "telegram_posts_sent": 4,
   "alerts_pending": 0,
   "alerts_held_for_review": 665,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, SSLError: 27, ConnectionError: 24, HTTPError: 24, ValueError: 4",
+  "failure_types": "ConnectTimeout: 97, HTTPError: 24, SSLError: 24, ConnectionError: 22, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -169,10 +169,6 @@
       "error_type": "ValueError"
     },
     {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "coast-guard-home",
       "error_type": "SSLError"
     },
@@ -237,35 +233,15 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "hpsc",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "hpssc",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "ibps-calendar",
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-po-mt",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-recent-updates",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-recruitment",
+      "source_id": "ibps-careers",
       "error_type": "HTTPError"
     },
     {
       "source_id": "ibps-rrb",
-      "error_type": "SSLError"
-    },
-    {
-      "source_id": "ibps-spl-xvi",
       "error_type": "SSLError"
     },
     {
