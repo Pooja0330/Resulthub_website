@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-31T11:27:26.109900+00:00",
-  "scan_started_at": "2026-12-31T11:24:28.745388+00:00",
+  "last_checked_at": "2026-12-31T11:35:37.168915+00:00",
+  "scan_started_at": "2026-12-31T11:29:32.383789+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 39,
-  "sources_failed": 31,
+  "sources_succeeded": 34,
+  "sources_failed": 36,
   "new_candidates": 0,
-  "recovered_records": 91,
+  "recovered_records": 56,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 665,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, SSLError: 27, ConnectionError: 23, HTTPError: 22, ValueError: 4",
+  "failure_types": "ConnectTimeout: 101, SSLError: 28, ConnectionError: 26, HTTPError: 22, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -217,6 +217,18 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "gpsc",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "gujarat-gsssb",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "gujarat-ojas",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "haryana-psc",
       "error_type": "ConnectTimeout"
     },
@@ -225,8 +237,16 @@
       "error_type": "HTTPError"
     },
     {
+      "source_id": "hpbose-results",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "hppsc",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "hpsc",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "hpssc",
@@ -234,6 +254,10 @@
     },
     {
       "source_id": "ibps-calendar",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-po-mt",
       "error_type": "SSLError"
     },
     {
@@ -407,6 +431,10 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
