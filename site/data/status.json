@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-31T14:31:06.279806+00:00",
-  "scan_started_at": "2026-12-31T14:27:28.679254+00:00",
+  "last_checked_at": "2026-12-31T14:35:59.409451+00:00",
+  "scan_started_at": "2026-12-31T14:32:25.627076+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 36,
-  "sources_failed": 34,
+  "sources_succeeded": 41,
+  "sources_failed": 29,
   "new_candidates": 0,
-  "recovered_records": 60,
+  "recovered_records": 76,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 665,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, HTTPError: 25, SSLError: 25, ConnectionError: 24, ValueError: 4",
+  "failure_types": "ConnectTimeout: 101, SSLError: 27, ConnectionError: 25, HTTPError: 25, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -301,12 +301,24 @@
       "error_type": "SSLError"
     },
     {
+      "source_id": "jadavpur-university",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "jkbose",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "jkbose-results",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "jkpsc",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "jkssb",
+      "error_type": "SSLError"
     },
     {
       "source_id": "karnataka-board",
