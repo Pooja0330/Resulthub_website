@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2027-01-01T17:17:39.494755+00:00",
-  "scan_started_at": "2027-01-01T17:12:38.175271+00:00",
+  "last_checked_at": "2027-01-01T17:22:56.729050+00:00",
+  "scan_started_at": "2027-01-01T17:19:04.657612+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 42,
-  "sources_failed": 28,
+  "sources_succeeded": 36,
+  "sources_failed": 34,
   "new_candidates": 0,
-  "recovered_records": 63,
+  "recovered_records": 62,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 670,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 82
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, ConnectionError: 28, SSLError: 25, HTTPError: 24, ValueError: 5",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 28, SSLError: 26, HTTPError: 24, ValueError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -118,7 +118,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bsf-recruitment",
@@ -225,10 +225,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "hal-careers",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "haryana-psc",
       "error_type": "ConnectTimeout"
     },
@@ -254,6 +250,10 @@
     },
     {
       "source_id": "ibps-calendar",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-csa-xvi",
       "error_type": "SSLError"
     },
     {
