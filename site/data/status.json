@@ -1,13 +1,13 @@
 {
-  "last_checked_at": "2027-01-01T14:29:15.179441+00:00",
-  "scan_started_at": "2027-01-01T14:26:27.335005+00:00",
-  "sources_enabled": 32,
-  "sources_succeeded": 28,
-  "sources_failed": 4,
+  "last_checked_at": "2027-01-01T14:38:37.988625+00:00",
+  "scan_started_at": "2027-01-01T14:34:51.456256+00:00",
+  "sources_enabled": 70,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 34,
+  "recovered_records": 69,
   "telegram_posts_sent": 0,
-  "alerts_pending": 2,
+  "alerts_pending": 0,
   "alerts_held_for_review": 670,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 82
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 91, HTTPError: 22, ConnectionError: 21, SSLError: 20, ValueError: 4",
+  "failure_types": "ConnectTimeout: 94, HTTPError: 23, ConnectionError: 22, SSLError: 21, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -137,7 +137,15 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "cgbse",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "cgbse-results",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "cgpsc",
       "error_type": "ConnectTimeout"
     },
     {
@@ -162,7 +170,7 @@
     },
     {
       "source_id": "hal-careers",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "haryana-psc",
@@ -175,6 +183,10 @@
     {
       "source_id": "hppsc",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "hpssc",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ibps-calendar",
@@ -223,6 +235,14 @@
     {
       "source_id": "jkbose-results",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "jkpsc",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "jkssb",
+      "error_type": "SSLError"
     },
     {
       "source_id": "karnataka-board",
@@ -367,6 +387,10 @@
     {
       "source_id": "pnb-recruitment",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "pondicherry-university-old-results",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "punjab-psc",
@@ -606,6 +630,10 @@
     },
     {
       "source_id": "tspsc",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "uceed",
       "error_type": "ConnectionError"
     },
     {
