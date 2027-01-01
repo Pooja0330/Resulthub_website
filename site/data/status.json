@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2027-01-01T09:07:57.568888+00:00",
-  "scan_started_at": "2027-01-01T09:02:39.444047+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
-  "new_candidates": 0,
-  "recovered_records": 55,
-  "telegram_posts_sent": 0,
+  "last_checked_at": "2027-01-01T09:13:18.451372+00:00",
+  "scan_started_at": "2027-01-01T08:55:53.267297+00:00",
+  "sources_enabled": 368,
+  "sources_succeeded": 214,
+  "sources_failed": 154,
+  "new_candidates": 6,
+  "recovered_records": 374,
+  "telegram_posts_sent": 3,
   "alerts_pending": 0,
   "alerts_held_for_review": 670,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 82
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, ConnectionError: 33, HTTPError: 25, SSLError: 24, ValueError: 4",
+  "failure_types": "ConnectTimeout: 103, ConnectionError: 28, SSLError: 25, HTTPError: 23, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -50,7 +50,7 @@
     },
     {
       "source_id": "ap-police",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ap-psc",
@@ -106,7 +106,7 @@
     },
     {
       "source_id": "bob-careers",
-      "error_type": "TimeoutError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "boi-recruitment",
@@ -226,7 +226,7 @@
     },
     {
       "source_id": "hal-careers",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "haryana-psc",
@@ -242,7 +242,7 @@
     },
     {
       "source_id": "hppsc",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "hpsc",
@@ -250,11 +250,7 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "hssc",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ibps-calendar",
@@ -309,10 +305,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "jharkhand-psc",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "jkbose",
       "error_type": "ConnectTimeout"
     },
@@ -351,10 +343,6 @@
     {
       "source_id": "kerala-board-official",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "kerala-devaswom",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "kerala-university",
@@ -437,6 +425,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
+    },
+    {
       "source_id": "ntpc-careers",
       "error_type": "ValueError"
     },
@@ -477,10 +469,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "pondicherry-university-old-results",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "punjab-psc",
       "error_type": "ConnectTimeout"
     },
@@ -498,7 +486,7 @@
     },
     {
       "source_id": "rajasthan-university",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "resultbharat-syllabus",
@@ -605,10 +593,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "rrc-central",
-      "error_type": "ValueError"
-    },
-    {
       "source_id": "rrc-ecr",
       "error_type": "ConnectTimeout"
     },
@@ -641,10 +625,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "rrc-western",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "rrcb-central",
       "error_type": "ConnectTimeout"
     },
@@ -662,7 +642,7 @@
     },
     {
       "source_id": "sikkim-university",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ssc",
@@ -694,7 +674,7 @@
     },
     {
       "source_id": "tnmrbrecruit",
-      "error_type": "ConnectTimeout"
+      "error_type": "SSLError"
     },
     {
       "source_id": "tnpsc",
