@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2027-01-01T19:23:39.092613+00:00",
-  "scan_started_at": "2027-01-01T19:21:06.468054+00:00",
+  "last_checked_at": "2027-01-01T19:28:30.089800+00:00",
+  "scan_started_at": "2027-01-01T19:25:07.022021+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 40,
+  "sources_failed": 30,
   "new_candidates": 0,
-  "recovered_records": 48,
+  "recovered_records": 66,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 670,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 82
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, ConnectionError: 30, HTTPError: 25, SSLError: 25, ValueError: 3",
+  "failure_types": "ConnectTimeout: 100, ConnectionError: 35, HTTPError: 25, SSLError: 24, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -85,12 +85,20 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "bceceb",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "bel-careers",
       "error_type": "SSLError"
     },
     {
       "source_id": "bihar-daroga",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "bihar-police",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bihar-state-health-society-results-archive",
@@ -107,6 +115,10 @@
     {
       "source_id": "boi-recruitment",
       "error_type": "HTTPError"
+    },
+    {
+      "source_id": "bpsc",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bse-ap",
@@ -126,7 +138,11 @@
     },
     {
       "source_id": "bssc",
-      "error_type": "SSLError"
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "btsc",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "cbse-previous-years-results",
@@ -183,6 +199,10 @@
     {
       "source_id": "coast-guard-recruitment",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "csvtu-university",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "drdo-careers",
