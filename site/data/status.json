@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2027-01-01T23:40:16.968440+00:00",
-  "scan_started_at": "2027-01-01T23:35:48.022831+00:00",
+  "last_checked_at": "2027-01-01T23:46:21.887120+00:00",
+  "scan_started_at": "2027-01-01T23:42:03.790141+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 91,
+  "recovered_records": 66,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 670,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 82
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 104, ConnectionError: 29, SSLError: 24, HTTPError: 22, ValueError: 4",
+  "failure_types": "ConnectTimeout: 104, ConnectionError: 28, SSLError: 25, HTTPError: 22, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -122,7 +122,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bsf-recruitment",
@@ -257,12 +257,16 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-rrb",
+      "source_id": "ibps-careers",
+      "error_type": "HTTPError"
+    },
+    {
+      "source_id": "ibps-po-mt",
       "error_type": "SSLError"
     },
     {
-      "source_id": "ibps-rrb-xv",
-      "error_type": "HTTPError"
+      "source_id": "ibps-rrb",
+      "error_type": "SSLError"
     },
     {
       "source_id": "indian-airforce-afcat",
