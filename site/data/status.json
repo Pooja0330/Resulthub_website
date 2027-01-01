@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2027-01-01T20:54:16.389856+00:00",
-  "scan_started_at": "2027-01-01T20:49:54.712550+00:00",
+  "last_checked_at": "2027-01-01T21:00:40.217268+00:00",
+  "scan_started_at": "2027-01-01T20:55:55.601981+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 66,
+  "recovered_records": 70,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 670,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 82
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, ConnectionError: 30, SSLError: 25, HTTPError: 24, ReadTimeout: 3",
+  "failure_types": "ConnectTimeout: 100, ConnectionError: 30, SSLError: 25, HTTPError: 24, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -183,10 +183,6 @@
     {
       "source_id": "coast-guard-recruitment",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "csvtu-university",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "drdo-careers",
