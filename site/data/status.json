@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2027-01-01T16:25:56.065764+00:00",
-  "scan_started_at": "2027-01-01T16:19:03.803367+00:00",
+  "last_checked_at": "2027-01-01T16:30:34.317256+00:00",
+  "scan_started_at": "2027-01-01T16:27:32.594744+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 39,
+  "sources_failed": 31,
   "new_candidates": 0,
-  "recovered_records": 68,
+  "recovered_records": 62,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 670,
@@ -118,7 +118,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bsf-recruitment",
@@ -171,10 +171,6 @@
     {
       "source_id": "cisf-recruitment",
       "error_type": "ValueError"
-    },
-    {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "coast-guard-home",
@@ -411,10 +407,6 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
