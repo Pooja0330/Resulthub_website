@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2027-01-01T17:41:16.232421+00:00",
-  "scan_started_at": "2027-01-01T17:22:50.071972+00:00",
-  "sources_enabled": 368,
-  "sources_succeeded": 213,
-  "sources_failed": 155,
-  "new_candidates": 1,
-  "recovered_records": 373,
-  "telegram_posts_sent": 1,
+  "last_checked_at": "2027-01-01T17:44:39.345449+00:00",
+  "scan_started_at": "2027-01-01T17:39:28.253185+00:00",
+  "sources_enabled": 70,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
+  "new_candidates": 0,
+  "recovered_records": 42,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 670,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 82
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 99, ConnectionError: 29, SSLError: 26, HTTPError: 24, TimeoutError: 3",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 28, SSLError: 25, HTTPError: 24, ValueError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -82,7 +82,7 @@
     },
     {
       "source_id": "assam-rifles",
-      "error_type": "ConnectTimeout"
+      "error_type": "ValueError"
     },
     {
       "source_id": "bel-careers",
@@ -98,7 +98,7 @@
     },
     {
       "source_id": "bitsat",
-      "error_type": "SSLError"
+      "error_type": "ValueError"
     },
     {
       "source_id": "bob-careers",
@@ -118,7 +118,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bsf-recruitment",
@@ -246,7 +246,7 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ibps-calendar",
@@ -397,6 +397,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "nagaland-psc",
+      "error_type": "ReadTimeout"
+    },
+    {
       "source_id": "naval-coastguard-jobs",
       "error_type": "SSLError"
     },
@@ -419,14 +423,6 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nta-data-public-notices",
-      "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
@@ -454,11 +450,7 @@
     },
     {
       "source_id": "ossc",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "osssc",
-      "error_type": "SSLError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "patna-university",
@@ -490,6 +482,10 @@
     },
     {
       "source_id": "rajasthan-rssb",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rajasthan-university",
       "error_type": "ConnectTimeout"
     },
     {
@@ -645,6 +641,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "sikkim-university",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "ssc",
       "error_type": "ConnectTimeout"
     },
@@ -674,7 +674,7 @@
     },
     {
       "source_id": "tnmrbrecruit",
-      "error_type": "ConnectTimeout"
+      "error_type": "SSLError"
     },
     {
       "source_id": "tnpsc",
