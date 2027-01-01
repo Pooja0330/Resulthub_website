@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2027-01-01T00:39:44.048266+00:00",
-  "scan_started_at": "2027-01-01T00:35:56.159964+00:00",
+  "last_checked_at": "2027-01-01T00:46:35.364261+00:00",
+  "scan_started_at": "2027-01-01T00:41:31.881620+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
-  "new_candidates": 3,
-  "recovered_records": 74,
-  "telegram_posts_sent": 3,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
+  "new_candidates": 0,
+  "recovered_records": 66,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 667,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 81
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, ConnectionError: 28, HTTPError: 24, SSLError: 24, ValueError: 5",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 28, SSLError: 26, HTTPError: 25, ValueError: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -189,10 +189,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "du",
-      "error_type": "ReadTimeout"
-    },
-    {
       "source_id": "du-exam-results-archive",
       "error_type": "HTTPError"
     },
@@ -253,7 +249,19 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "hssc",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "ibps-calendar",
+      "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-careers",
+      "error_type": "HTTPError"
+    },
+    {
+      "source_id": "ibps-po-mt",
       "error_type": "SSLError"
     },
     {
