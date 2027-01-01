@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2027-01-01T00:15:26.542695+00:00",
-  "scan_started_at": "2027-01-01T00:12:21.093380+00:00",
+  "last_checked_at": "2027-01-01T00:23:17.280961+00:00",
+  "scan_started_at": "2027-01-01T00:17:20.613650+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
-  "new_candidates": 9,
-  "recovered_records": 91,
-  "telegram_posts_sent": 8,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
+  "new_candidates": 3,
+  "recovered_records": 88,
+  "telegram_posts_sent": 3,
   "alerts_pending": 0,
   "alerts_held_for_review": 667,
   "held_alert_reasons": {
@@ -351,6 +351,10 @@
     {
       "source_id": "kerala-board-official",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "kerala-devaswom",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "kerala-university",
