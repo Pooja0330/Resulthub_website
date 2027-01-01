@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2027-01-01T02:52:15.362348+00:00",
-  "scan_started_at": "2027-01-01T02:47:39.135929+00:00",
+  "last_checked_at": "2027-01-01T02:58:33.491528+00:00",
+  "scan_started_at": "2027-01-01T02:53:35.095038+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
-  "new_candidates": 0,
-  "recovered_records": 56,
-  "telegram_posts_sent": 0,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
+  "new_candidates": 3,
+  "recovered_records": 69,
+  "telegram_posts_sent": 3,
   "alerts_pending": 0,
   "alerts_held_for_review": 668,
   "held_alert_reasons": {
@@ -499,6 +499,10 @@
     {
       "source_id": "rajasthan-rssb",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rajasthan-university",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "resultbharat-syllabus",
