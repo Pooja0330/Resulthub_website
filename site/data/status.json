@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2027-01-01T20:43:31.960764+00:00",
-  "scan_started_at": "2027-01-01T20:37:51.255461+00:00",
+  "last_checked_at": "2027-01-01T20:48:31.561384+00:00",
+  "scan_started_at": "2027-01-01T20:44:43.691611+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 55,
+  "recovered_records": 61,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 670,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 82
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, ConnectionError: 30, SSLError: 25, HTTPError: 24, ValueError: 3",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 30, SSLError: 25, HTTPError: 24, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -461,6 +461,10 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "panjab-university",
+      "error_type": "ReadTimeout"
+    },
+    {
       "source_id": "patna-university",
       "error_type": "SSLError"
     },
@@ -594,6 +598,10 @@
     },
     {
       "source_id": "rrb-trivandrum",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "rrc-eastern",
       "error_type": "ConnectTimeout"
     },
     {
