@@ -1,24 +1,24 @@
 {
-  "last_checked_at": "2027-01-01T12:02:08.526512+00:00",
-  "scan_started_at": "2027-01-01T11:56:03.341604+00:00",
-  "sources_enabled": 32,
-  "sources_succeeded": 30,
-  "sources_failed": 2,
+  "last_checked_at": "2027-01-01T12:06:20.166283+00:00",
+  "scan_started_at": "2027-01-01T12:01:52.389009+00:00",
+  "sources_enabled": 70,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 41,
-  "telegram_posts_sent": 0,
-  "alerts_pending": 12,
-  "alerts_held_for_review": 669,
+  "recovered_records": 42,
+  "telegram_posts_sent": 1,
+  "alerts_pending": 0,
+  "alerts_held_for_review": 670,
   "held_alert_reasons": {
     "Pre-launch backlog: publication date/current status not independently verified; review before public posting.": 17,
     "Generic navigation or irrelevant title; held for review.": 112,
-    "Existing backlog held for review after stricter filtering.": 240,
+    "Existing backlog held for review after stricter filtering.": 241,
     "Generic, irrelevant, or unclassifiable title; held for review.": 31,
     "Generic, irrelevant, speculative, or unclassifiable title.": 187,
     "Explicitly dated notice is outside the live 90-day window.": 82
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 94, HTTPError: 23, SSLError: 22, ConnectionError: 18, ValueError: 2",
+  "failure_types": "ConnectTimeout: 95, HTTPError: 23, SSLError: 21, ConnectionError: 19, ValueError: 2",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -118,7 +118,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bsf-recruitment",
@@ -146,6 +146,10 @@
     },
     {
       "source_id": "cgbse-results",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "cgpsc",
       "error_type": "ConnectTimeout"
     },
     {
@@ -187,6 +191,10 @@
     {
       "source_id": "ibps-calendar",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-careers",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "ibps-rrb",
@@ -357,10 +365,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "osssc",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "patna-university",
       "error_type": "SSLError"
     },
@@ -391,10 +395,6 @@
     {
       "source_id": "rajasthan-university",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "ranchi-university",
-      "error_type": "HTTPError"
     },
     {
       "source_id": "resultbharat-syllabus",
