@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2027-01-01T13:48:02.529308+00:00",
-  "scan_started_at": "2027-01-01T13:37:54.673982+00:00",
+  "last_checked_at": "2027-01-01T13:53:25.219986+00:00",
+  "scan_started_at": "2027-01-01T13:49:36.751610+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 40,
-  "sources_failed": 30,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 55,
+  "recovered_records": 42,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 670,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 82
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 102, SSLError: 29, ConnectionError: 27, HTTPError: 24, TimeoutError: 5",
+  "failure_types": "ConnectTimeout: 102, SSLError: 29, ConnectionError: 28, HTTPError: 24, TimeoutError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -429,19 +429,11 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "nta",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
     },
     {
       "source_id": "nta-data-public-notices",
-      "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
       "error_type": "TimeoutError"
     },
     {
@@ -730,6 +722,10 @@
     },
     {
       "source_id": "tspsc",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "uceed",
       "error_type": "ConnectionError"
     },
     {
