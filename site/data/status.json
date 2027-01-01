@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2027-01-01T14:38:37.988625+00:00",
-  "scan_started_at": "2027-01-01T14:34:51.456256+00:00",
+  "last_checked_at": "2027-01-01T14:42:46.128319+00:00",
+  "scan_started_at": "2027-01-01T14:39:56.085185+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 34,
+  "sources_failed": 36,
   "new_candidates": 0,
-  "recovered_records": 69,
-  "telegram_posts_sent": 0,
+  "recovered_records": 32,
+  "telegram_posts_sent": 2,
   "alerts_pending": 0,
   "alerts_held_for_review": 670,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 82
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 94, HTTPError: 23, ConnectionError: 22, SSLError: 21, ValueError: 4",
+  "failure_types": "ConnectTimeout: 93, HTTPError: 23, ConnectionError: 22, SSLError: 21, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -33,16 +33,20 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "amu",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "andaman-administration",
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "andhra-university",
+      "source_id": "andhra-board",
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "ap-cets",
-      "error_type": "ConnectionError"
+      "source_id": "andhra-university",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ap-police",
@@ -58,7 +62,7 @@
     },
     {
       "source_id": "appsc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "apsc",
@@ -170,7 +174,7 @@
     },
     {
       "source_id": "hal-careers",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "haryana-psc",
@@ -183,10 +187,6 @@
     {
       "source_id": "hppsc",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "hpssc",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ibps-calendar",
@@ -235,14 +235,6 @@
     {
       "source_id": "jkbose-results",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "jkpsc",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "jkssb",
-      "error_type": "SSLError"
     },
     {
       "source_id": "karnataka-board",
