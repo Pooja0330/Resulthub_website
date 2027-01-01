@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2027-01-01T22:18:49.395011+00:00",
-  "scan_started_at": "2027-01-01T22:12:55.977316+00:00",
+  "last_checked_at": "2027-01-01T22:24:29.489934+00:00",
+  "scan_started_at": "2027-01-01T22:20:02.009242+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 98,
+  "recovered_records": 61,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 670,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 82
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, ConnectionError: 30, SSLError: 26, HTTPError: 24, ValueError: 3",
+  "failure_types": "ConnectTimeout: 100, ConnectionError: 30, SSLError: 25, HTTPError: 24, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -455,10 +455,6 @@
     {
       "source_id": "ossc",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "osssc",
-      "error_type": "SSLError"
     },
     {
       "source_id": "patna-university",
