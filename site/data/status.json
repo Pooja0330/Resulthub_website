@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2027-01-01T09:13:50.780242+00:00",
-  "scan_started_at": "2027-01-01T09:09:27.406489+00:00",
+  "last_checked_at": "2027-01-01T09:19:59.635932+00:00",
+  "scan_started_at": "2027-01-01T09:15:26.043059+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 58,
+  "recovered_records": 66,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 670,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 82
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 98, ConnectionError: 32, HTTPError: 25, SSLError: 24, ValueError: 4",
+  "failure_types": "ConnectTimeout: 103, ConnectionError: 27, SSLError: 25, HTTPError: 23, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -50,7 +50,7 @@
     },
     {
       "source_id": "ap-police",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ap-psc",
@@ -102,7 +102,7 @@
     },
     {
       "source_id": "bob-careers",
-      "error_type": "TimeoutError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "boi-recruitment",
@@ -222,7 +222,7 @@
     },
     {
       "source_id": "hal-careers",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "haryana-psc",
@@ -238,7 +238,7 @@
     },
     {
       "source_id": "hppsc",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "hpsc",
@@ -246,11 +246,7 @@
     },
     {
       "source_id": "hpssc",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "hssc",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ibps-calendar",
@@ -305,10 +301,6 @@
       "error_type": "SSLError"
     },
     {
-      "source_id": "jharkhand-psc",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "jkbose",
       "error_type": "ConnectTimeout"
     },
@@ -347,10 +339,6 @@
     {
       "source_id": "kerala-board-official",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "kerala-devaswom",
-      "error_type": "ReadTimeout"
     },
     {
       "source_id": "kerala-university",
@@ -473,10 +461,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "pondicherry-university-old-results",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "punjab-psc",
       "error_type": "ConnectTimeout"
     },
@@ -494,7 +478,7 @@
     },
     {
       "source_id": "rajasthan-university",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "resultbharat-syllabus",
@@ -601,10 +585,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "rrc-central",
-      "error_type": "ValueError"
-    },
-    {
       "source_id": "rrc-ecr",
       "error_type": "ConnectTimeout"
     },
@@ -637,10 +617,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "rrc-western",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "rrcb-central",
       "error_type": "ConnectTimeout"
     },
@@ -658,7 +634,7 @@
     },
     {
       "source_id": "sikkim-university",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ssc",
@@ -690,7 +666,7 @@
     },
     {
       "source_id": "tnmrbrecruit",
-      "error_type": "ConnectTimeout"
+      "error_type": "SSLError"
     },
     {
       "source_id": "tnpsc",
