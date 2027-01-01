@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2027-01-01T06:35:26.827420+00:00",
-  "scan_started_at": "2027-01-01T06:30:48.841129+00:00",
+  "last_checked_at": "2027-01-01T06:42:11.925482+00:00",
+  "scan_started_at": "2027-01-01T06:37:10.703811+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 52,
+  "recovered_records": 59,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 668,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 82
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, ConnectionError: 31, HTTPError: 26, SSLError: 24, ReadTimeout: 4",
+  "failure_types": "ConnectTimeout: 100, ConnectionError: 32, HTTPError: 26, SSLError: 24, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -118,7 +118,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bsf-recruitment",
@@ -487,10 +487,6 @@
     {
       "source_id": "pondicherry-university-old-results",
       "error_type": "HTTPError"
-    },
-    {
-      "source_id": "portal-maharashtra-maharashtra-gov-in",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "punjab-psc",
