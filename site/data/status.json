@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2027-01-01T13:48:45.272005+00:00",
-  "scan_started_at": "2027-01-01T13:45:38.489590+00:00",
-  "sources_enabled": 32,
-  "sources_succeeded": 27,
-  "sources_failed": 5,
+  "last_checked_at": "2027-01-01T14:00:19.727733+00:00",
+  "scan_started_at": "2027-01-01T13:55:21.580141+00:00",
+  "sources_enabled": 70,
+  "sources_succeeded": 33,
+  "sources_failed": 37,
   "new_candidates": 0,
-  "recovered_records": 41,
+  "recovered_records": 42,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 670,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 82
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 104, ConnectionError: 35, HTTPError: 19, SSLError: 17, ValueError: 4",
+  "failure_types": "ConnectTimeout: 112, ConnectionError: 34, HTTPError: 20, SSLError: 20, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -37,8 +37,16 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "andhra-university",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "ap-cets",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "ap-police",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "ap-psc",
@@ -49,7 +57,23 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "appsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "apsc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "arunachal-psc",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "asrb",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "assam-direct",
       "error_type": "ConnectTimeout"
     },
     {
@@ -57,16 +81,24 @@
       "error_type": "ValueError"
     },
     {
-      "source_id": "atma",
-      "error_type": "ConnectionError"
+      "source_id": "bel-careers",
+      "error_type": "SSLError"
     },
     {
       "source_id": "bihar-daroga",
       "error_type": "SSLError"
     },
     {
+      "source_id": "bihar-state-health-society-results-archive",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "bitsat",
       "error_type": "ValueError"
+    },
+    {
+      "source_id": "bob-careers",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "boi-recruitment",
@@ -85,6 +117,14 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "bsf-recruitment",
+      "error_type": "HTTPError"
+    },
+    {
+      "source_id": "bssc",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "cbse-previous-years-results",
       "error_type": "ConnectionError"
     },
@@ -93,16 +133,20 @@
       "error_type": "ConnectionError"
     },
     {
+      "source_id": "ceed",
+      "error_type": "ConnectionError"
+    },
+    {
       "source_id": "cg-vyapam",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "cgbse",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "cgbse-results",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "cgdte-admissions",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "cgpsc",
