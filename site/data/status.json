@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2027-01-02T01:11:15.599620+00:00",
-  "scan_started_at": "2027-01-02T01:06:44.048708+00:00",
+  "last_checked_at": "2027-01-02T01:17:16.916395+00:00",
+  "scan_started_at": "2027-01-02T01:13:03.998652+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
+  "sources_succeeded": 42,
+  "sources_failed": 28,
   "new_candidates": 0,
-  "recovered_records": 75,
+  "recovered_records": 39,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 670,
@@ -47,6 +47,10 @@
     {
       "source_id": "andhra-university",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "ap-cets",
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-police",
@@ -118,7 +122,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bsf-recruitment",
