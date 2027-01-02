@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2027-01-02T01:54:10.824888+00:00",
-  "scan_started_at": "2027-01-02T01:49:06.270052+00:00",
+  "last_checked_at": "2027-01-02T01:58:51.451219+00:00",
+  "scan_started_at": "2027-01-02T01:55:28.635311+00:00",
   "sources_enabled": 70,
   "sources_succeeded": 45,
   "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 40,
+  "recovered_records": 85,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 670,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 82
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 102, ConnectionError: 28, SSLError: 25, HTTPError: 21, ValueError: 4",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 30, SSLError: 25, HTTPError: 21, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -118,7 +118,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bsf-recruitment",
@@ -722,7 +722,7 @@
     },
     {
       "source_id": "upsssc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "utkal-university",
