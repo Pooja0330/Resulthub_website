@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2027-01-02T11:09:42.392765+00:00",
-  "scan_started_at": "2027-01-02T11:01:39.616751+00:00",
+  "last_checked_at": "2027-01-02T11:16:16.434602+00:00",
+  "scan_started_at": "2027-01-02T11:11:16.527273+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 72,
+  "recovered_records": 82,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 670,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 82
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 102, ConnectionError: 30, SSLError: 24, HTTPError: 23, ReadTimeout: 3",
+  "failure_types": "ConnectTimeout: 102, ConnectionError: 25, SSLError: 24, HTTPError: 20, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -42,7 +42,7 @@
     },
     {
       "source_id": "andhra-board",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "andhra-university",
@@ -62,7 +62,7 @@
     },
     {
       "source_id": "appsc",
-      "error_type": "ConnectionError"
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "apsc",
@@ -118,11 +118,11 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "bsf-recruitment",
-      "error_type": "HTTPError"
+      "error_type": "ValueError"
     },
     {
       "source_id": "bssc",
@@ -173,20 +173,12 @@
       "error_type": "ValueError"
     },
     {
-      "source_id": "coal-india-careers",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "coast-guard-home",
       "error_type": "SSLError"
     },
     {
       "source_id": "coast-guard-recruitment",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "columbia-institute-pharmacy-raipur",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "drdo-careers",
@@ -297,14 +289,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "indiapost-gds",
-      "error_type": "ReadTimeout"
-    },
-    {
-      "source_id": "indiapost-recruitment",
-      "error_type": "ReadTimeout"
-    },
-    {
       "source_id": "itbp-recruitment",
       "error_type": "ConnectTimeout"
     },
@@ -353,14 +337,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "kerala-devaswom",
-      "error_type": "ReadTimeout"
-    },
-    {
-      "source_id": "kerala-university",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "kurukshetra-university",
       "error_type": "HTTPError"
     },
@@ -405,10 +381,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "mumbai-university",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "nabard",
       "error_type": "ConnectTimeout"
     },
@@ -418,10 +390,6 @@
     },
     {
       "source_id": "nbems",
-      "error_type": "HTTPError"
-    },
-    {
-      "source_id": "neet-pg",
       "error_type": "HTTPError"
     },
     {
@@ -438,10 +406,6 @@
     },
     {
       "source_id": "nta-data-public-notices",
-      "error_type": "TimeoutError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
       "error_type": "TimeoutError"
     },
     {
@@ -681,10 +645,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "tnea",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "tnmrbrecruit",
       "error_type": "ConnectTimeout"
     },
@@ -715,10 +675,6 @@
     {
       "source_id": "ts-eapcet",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "tspsc",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "uceed",
