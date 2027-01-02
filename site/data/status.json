@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2027-01-02T03:02:49.943427+00:00",
-  "scan_started_at": "2027-01-02T02:59:29.988988+00:00",
+  "last_checked_at": "2027-01-02T03:10:01.167761+00:00",
+  "scan_started_at": "2027-01-02T03:04:25.087941+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 44,
+  "sources_failed": 26,
   "new_candidates": 0,
-  "recovered_records": 66,
+  "recovered_records": 81,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 670,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 82
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 103, ConnectionError: 30, SSLError: 25, HTTPError: 22, ValueError: 4",
+  "failure_types": "ConnectTimeout: 102, ConnectionError: 30, SSLError: 25, HTTPError: 22, ReadTimeout: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -131,6 +131,10 @@
     {
       "source_id": "bssc",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "btsc",
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "cbse-previous-years-results",
@@ -357,10 +361,6 @@
       "error_type": "ReadTimeout"
     },
     {
-      "source_id": "kerala-university",
-      "error_type": "TimeoutError"
-    },
-    {
       "source_id": "kurukshetra-university",
       "error_type": "HTTPError"
     },
@@ -382,10 +382,6 @@
     },
     {
       "source_id": "manipur-board",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "meghalaya-psc",
       "error_type": "ConnectTimeout"
     },
     {
