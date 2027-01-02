@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2027-01-02T13:45:01.090346+00:00",
-  "scan_started_at": "2027-01-02T13:42:13.062558+00:00",
+  "last_checked_at": "2027-01-02T13:49:31.851540+00:00",
+  "scan_started_at": "2027-01-02T13:46:26.685837+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 38,
-  "sources_failed": 32,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 72,
-  "telegram_posts_sent": 0,
+  "recovered_records": 64,
+  "telegram_posts_sent": 1,
   "alerts_pending": 0,
   "alerts_held_for_review": 670,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 82
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 103, ConnectionError: 27, SSLError: 27, HTTPError: 22, ValueError: 4",
+  "failure_types": "ConnectTimeout: 99, ConnectionError: 25, SSLError: 25, HTTPError: 22, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -265,15 +265,7 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "indian-airforce-careers",
-      "error_type": "ConnectionError"
-    },
-    {
       "source_id": "indian-airforce-jobs",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "indian-army",
       "error_type": "ConnectTimeout"
     },
     {
@@ -285,10 +277,6 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "indian-navy",
-      "error_type": "ConnectTimeout"
-    },
-    {
       "source_id": "indian-navy-careers",
       "error_type": "ConnectTimeout"
     },
@@ -297,36 +285,12 @@
       "error_type": "ConnectTimeout"
     },
     {
-      "source_id": "indiapost-recruitment",
-      "error_type": "ReadTimeout"
-    },
-    {
-      "source_id": "irdai-careers",
-      "error_type": "ReadTimeout"
-    },
-    {
-      "source_id": "itbp-recruitment",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "jadavpur-university",
-      "error_type": "SSLError"
-    },
-    {
       "source_id": "jkbose",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "jkbose-results",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "jkpsc",
-      "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "jkssb",
-      "error_type": "SSLError"
     },
     {
       "source_id": "karnataka-board",
@@ -378,10 +342,6 @@
     },
     {
       "source_id": "manipur-board",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "meghalaya-board",
       "error_type": "ConnectTimeout"
     },
     {
