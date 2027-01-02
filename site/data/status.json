@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2027-01-02T03:22:56.637606+00:00",
-  "scan_started_at": "2027-01-02T03:19:33.914459+00:00",
+  "last_checked_at": "2027-01-02T03:28:07.854485+00:00",
+  "scan_started_at": "2027-01-02T03:24:19.563369+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 65,
+  "recovered_records": 59,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 670,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 82
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 102, ConnectionError: 30, SSLError: 24, HTTPError: 22, ReadTimeout: 4",
+  "failure_types": "ConnectTimeout: 103, ConnectionError: 29, SSLError: 24, HTTPError: 22, ReadTimeout: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -47,10 +47,6 @@
     {
       "source_id": "andhra-university",
       "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "ap-cets",
-      "error_type": "ConnectionError"
     },
     {
       "source_id": "ap-police",
@@ -191,6 +187,10 @@
     {
       "source_id": "coast-guard-recruitment",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "columbia-institute-pharmacy-raipur",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "drdo-careers",
