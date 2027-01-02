@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2027-01-02T00:59:05.074916+00:00",
-  "scan_started_at": "2027-01-02T00:51:29.793410+00:00",
+  "last_checked_at": "2027-01-02T01:05:15.548619+00:00",
+  "scan_started_at": "2027-01-02T01:00:42.340879+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 43,
-  "sources_failed": 27,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 101,
+  "recovered_records": 46,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 670,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 82
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 103, ConnectionError: 28, SSLError: 24, HTTPError: 22, ValueError: 4",
+  "failure_types": "ConnectTimeout: 103, ConnectionError: 29, SSLError: 24, HTTPError: 21, ValueError: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -118,7 +118,7 @@
     },
     {
       "source_id": "bseb",
-      "error_type": "ReadTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "bsf-recruitment",
@@ -417,10 +417,6 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "neet-pg",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "neet-pg-nbems",
       "error_type": "HTTPError"
     },
@@ -431,10 +427,6 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
