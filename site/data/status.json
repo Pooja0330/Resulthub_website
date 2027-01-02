@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2027-01-02T12:55:04.867291+00:00",
-  "scan_started_at": "2027-01-02T12:48:47.020396+00:00",
+  "last_checked_at": "2027-01-02T12:59:43.500835+00:00",
+  "scan_started_at": "2027-01-02T12:56:15.617097+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 38,
-  "sources_failed": 32,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 51,
-  "telegram_posts_sent": 2,
+  "recovered_records": 50,
+  "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 670,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 82
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, ConnectionError: 22, SSLError: 21, HTTPError: 20, ValueError: 3",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 22, SSLError: 21, HTTPError: 20, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -313,6 +313,10 @@
       "error_type": "ConnectTimeout"
     },
     {
+      "source_id": "meghalaya-board",
+      "error_type": "ConnectTimeout"
+    },
+    {
       "source_id": "mizoram-psc",
       "error_type": "HTTPError"
     },
@@ -357,20 +361,12 @@
       "error_type": "HTTPError"
     },
     {
-      "source_id": "nid-dat",
-      "error_type": "ReadTimeout"
-    },
-    {
       "source_id": "nios",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
-    },
-    {
-      "source_id": "nta-notice-board-archive",
-      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
