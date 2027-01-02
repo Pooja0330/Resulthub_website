@@ -1,12 +1,12 @@
 {
-  "last_checked_at": "2027-01-02T13:11:30.711287+00:00",
-  "scan_started_at": "2027-01-02T13:07:11.606146+00:00",
+  "last_checked_at": "2027-01-02T13:20:49.691578+00:00",
+  "scan_started_at": "2027-01-02T13:13:15.677997+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 37,
-  "sources_failed": 33,
+  "sources_succeeded": 39,
+  "sources_failed": 31,
   "new_candidates": 0,
-  "recovered_records": 56,
-  "telegram_posts_sent": 0,
+  "recovered_records": 71,
+  "telegram_posts_sent": 3,
   "alerts_pending": 0,
   "alerts_held_for_review": 670,
   "held_alert_reasons": {
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 82
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 101, ConnectionError: 28, SSLError: 22, HTTPError: 21, ValueError: 3",
+  "failure_types": "ConnectTimeout: 102, ConnectionError: 29, SSLError: 24, HTTPError: 21, ValueError: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -293,12 +293,28 @@
       "error_type": "ReadTimeout"
     },
     {
+      "source_id": "itbp-recruitment",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "jadavpur-university",
+      "error_type": "SSLError"
+    },
+    {
       "source_id": "jkbose",
       "error_type": "ConnectTimeout"
     },
     {
       "source_id": "jkbose-results",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "jkpsc",
+      "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "jkssb",
+      "error_type": "SSLError"
     },
     {
       "source_id": "karnataka-board",
@@ -323,6 +339,10 @@
     {
       "source_id": "kerala-board-official",
       "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "kerala-university",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "kurukshetra-university",
@@ -403,6 +423,10 @@
     {
       "source_id": "nta-data-portal",
       "error_type": "ConnectionError"
+    },
+    {
+      "source_id": "nta-notice-board-archive",
+      "error_type": "TimeoutError"
     },
     {
       "source_id": "ntpc-careers",
