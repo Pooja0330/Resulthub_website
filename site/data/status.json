@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2027-01-02T03:32:32.735396+00:00",
-  "scan_started_at": "2027-01-02T03:29:23.569832+00:00",
-  "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "last_checked_at": "2027-01-02T03:41:34.308085+00:00",
+  "scan_started_at": "2027-01-02T03:28:04.016204+00:00",
+  "sources_enabled": 368,
+  "sources_succeeded": 211,
+  "sources_failed": 157,
   "new_candidates": 0,
-  "recovered_records": 70,
+  "recovered_records": 367,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 670,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 82
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 103, ConnectionError: 29, SSLError: 24, HTTPError: 22, ReadTimeout: 4",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 30, HTTPError: 25, SSLError: 24, ReadTimeout: 4",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -42,7 +42,7 @@
     },
     {
       "source_id": "andhra-board",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "andhra-university",
@@ -62,7 +62,7 @@
     },
     {
       "source_id": "appsc",
-      "error_type": "ConnectTimeout"
+      "error_type": "ConnectionError"
     },
     {
       "source_id": "apsc",
@@ -122,7 +122,7 @@
     },
     {
       "source_id": "bsf-recruitment",
-      "error_type": "ValueError"
+      "error_type": "HTTPError"
     },
     {
       "source_id": "bssc",
@@ -187,10 +187,6 @@
     {
       "source_id": "coast-guard-recruitment",
       "error_type": "SSLError"
-    },
-    {
-      "source_id": "columbia-institute-pharmacy-raipur",
-      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "drdo-careers",
@@ -259,6 +255,14 @@
     {
       "source_id": "ibps-calendar",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "ibps-careers",
+      "error_type": "HTTPError"
+    },
+    {
+      "source_id": "ibps-recruitment",
+      "error_type": "HTTPError"
     },
     {
       "source_id": "ibps-rrb",
@@ -477,10 +481,6 @@
       "error_type": "ConnectionError"
     },
     {
-      "source_id": "pondicherry-university-old-results",
-      "error_type": "HTTPError"
-    },
-    {
       "source_id": "punjab-psc",
       "error_type": "ConnectTimeout"
     },
@@ -606,7 +606,7 @@
     },
     {
       "source_id": "rrc-ncr",
-      "error_type": "ConnectionError"
+      "error_type": "HTTPError"
     },
     {
       "source_id": "rrc-ner",
@@ -646,6 +646,10 @@
     },
     {
       "source_id": "sikkim-psc",
+      "error_type": "ConnectTimeout"
+    },
+    {
+      "source_id": "sikkim-university",
       "error_type": "ConnectTimeout"
     },
     {
