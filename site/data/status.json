@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2027-01-02T08:06:44.636805+00:00",
-  "scan_started_at": "2027-01-02T08:03:42.275427+00:00",
+  "last_checked_at": "2027-01-02T08:13:36.696026+00:00",
+  "scan_started_at": "2027-01-02T08:08:17.249692+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 45,
-  "sources_failed": 25,
+  "sources_succeeded": 43,
+  "sources_failed": 27,
   "new_candidates": 0,
-  "recovered_records": 89,
+  "recovered_records": 68,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 670,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 82
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 100, ConnectionError: 30, SSLError: 24, HTTPError: 23, ReadTimeout: 4",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 30, HTTPError: 24, SSLError: 24, ReadTimeout: 3",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -302,7 +302,7 @@
     },
     {
       "source_id": "irdai-careers",
-      "error_type": "ReadTimeout"
+      "error_type": "HTTPError"
     },
     {
       "source_id": "itbp-recruitment",
@@ -311,6 +311,10 @@
     {
       "source_id": "jadavpur-university",
       "error_type": "SSLError"
+    },
+    {
+      "source_id": "jipmer",
+      "error_type": "ConnectTimeout"
     },
     {
       "source_id": "jkbose",
