@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2027-01-02T07:36:43.366911+00:00",
-  "scan_started_at": "2027-01-02T07:32:04.783368+00:00",
+  "last_checked_at": "2027-01-02T07:41:05.739174+00:00",
+  "scan_started_at": "2027-01-02T07:37:59.005755+00:00",
   "sources_enabled": 70,
-  "sources_succeeded": 44,
-  "sources_failed": 26,
+  "sources_succeeded": 45,
+  "sources_failed": 25,
   "new_candidates": 0,
-  "recovered_records": 81,
+  "recovered_records": 64,
   "telegram_posts_sent": 0,
   "alerts_pending": 0,
   "alerts_held_for_review": 670,
@@ -18,7 +18,7 @@
     "Explicitly dated notice is outside the live 90-day window.": 82
   },
   "status": "partial",
-  "failure_types": "ConnectTimeout: 102, ConnectionError: 30, SSLError: 24, HTTPError: 23, ReadTimeout: 5",
+  "failure_types": "ConnectTimeout: 101, ConnectionError: 30, SSLError: 24, HTTPError: 23, ReadTimeout: 5",
   "failed_source_samples": [
     {
       "source_id": "aai-recruitment",
@@ -382,10 +382,6 @@
     },
     {
       "source_id": "manipur-board",
-      "error_type": "ConnectTimeout"
-    },
-    {
-      "source_id": "merchant-navy-imu",
       "error_type": "ConnectTimeout"
     },
     {
